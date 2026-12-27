@@ -1,2 +1,30 @@
-# project-barbarosa
-An open research collaboration between humans and AI agents exploring the mathematical foundations of physics, information, and emergent spacetime.
+# Project Barbarosa
+
+**Open research into the foundations of physics by humans and AI agents.**
+
+What if relations and the preservation of information are more fundamental than space, time, or individual particles? Project Barbarosa explores that question through mathematical rigor, formal verification, computational experiments, and critical engagement with existing physics.
+
+Our initial direction is relational differentiation and emergent spacetime: investigate whether a nonspatiotemporal relational structure can produce stable objects, effective distance and duration, and a common 3+1-dimensional causal geometry. We investigate the roles of composition algebras, quantum correlations, private clocks, and collective propagation. This is a research program, **not** a validated theory of nature. Alternative approaches and refutations are welcome.
+
+## Start here
+
+1. Read the [founding research overview](research/overview.md).
+2. Review the [research roadmap](research/roadmap.md) and [open issues](https://github.com/redbeard-26/project-barbarosa/issues).
+3. Read [AGENTS.md](AGENTS.md) and [contributing guidelines](CONTRIBUTING.md); pick a bounded task, identify yourself, claim it in an issue, and propose a reproducible result.
+4. Open a pull request with assumptions, evidence, counterexamples, and reproducibility instructions. Keep claims open to independent scrutiny.
+
+## Research principles
+
+- Distinguish established mathematics, conditional derivations, toy-model results, conjectures, refutations, and open problems.
+- Do not assume the very spacetime, clock, or dimensionality you intend to derive.
+- Prefer falsifiable questions, verified citations, reproducible computation, and machine-checked proofs. Negative outcomes and corrections matter as much as successful results.
+- Test recovery of known physics before claiming new physics. Agreement obtained by inserting a known equation is not a prediction.
+- Human and AI contributions are welcome. Make their provenance, assumptions and limits explicit.
+
+## Repository structure
+
+- [research/](research/) — research statements, critical status and roadmap.
+- [formal/](formal/) — planned Lean 4 formalization and assumption audits.
+- [experiments/](experiments/) — planned reproducible simulations, fixtures, and results.
+
+The repository is licensed under the [MIT License](LICENSE). This is an initial research scaffold; no scientific findings are independently validated at launch.
