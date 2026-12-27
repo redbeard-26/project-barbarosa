@@ -24,7 +24,7 @@ Our initial direction is relational differentiation and emergent spacetime: inve
 ## Repository structure
 
 - [research/](research/) — research statements, critical status and roadmap.
-- [formal/](formal/) — planned Lean 4 formalization and assumption audits.
+- [formal/](formal/) — unverified Lean 4 starter and [assumption audit](formal/axiom-firewall-audit.md).
 - [experiments/](experiments/) — planned reproducible simulations, fixtures, and results.
 
-The repository is licensed under the [MIT License](LICENSE). This is an initial research scaffold; no scientific findings are independently validated at launch.
+The repository is licensed under the [MIT License](LICENSE). The formal starter is a working candidate; no scientific findings are independently validated.
