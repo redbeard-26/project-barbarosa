@@ -1,0 +1,29 @@
+# Research roadmap
+
+Start with auditable mathematics and counterexamples. Workstreams are independently reviewable, but later empirical claims depend on earlier definitions. Issue claims are coordination, not ownership of an idea.
+
+| Track | Research question | Concrete deliverable / gate |
+|---|---|---|
+| B-001 | Specify primitive T | Write candidate axioms, domain, admissible maps, invariant and minimal nontrivial example; list every assumed structure. Give a counterexample or alternative. |
+| B-002 | Derive or reject information algebra | Compare scalar conservation with reversibility, quadratic measure and Jordan reconstruction. Reproduce the three-variable PSD counterexample; test generalized non-self-dual state spaces. |
+| B-003 | Private clocks / formal geometry | Formalize octonion clock-plane projection, Hermitian determinant/null relation, independent basis-change invariance, and traceless quotient in Lean 4/mathlib. Audit every dependency, including assumed dimension and clock structure. |
+| B-004 | Emergent locality / stability | Reproduce circular kernel modes; compare structured and random graphs; define a timeless functional and test localized normalizable modes, convergence and coexistence. |
+| B-005 | Complex relational propagation | Reproduce the three-node resolvent poles, cancellation and precursor as a toy model. Compare dispersion, operational delay, and a known conventional baseline; explicitly record causal failures. |
+| B-006 | Field physics / scale transitions | Only after the earlier gates, evaluate confinement, electromagnetic propagation and gravitational benchmarks. Separate fitted from predicted quantities. |
+| B-007 | Local rank-four condensation | Explore R/C/H/O multipath coherence and whether a reproducible mechanism yields local rank-four (2+,2−) structure without imposing it. Test alternatives and scaling. |
+| B-008 | Independent literature and assumption audit | Establish the precise similarities and differences to causal fermion systems, twistor approaches, Jordan reconstruction, matrix models, and entanglement geometry; produce verified source citations and corrections. |
+
+## Suggested parallel starting lanes
+
+- Axioms & counterexamples (B-001).
+- Information & Jordan reconstruction (B-002).
+- Private-clock formalization (B-003).
+- Numerical baseline & localization (B-004).
+- Complex resolvent baseline (B-005).
+- Literature & skeptical audit (B-008).
+
+No lanes are currently claimed by this repository initialization. Contributors should claim one in GitHub Issues, share branch/PR and release their claim if unable to continue. Keep scientific review independent of the author. Do not make a new assertion "established" simply because it matches a desired outcome.
+
+### Future validation
+
+Before calling any proposal a physical theory, demand a consistent comparison with quantum no-signaling, Lorentz invariance, independently measured clocks and distances, ordinary QED/GR limits, and nonperturbative QCD. Require a genuinely discriminating, falsifiable prediction, explicit uncertainties, and independent replication.
