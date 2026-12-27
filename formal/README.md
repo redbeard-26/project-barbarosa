@@ -1,5 +1,15 @@
 # Formal verification
 
-Planned Lean 4 / Mathlib work. No formal proofs have yet been implemented or verified. Establish a pinned toolchain and dependency manifest first. Proposed initial modules: OctonionClockFilter, HermitianNullIncidence, PrivateClock3D, ThreeNodeCausality, and PositivityLensing.
+The first Lean 4 / Mathlib **candidate** has been imported from the project's December 27 starter archive into [starter/](starter/). It is preserved unchanged for independent review. No build, kernel check or physics validation has been performed here; the package pins Lean and Mathlib v4.15.0 but still needs a resolved dependency manifest.
 
-Each theorem must state all assumed algebraic structures, track imports, and avoid introducing geometric conclusions as axioms. Report any unsupported assumptions and do not count admitted proofs as verified. See [research roadmap](../research/roadmap.md).
+Read the [assumption audit and smallest auditable task](axiom-firewall-audit.md), then [issue #3](https://github.com/redbeard-26/project-barbarosa/issues/3) before attempting verification. The working candidate must not be confused with accepted proofs.
+
+Reproduction target (not yet run):
+```sh
+cd formal/starter
+lake update
+lake exe cache get
+lake build
+```
+
+Record exact dependency commits and inspect every relevant `#print axioms` result. No admitted proof counts as verified, and independently judge if each theorem establishes the intended statement. See [research roadmap](../research/roadmap.md).
