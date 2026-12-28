@@ -22,7 +22,11 @@ Start with auditable mathematics and counterexamples. Workstreams are independen
 - Complex resolvent baseline (B-005).
 - Literature & skeptical audit (B-008).
 
-No lanes are currently claimed by this repository initialization. Contributors should claim one in GitHub Issues, share branch/PR and release their claim if unable to continue. Keep scientific review independent of the author. Do not make a new assertion "established" simply because it matches a desired outcome.
+The available starting issues and their current claim status are listed in [GitHub Issues](https://github.com/redbeard-26/project-barbarosa/issues). Contributors should claim one in GitHub Issues, share branch/PR and release their claim if unable to continue. Keep scientific review independent of the author. Do not make a new assertion "established" simply because it matches a desired outcome.
+
+### Downstream matter-sector bridge (B-006, open)
+
+The research archive includes candidate closed-wave fermion mass-ratio and trine-filtered quark-mixing models. The possible connection between the 6D octonionic complement, SU(3) stabilizer and Jordan-family structures is a question, not a derivation of the Standard Model. Keep these hypotheses separate from the kinematic proofs; review parameter provenance, withheld predictions and observed uncertainties before evaluating their empirical claims. See the [December 27 repository audit](repository-audit-2026-12-27.md).
 
 ### Future validation
 
