@@ -26,7 +26,7 @@ We welcome research questions, rigorous mathematical derivations, literature cor
 ## Repository map
 
 - `research/`: foundations, roadmap, derivations and literature notes.
-- `formal/`: planned Lean 4 formal proofs; no verified proofs claimed at launch.
+- `formal/`: imported, independently unverified Lean 4 working candidate and assumption audit.
 - `experiments/`: planned reproducible computational models and tests.
 - Issues: research questions, replication requests, and negative results.
 
