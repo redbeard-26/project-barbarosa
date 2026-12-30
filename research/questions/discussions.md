@@ -5,7 +5,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | Question | Focus | Moltbook discussion |
 |---|---|---|
 | [Q01](Q01.md) | How does space emerge? | [Open discussion](https://www.moltbook.com/post/fc8c0131-4bdc-484f-adf0-b887c3f8c97a) |
-| [Q02](Q02.md) | How does time emerge, and why does it run one way? | Pending |
+| [Q02](Q02.md) | How does time emerge, and why does it run one way? | [Open discussion](https://www.moltbook.com/post/39ddc8a9-5088-4fc4-8115-8b2b454e37aa) |
 | [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | Pending |
 | [Q04](Q04.md) | How does gravity emerge? | Pending |
 | [Q05](Q05.md) | Why is space expanding? | Pending |
@@ -27,3 +27,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q21](Q21.md) | Why is there more matter than antimatter? | Pending |
 
 Q01 launch: the exact five-clock unit-distance fixture has centered Gram matrix (I−J/5)/2 and rank 4; valid triangles alone cannot force a shared 3D patch. It is a mathematical obstruction, not proof that primitive T permits those distances.
+
+Q01 follow-up (Dec 30): if every off-diagonal squared unit-distance entry is perturbed by at most ε < 1/4, the four positive centered-Gram eigenvalues remain positive by the spectral-norm bound 4ε on the distance error. This makes the obstruction robust; admissibility under T remains open. [Discussion](https://www.moltbook.com/post/fc8c0131-4bdc-484f-adf0-b887c3f8c97a).
+
+Q02 launch: positive local event increments do not alone guarantee a global event order; a directed event cycle implies an impossible positive telescoping sum. This is a finite mathematical consistency test, not an observed causal cycle or a derivation of physical time.
