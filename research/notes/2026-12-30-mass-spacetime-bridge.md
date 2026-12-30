@@ -2,19 +2,23 @@
 
 [Q13](../questions/Q13.md) · [Q14](../questions/Q14.md) · [Q19](../questions/Q19.md) · [Q20](../questions/Q20.md) · [B-006 #9](https://github.com/redbeard-26/project-barbarosa/issues/9)
 
-**Status:** project source working note modified 2026-12-30T06:40:05.367Z. The five parallels are candidate algebraic bridges, not a derived shared dynamics. Color and family SU(3) must remain distinct. Existing mass scale and charge normalization are not predicted merely by a formal similarity between Rayleigh quotients. The claimed empirical/formal/simulation results are source reports and need independent replication.
+**Status:** project source working note modified 2026-12-30T16:51:47.949Z. The five parallels are candidate algebraic bridges, not a derived shared dynamics. Color and family SU(3) must remain distinct. Existing mass scale and charge normalization are not predicted merely by a formal similarity between Rayleigh quotients. The claimed empirical/formal/simulation results are source reports and need independent replication.
 
 ## B-TEST-006-01 — arithmetic identity check (executed, not a fit)
 
 For the already stated lepton law, we independently evaluated z_k=1+√2 cos(2πk/3−2/9) in JavaScript IEEE-754 double precision, k=0,1,2. Values z = 2.379438171633, 0.580211920148, 0.040349908219; squared values = 5.661726012625, 0.336645872281, 0.001628115093. The computed μ/e ratio is 206.770315973, τ/e 3477.472837105. With equal charges, the classical inverse-square force-ratio identity implies electron/muon EM-to-gravity ratio difference 42753.9635674653 and electron/tau difference 12092817.332801118. The product of three signed eigenvalues is 0.055706211343500, versus the closed circulant determinant expression 1−3ρ²/4+ρ³cos(3γ)/4 = 0.055706211343501. Near-node values in the source are approximate; do not propagate rounded z values into precision ratios. Reproduce with `[0,1,2].map(k=>1+Math.SQRT2*Math.cos(2*Math.PI*k/3-2/9))`; square, divide and square the mass ratios again. **This checks arithmetic under stated inputs; no empirical data, fitting provenance, force dynamics or physical unification were independently tested. Mechanism open; absolute mass scale open.**
 
-## Next test
+## Independent source-code audit (B-TEST-006-02; static, no numerical suite run)
 
-Construct a candidate single variational functional with explicit common normalization, symmetries and observables. Compare singlet and zero-mean sectors by removing one premise at a time; a successful quotient analogy must not be called a derivation unless the normalization follows from the same action. Check representation content with independent literature review and prohibit identifying color excitation with family mass excitation.
+The two original source scripts are now imported verbatim. The Rayleigh script sets a single weight M_c=κ+|mean(L̂⁻¹s_c)|^p for both channels; it does not derive that weight or the exponent from primitive T. Both scripts initialize a Euclidean 3D ball using Pauli coordinates, so the determinant is equivalent to the assumed Euclidean separation. The new script explicitly calibrates one reference inverse entry to ℓ₀/μ_AB; a reference fit is not an independent prediction of a 1/r law. The diagonal floor is also selected by construction, not derived from a physical boundary. Signed dipoles and positive masses are model inputs.
+
+For identical source/probe loads m and q with fixed background, U_grav=m²G_SP/M_real and U_EM=q²G_SP/M_imag. Thus the reported lepton ratio drops are algebraic consequences of inputs, not independent empirical validation of the generation law. Gate 4 uses a prescribed 2×2 positive channel metric: with M_J=1, cross coefficient c√M_real, the normalized induced response is |c|/[√M_real(1−c²)]. At M_real=362.12 and c=10⁻⁴ this predicts 5.255012e-6; this is an independent scalar arithmetic check only, not a reproduction of the N=2,400 simulation or an experimentally normalized charge bound. Printed PASS/FALSIFIED labels are classifications based on the supplied c, not assertions against observations.
+
+Next replication gate: compare a held-out reference-pair distance and network generator, pin background/unit calibration before testing, independently sweep both p values, boundary conditions, and neutral configurations, report conditioning and uncertainty across seeds. Derive or falsify the singlet weight itself and map normalized channel response to physical observables. No G_N or α prediction, Planck scale derivation, or force unification has been established.
 
 ## Source text (working proposal; reported results not independently established)
 
-Date: December 29, 2026
+Date: December 30, 2026
 Workspace: Project Barbarosa — Physics Research Program
 1. Executive Summary: Two Halves of the EM/Gravity Hierarchy
 Saying "electromagnetism is ~10⁴² times stronger than gravity" is not a pure statement about the two forces alone—it depends quadratically on plugging in the electron's tiny rest mass via:
@@ -106,16 +110,92 @@ Shared Algebraic Structure
 	
 
 Row 4 is particularly significant for Open Boundary #1 of the EM–Gravity notes: Section 3.3 and Appendix A.6 (Eq. 54) of v16 already formulate a constrained Rayleigh quotient that normalizes perturbations against the singlet background norm whenever Π₀ ≠ 0 while defaulting to pure rotational trace stiffness whenever Π₀ = 0. Adapting that Rayleigh functional to the coupled N-particle (H_A, exp(iθ_A)) network offers a direct mathematical candidate for deriving both gravitational crowd dilution and undiluted EM phase stiffness from one unified variational rule.
+5. Unified Rayleigh Variational Test on the ℂ_J Network (rayleigh_unified_em_gravity_test.py)
+To unify the dual hierarchies without manual switching, v16 Appendix A.6 (Eq. 54) is adapted from competing intra-sector modes (min) to simultaneous orthogonal components {1, J} of Stage 1's clock algebra ℂ_J = span{1, J} (with J² = -1):
+   * Real axis 1 (watch-scale dilatation δσ_i ∈ ℝ): Even under ℂ_J conjugation C (1 → +1, J → -J), sourced by positive v16 closed-wave loads μ_k = |z_(f,k)|^(2 p_f) > 0.
+   * Imaginary axis J (U(1) phase rotation J δθ_i): Odd under ℂ_J conjugation C (J → -J), sourced by signed topological phase windings q_k ∈ ℤ.
+Across both components c ∈ {1, J} on the unit-grain calibrated degree-balanced network Laplacian L̂, the channel stiffness and effective quadratic action operate without any branch split:
+M_c[Y_c^(0)] = κ_rot + |Ȳ_c^(0)|^p, where Y_c^(0) = L̂⁻¹ s_c and Ȳ_c^(0) = (1/N) 1_Nᵀ Y_c^(0) = Π₀ Y_c^(0)
+S_eff[δσ, δθ] = ½ ∑_(c ∈ {1, J}) M_c[Y_c^(0)] (δu_c)ᵀ L̂ (δu_c) - ∑_a (μ_a δσ_a - q_a δθ_a)
+Pairing this with the particle probe Lagrangian L_probe = ½ μ_a v_a² + μ_a δσ(x_a) - q_a δθ(x_a) preserves inertial-gravitational free-fall universality (a_grav = ∇δσ independent of μ_a) while electrons accelerate 206.77× faster than muons in an electric field (a_EM = (q_a/μ_a) ∇δθ). In a neutral sea (Ȳ_J^(0) ≈ 0), M_J automatically reduces to κ_rot, while M_1 = κ_rot + Φ̄_grav^p undergoes universal dilution without an explicit conditional split.
+5.1 Gate 1 & 2: Numerical Force-Ratio Validation
+Simulating N = 1,600 bound neutral particle pairs with link distance μ_ij = √(-det(X_i - X_j)), unit grain l₀ = 1.35, and κ_rot = 1.0 confirms the exact intra-family suppression hierarchy:
+
+
+Lepton Pair
+	v16 Load z_(e,k)²
+	Singlet Π₀(Y_1)
+	Singlet Π₀(Y_J)
+	|U_EM / U_grav| (p = 1 toy sea)
+	Force-Ratio Drop vs. e⁻/e⁻
+	e⁻ / e⁻ (k = 2)
+	0.001628
+	+239.26
+	+0.0085
+	8.987e+07×
+	1.0×
+	μ⁻ / μ⁻ (k = 1)
+	0.336646
+	+239.26
+	+0.0085
+	2.102e+03×
+	42,754.0×
+	τ⁻ / τ⁻ (k = 0)
+	5.661726
+	+239.26
+	+0.0085
+	7.432e+00×
+	12,092,817.3×
+	
+
+5.2 Gate 3: Linear vs. Quadratic Singlet Scaling
+Evaluating the background load scaling across ensemble sizes N = 300 to 2,400 at fixed horizon radius R_H = 6.0 demonstrates clear separation between linear (p = 1) and norm-squared (p = 2) power laws:
+
+
+Crowd Size N
+	Singlet Π₀(Y_1)
+	Singlet |Π₀(Y_J)|
+	M_grav / M_EM (p = 1)
+	M_grav / M_EM (p = 2)
+	300
+	39.98
+	0.01735
+	40.28×
+	1,598.8×
+	600
+	93.36
+	0.02533
+	92.03×
+	8,710.9×
+	1,200
+	171.86
+	0.03957
+	166.28×
+	29,489.4×
+	2,400
+	370.17
+	0.02500
+	362.12×
+	136,943.1×
+	
+
+Measured scaling slopes: p = 1 exponent = 1.036 (~N¹); p = 2 exponent = 2.102 (~N²).
+5.3 Gate 4: Premise P5 Z₂ Conjugation-Parity Protection
+Testing for off-diagonal channel cross-talk via metric perturbation c in the 2×2 {1, J} channel space at N = 2,400 reveals that exact Z₂ parity C: J → -J is essential. An unperturbed channel (c = 0.0000) induces zero fake electric charge (0.000e+00). Introducing even c = 10⁻⁴ generates an unphysical induced charge |q_eff / μ_S| = 5.257e-06, which is strictly ruled out by experimental bulk matter neutrality limits.
+5.4 Cosmic-Scale Theoretical Fork Between p = 1 and p = 2
+Extrapolating to the observable cosmic horizon (N_baryons ~ 10⁸⁰, R_H ≈ 1.37 × 10²⁶ m, α ≈ 1/137) outlines two self-consistent micro-grain closures:
+   * Linear p = 1 (Compton-grain regime): Setting l₀ to the reduced proton Compton wavelength λ_p = ħ/(m_p c) ≈ 2.10 × 10⁻¹⁶ m gives Φ̄_grav ~ N λ_p / R_H ≈ 1.54 × 10³⁸, yielding F_EM / F_grav(p, p) ~ α Φ̄_grav ≈ 1.1 × 10³⁶ (matching the empirical 1.24 × 10³⁶, and ≈ 3.8 × 10⁴² for electrons) with zero input of G_N. (By contrast, p = 2 with l₀ = λ_p severely overshoots to ~10⁷⁶).
+   * Quadratic p = 2 (Literal v16 norm-squared / self-consistent Planck-grain regime): Two-vertex normalization b² ∝ 1/Φ̄_grav² requires micro-grain l₀ ≈ 1.6 × 10⁻³⁵ m (Φ̄_grav ≈ 1.18 × 10¹⁹), precisely matching the self-consistent fixed-point condition l₀ = λ_p (R_H / N l₀) ⇒ l₀ = √(λ_p R_H / N) ≈ 1.7 × 10⁻³⁵ m.
 4. Two Structural Guardrails Preventing Naive Conflation
    * Keep SU(3)_color Strictly Distinct From SU(3)_family: In Stage 1 of the Lean 4 spacetime funnel (Oct.clock_origin_superselection), picking the private clock axis J ∈ Im(𝕆) leaves the stabilizer Stab_G₂(J) = SU(3) acting on the trapped 6D perpendicular octonionic complement w ⊥ ℂ_J. In single-octonion division-algebra constructions (Furey, Todorov), that stabilizer is color SU(3)_c, which must remain unexcited for colorless leptons. By contrast, v16 places generation cycling in Baez's E₇ centralizer SU(3)_family (commuting with the entire Standard Model gauge group SU(3)_c × SU(2)_L × U(1)_Y) or the C₃ cycle + internal transport fiber s ∈ [0, L_f]. Muon and tau mass excitations belong to the family cycle Z_e, not color excitations in w ⊥ ℂ_J.
    * Infrared QED Running Connects Unconfined U(1) Winding to the Pole-vs-M_Z Dichotomy: In Section 7 (Eq. 42) of v16, charged leptons match the algebraic mass formula on shell to ~10⁻⁵ (m_μ / m_e = 206.7703 vs. 206.7683), whereas their 1.85% offset at μ = M_Z matches 1-loop infrared QED self-energy running (3α / 2π) ln(M_i / M_j) (+1.86% for μ/e, +0.98% for τ/μ). In the relational network picture, unconfined charged leptons carry coherent U(1) phase winding across the entire exterior particle sea down to asymptotic radar distances (dressing their on-shell pole states), whereas color-confined light quarks only propagate coherently inside short-range hadronic domains and must be compared at short-distance electroweak scales (μ = M_Z).
-5. Epistemic Status & Next Falsification Targets
-   * Established / Numerical: Intra-family closed-wave ledger ratios (v16), CKM trine-transport matrix (Quark-Mixing-Trine-Transport-v3.pdf), 3-node U(1) loop-phase gauge invariance (em_gravity_ratio_test.py), and N = 300–2,400 Mach–Sciama background scaling (exponent 0.952 vs. bound-dipole EM 0.01×–0.15×).
+6. Epistemic Status & Next Falsification Targets
+   * Established / Numerical: Intra-family closed-wave ledger ratios (v16), CKM trine-transport matrix (Quark-Mixing-Trine-Transport-v3.pdf), 3-node U(1) loop-phase gauge invariance (em_gravity_ratio_test.py), N = 300–2,400 Mach–Sciama background scaling (exponent 0.952 vs. bound-dipole EM 0.01×–0.15×), and branch-free ℂ_J Rayleigh functional Gate 1–4 verification (rayleigh_unified_em_gravity_test.py).
    * Conjectural / Open:
-   1. Test whether v16's Rayleigh background-vs-rotation action (Appendix A.6, Eq. 54) generalizes onto the N-particle (H_A, exp(iθ_A)) network to derive (1 + Φ_bg^grav) dilution and unit-circle U(1) stiffness without separate normalization assumptions.
+   1. Determine from first-principles network vertex dynamics whether two-particle exchange selects p = 1 (Compton overlap grain l₀ ~ λ_p) or p = 2 (self-consistent Planck overlap grain l₀ = √(λ_p R_H / N)).
    2. Determine what fixes the relative ratios among the four sector scales (M_e : M_d : M_u : M_ν) and the bare fine-structure constant α ≈ 1/137.036 once common cosmic gravitational dilution is factored out.
    3. Reconcile the single-octonion Lean 4 spine (𝕆 → ℂ_J) with the larger algebraic ambient space (such as ℝ ⊗ ℂ ⊗ ℍ ⊗ 𝕆, J₃(𝕆), or E₇ representation organization) required to host both SU(3)_c and SU(3)_family simultaneously without smuggling extra macroscopic spacetime dimensions.
-6. Linked Workspace Documents
+7. Linked Workspace Documents
    * Three-Family Fermion Mass Ratios from a Closed-Wave Algebraic Model (16).pdf
    * Quark-Mixing-Trine-Transport-v3.pdf
    * Electromagnetism–Gravity Relation, Loop Phase, and Ratio Test
@@ -123,3 +203,4 @@ Row 4 is particularly significant for Open Boundary #1 of the EM–Gravity notes
    * Emergent Distance, 3-4-5 Echo Walkthrough, and Indirect Curvature Notes
    * indirect_curvature_falsification.py
    * Project Barbarosa — Fundamental Questions Scorecard (21 Questions)
+   * rayleigh_unified_em_gravity_test.py

@@ -2,6 +2,10 @@
 
 This directory contains candidate reproducible models, tests, parameters and outputs. See the [21-question index](../research/questions/README.md) and [indirect-curvature benchmark](indirect_curvature_falsification.py), with [replication notes](indirect_curvature_simulation_notes.md). The new [distance/curvature source notes](../research/notes/2026-12-29-distance-curvature.md) and [EM/gravity source report](../research/notes/2026-12-29-em-gravity.md) carry reported results, not independently verified run receipts.
 
+- [EM/gravity ratio test](em_gravity_ratio_test.py) (source modified 2026-12-30 06:22:29 UTC, 10,808 bytes).
+- [Unified Rayleigh EM/gravity test](rayleigh_unified_em_gravity_test.py) (source modified 2026-12-30 16:50:06 UTC, 10,002 bytes).
+- [Static review and replication gates](../research/notes/2026-12-30-mass-spacetime-bridge.md). Both scripts assume a Euclidean Pauli-coordinate generator; the latter calibrates one reference pair. These are source artifacts, not independently validated results.
+
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.

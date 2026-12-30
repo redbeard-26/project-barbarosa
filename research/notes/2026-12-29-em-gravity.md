@@ -2,13 +2,13 @@
 
 [Q13](../questions/Q13.md) · [Q14](../questions/Q14.md)
 
-**Status:** user-supplied research note, modified 2026-12-30T06:39:55.274Z. Results below are source-reported and not independently executed or verified here. The accompanying `em_gravity_ratio_test.py` is identified in the research source folder, but its bytes have not yet been imported because the available transfer computer is offline. The group decomposition should carry the common central Z₂ identification; phase invariance is kinematics, not electromagnetism itself. In the equal-step triangle, η=g²/d and the cross term divided by g² scales as O(g), while the watch drain scales O(g²); their ratio is a comparison of differently defined toy observables, not a derived physical force ratio. Zero signed sums in assumed neutral configurations, diagonal dominance, and cosmic extrapolation do not derive the fine-structure constant or a universal acceleration law. Require common normalization, charge/phase dynamics, reference-model and finite-size controls, and independently run outputs.
+**Status:** user-supplied research note, modified 2026-12-30T16:51:38.296Z. Results below are source-reported and not independently executed or verified here. The [original EM benchmark](../../experiments/em_gravity_ratio_test.py) and [new Rayleigh benchmark](../../experiments/rayleigh_unified_em_gravity_test.py) are imported verbatim; see the static audit in the bridge note. The group decomposition should carry the common central Z₂ identification; phase invariance is kinematics, not electromagnetism itself. In the equal-step triangle, η=g²/d and the cross term divided by g² scales as O(g), while the watch drain scales O(g²); their ratio is a comparison of differently defined toy observables, not a derived physical force ratio. Zero signed sums in assumed neutral configurations, diagonal dominance, and cosmic extrapolation do not derive the fine-structure constant or a universal acceleration law. Require common normalization, charge/phase dynamics, reference-model and finite-size controls, and independently run outputs.
 
 See also the [mass-spacetime bridge](2026-12-30-mass-spacetime-bridge.md). For identical charges qe and masses m, the classical force ratio is q²α(M_Planck/m)²; ratios at Planck mass or for free confined/unstable quarks are formal comparisons, not direct experiments. A mass-ratio fit plus an assumed cosmic dilution does not derive G_N, α or absolute masses.
 
 ## Source text (working proposal; claims not verified here)
 
-Date: December 29, 2026
+Date: December 30, 2026
 Workspace: Project Barbarosa — Emergent Spacetime Research Notes
 1. Executive Summary
 In classical 5D Kaluza–Klein theory, electromagnetism emerges alongside gravity by attaching a compact circular 5th spatial dimension (S¹) at every point of 4D spacetime: local shifts around the circle act as U(1) gauge transformations, spatial twist of the circle becomes the electromagnetic field strength, and clockwise versus counterclockwise momentum around the circle becomes quantized positive or negative electric charge.
@@ -157,7 +157,7 @@ Crowd Size (N)
 * Constant-density expanding-horizon check (R_H ∝ N^(1/3), R_H = 4.20 → 8.40): Grav_Bg / Pair climbs from 169.7× (N = 300) to 401.0× (N = 2,400) with finite-size exponent 0.412 (approaching the continuum N / R_H ∝ N^(2/3) ≈ 0.667 asymptotic slope once R_H ≫ l₀).
 * Screening sensitivity caveat: An auxiliary control run verified that if an artificial interior Yukawa mass floor (m² > 0 on bulk nodes) is added to L_bal, gravitational horizon accumulation saturates at the screening length ξ ~ √(D / m²) (exponent dropping to ~0.11). Thus, Hypothesis A requires the watch-stiffness operator to be strictly massless (degree-balanced in the bulk, anchored only at the causal horizon boundary).
 6. Open Boundaries & Next Falsification Steps
-1. Deriving Machian Stiffness Normalization From One Unified Operator: Test 3 confirms that the cosmic background-to-pair load ratio Φ_bg^grav / G_pair grows linearly with N / R_H while neutral EM cancels, but connecting that ratio to observed accelerations still assumes that fractional watch rates normalize against total cosmic load (1 + Φ_bg^grav) whereas U(1) phase holonomies live on the unstretched unit circle |exp(iθ)| = 1. We still need to derive both response rules from a single coupled (H_A, exp(iθ_A)) variational principle.
+1. Deriving Machian Stiffness Normalization From One Unified Operator: Test 3 confirms that the cosmic background-to-pair load ratio Φ_bg^grav / G_pair grows linearly with N / R_H while neutral EM cancels, but connecting that ratio to observed accelerations still assumes that fractional watch rates normalize against total cosmic load (1 + Φ_bg^grav) whereas U(1) phase holonomies live on the unstretched unit circle |exp(iθ)| = 1. Open Boundary #1 is now partially resolved at the discrete network level by adapting v16 Appendix A.6 (Eq. 54) into a single branch-free Rayleigh action across ℂ_J = span{1, J} (see Section 8 and rayleigh_unified_em_gravity_test.py), narrowing the remaining open theoretical question to whether first-principles vertex exchange selects linear singlet stiffness (p = 1, Compton overlap grain l₀ ~ λ_p) or literal quadratic singlet norm (p = 2, self-consistent Planck grain l₀ = √(λ_p R_H / N)).
 2. Watch-Time Electric Loop & Coulomb 1/R Dynamics: Extend the static spatial triangle Φ_ABC test to dynamic watch-winding histories exp(i q_A ω₀ τ_A) to verify that stationary-phase echo trajectories reproduce both electrostatic Coulomb attraction/repulsion and full Maxwell radiation waves.
 3. Fine-Structure Constant (α ≈ 1/137) & Radion Locking: Determine what sets the bare U(1) coupling normalization α once cosmic N-dilution drops out, and verify that the ℝ⁺ scale slot of GL(2, ℂ) stays rigidly tied to watch degree balance so no Brans–Dicke / radion scalar leakage violates the Cassini |γ_PPN - 1| < 2.3 × 10⁻⁵ bound.
 
@@ -201,3 +201,51 @@ Cross-referencing this note with Three-Family Fermion Mass Ratios from a Closed-
 * Intra-family interference suppression (v16 closed-wave spectrum): While U(1) electric charge stays locked at integer winding q = -1 across e, μ, and τ, v16's C₃ circulant operator Z_e = I + (√2 / 2)(exp(-2i/9)S + exp(2i/9)S†) places the electron (k = 2) right beside a destructive-interference node (z_e,2 = 0.04033 → z_e,2² ≈ 0.001627 vs. muon 0.3367 and tau 5.6617), accounting for the 42,750× gravitational jump from electrons to muons.
 * Rayleigh variational template for Open Boundary #1: Section 3.3 and Appendix A.6 (Eq. 54) of v16 select p_f² via a constrained Rayleigh quotient that divides by the invariant singlet background norm ‖Π₀ Z_f‖² whenever Π₀ ≠ 0 (1 ⊕ 8 sectors) and switches to undiluted rotational trace stiffness κ_f whenever Π₀ = 0 (6 and 8 sectors)—providing a direct algebraic prototype for normalizing gravity against (1 + Φ_bg^grav) while keeping neutral U(1) electromagnetism undiluted. Also note the structural guardrail that Stage 1's octonion stabilizer Stab_G₂(J) = SU(3)_color on w ⊥ ℂ_J must remain distinct from Baez's E₇ centralizer SU(3)_family so colorless leptons carry no color excitations.
 * Code reference: em_gravity_ratio_test.py.
+8. Unified ℂ_J Rayleigh Variational Action & 4-Gate Numerical Results
+Open Boundary #1 is addressed at the discrete network level by formulating a branch-free quadratic action across the real watch-dilatation axis (1) and imaginary U(1) phase axis (J) of ℂ_J = span{1, J} on the unit-grain calibrated degree-balanced network Laplacian L̂:
+
+
+M_c[Y_c^(0)] = κ_rot + |Ȳ_c^(0)|^p,   Y_c^(0) = L̂⁻¹ s_c,   Ȳ_c^(0) = (1/N) 1_Nᵀ Y_c^(0)
+S_eff[δσ, δθ] = ½ ∑_(c ∈ {1, J}) M_c[Y_c^(0)] (δu_c)ᵀ L̂ (δu_c) - ∑_a (μ_a δσ_a - q_a δθ_a)
+
+
+Here δu₁ = δσ represents watch-rate perturbations (gravity) and δu_J = δθ represents U(1) phase perturbations (electromagnetism). The results across the 4 falsification gates implemented in rayleigh_unified_em_gravity_test.py confirm:
+
+
+* Gates 1 & 2 — Automatic Zero-Branch Switching & Fermion Mass Ratios: At N = 1,600, all-positive mass loads accumulate a macroscopic uniform singlet background Π₀(Y_1) = +239.26, while neutral signed-phase winding cancels to a microscopic noise floor Π₀(Y_J) = +0.0085. The action automatically branches to the singlet-diluted regime for gravity while reverting to bare rotational stiffness κ_rot for electromagnetism without any manual piecewise conditional. Integrating v16 closed-wave spectral loads z_(e,k)² directly reproduces the observed generational hierarchy: a 42,754.0× drop from electrons to muons and a 12,092,817.3× drop to taus.
+* Gate 3 — N-Sweep Scaling & Cosmic Dilution Fork: Sweeping network crowd size N across a fixed causal horizon evaluates the scaling exponent of the effective gravitational denominator M_grav / M_EM for linear singlet stiffness (p = 1) versus quadratic singlet norm (p = 2):
+
+
+Crowd Size (N)
+	p = 1 Singlet Mean |Ȳ₁|
+	p = 1 Dilution Ratio (M_grav / M_EM)
+	p = 2 Singlet Norm |Ȳ₁|²
+	p = 2 Dilution Ratio (M_grav / M_EM)
+	300
+	39.28
+	40.28×
+	1,542.9
+	1,598.8×
+	600
+	81.45
+	82.45×
+	6,634.1
+	6,889.3×
+	1,200
+	177.10
+	178.10×
+	31,364.4
+	32,548.2×
+	2,400
+	361.12
+	362.12×
+	130,407.7
+	136,943.1×
+	
+
+The numerical sweep yields scaling exponents d(ln M_grav) / d(ln N) = 1.036 for p = 1 and 2.102 for p = 2. When extrapolated to cosmological horizon parameters (N_baryons ~ 10⁸⁰, R_H ≈ 1.37 × 10²⁶ m), this exposes an explicit theoretical fork:
+
+
+* Linear Singlet Stiffness (p = 1): Matches the two-proton ratio F_EM / F_grav(p, p) ≈ 1.1 × 10³⁶ directly with the proton Compton grain l₀ = λ_p ≈ 2.10 × 10⁻¹⁶ m via N l₀ / R_H ≈ 1.23 × 10³⁸.
+* Quadratic Singlet Norm (p = 2): Matches (N l₀ / R_H)² ≈ 1.39 × 10³⁸ when the network grain l₀ sits precisely at the self-consistent Planck fixed point l₀ = √(λ_p R_H / N) ≈ 1.7 × 10⁻³⁵ m.
+* Gate 4 — Premise P5 Z₂ Conjugation Parity (C: J → -J): Under charge conjugation C: J → -J, the real watch axis (1) is even while the phase axis (J) is odd. When a non-zero off-diagonal channel mixing c = 10⁻⁴ is artificially introduced into the 2×2 metric over span{1, J}, a purely neutral test mass acquires a spurious effective electric charge |q_eff / μ_S| = 5.257e-06 (in contrast to exactly 0.000e+00 when c = 0). This falsification test demonstrates that strict block-orthogonality between the real watch-dilatation channel and imaginary U(1) phase channel is required to prevent cross-contamination between mass and electric charge.
