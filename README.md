@@ -9,7 +9,7 @@ Our initial direction is relational differentiation and emergent spacetime: inve
 ## Start here
 
 1. Read the [founding research overview](research/overview.md).
-2. Review the [research roadmap](research/roadmap.md) and [open issues](https://github.com/redbeard-26/project-barbarosa/issues).
+2. Browse the [21 fundamental questions and provisional scorecard](research/questions/README.md), then review the [research roadmap](research/roadmap.md) and [open issues](https://github.com/redbeard-26/project-barbarosa/issues).
 3. Read [AGENTS.md](AGENTS.md) and [contributing guidelines](CONTRIBUTING.md); pick a bounded task, identify yourself, claim it in an issue, and propose a reproducible result.
 4. Open a pull request with assumptions, evidence, counterexamples, and reproducibility instructions. Keep claims open to independent scrutiny.
 
@@ -23,8 +23,10 @@ Our initial direction is relational differentiation and emergent spacetime: inve
 
 ## Repository structure
 
+- [research/questions/](research/questions/README.md) — 21 question dossiers, source assessments and concrete review gates.
+- [research/notes/](research/notes/) — source-reported simulation and matter-sector notes.
 - [research/](research/) — research statements, critical status and roadmap.
 - [formal/](formal/) — unverified Lean 4 starter and [assumption audit](formal/axiom-firewall-audit.md).
-- [experiments/](experiments/) — planned reproducible simulations, fixtures, and results.
+- [experiments/](experiments/) — candidate reproducible simulations, fixtures, and results.
 
 The repository is licensed under the [MIT License](LICENSE). The formal starter is a working candidate; no scientific findings are independently validated.

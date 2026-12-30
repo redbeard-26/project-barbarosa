@@ -13,6 +13,10 @@ Start with auditable mathematics and counterexamples. Workstreams are independen
 | B-007 | Local rank-four condensation | Explore R/C/H/O multipath coherence and whether a reproducible mechanism yields local rank-four (2+,2−) structure without imposing it. Test alternatives and scaling. |
 | B-008 | Independent literature and assumption audit | Establish the precise similarities and differences to causal fermion systems, twistor approaches, Jordan reconstruction, matrix models, and entanglement geometry; produce verified source citations and corrections. |
 
+## Fundamental-question map
+
+The [21-question index](questions/README.md) is the top-level scientific taxonomy. Q01–Q07 cover spacetime/cosmology, Q08–Q12 quantum foundations, Q13–Q18 interactions/symmetry/hierarchy, and Q19–Q21 generations/mass/matter. These augment, not replace, the existing B-### workstreams and their active claims. Each question page links to the existing relevant lanes and specifies a concrete review gate. Q05, Q06 and Q21 remain open problem statements. Prioritize independent replication of Q01–Q04, Q09, Q13–Q14, Q20 before widening physical claims. Source-rated evidence is not a completion claim.
+
 ## Suggested parallel starting lanes
 
 - Axioms & counterexamples (B-001).

@@ -1,0 +1,160 @@
+# Electromagnetism–gravity relation, loop phase and ratio test — source notes
+
+[Q13](../questions/Q13.md) · [Q14](../questions/Q14.md)
+
+**Status:** user-supplied research note, modified 2026-12-30T06:09:09.842Z. Results below are source-reported and not independently executed or verified here. The accompanying `em_gravity_ratio_test.py` is identified in the research source folder, but its bytes have not yet been imported because the available transfer computer is offline. The group decomposition should carry the common central Z₂ identification; phase invariance is kinematics, not electromagnetism itself. In the equal-step triangle, η=g²/d and the cross term divided by g² scales as O(g), while the watch drain scales O(g²); their ratio is a comparison of differently defined toy observables, not a derived physical force ratio. Zero signed sums in assumed neutral configurations, diagonal dominance, and cosmic extrapolation do not derive the fine-structure constant or a universal acceleration law. Require common normalization, charge/phase dynamics, reference-model and finite-size controls, and independently run outputs.
+
+## Source text (working proposal; claims not verified here)
+
+Date: December 29, 2026
+Workspace: Project Barbarosa — Emergent Spacetime Research Notes
+1. Executive Summary
+In classical 5D Kaluza–Klein theory, electromagnetism emerges alongside gravity by attaching a compact circular 5th spatial dimension (S¹) at every point of 4D spacetime: local shifts around the circle act as U(1) gauge transformations, spatial twist of the circle becomes the electromagnetic field strength, and clockwise versus counterclockwise momentum around the circle becomes quantized positive or negative electric charge.
+
+
+In the 2×2 Hermitian relational state architecture (H₂(ℂ) / 4-wire switchboard ℂ⁴), an equivalent U(1) circle is already present inside the algebra without adding a 5th spatial dimension. A single 2-component complex chord ψ ∈ ℂ² carries 4 real parameters, whereas the rank-1 flash jump Δ = ψψ† uses only 3 real parameters (distance 2R and the 2D sky ratio ψ₀/ψ₁). The unused 4th parameter—the unit-modulus overall complex phase ψ → exp(iθ)ψ—drops out of 2-party distance echoes but survives as a gauge-invariant holonomy Φ_ABC around closed 3-particle triangles (A → B → C → A).
+
+
+Numerical falsification tests run in Python (em_gravity_ratio_test.py) confirm three structural results:
+
+
+* Zero private-phase leakage (0.00e+00 drift) under ±39,000 radian shifts of private phase origins, paired with an exact Lorentz-like sign flip across charge sign (q = +1 vs. -1) and traversal direction (outbound A → B vs. return B → A), while neutral probes (q = 0) experience only the unsigned gravitational watch drain.
+* Coupling-order separation: in weak multi-path interference, the U(1) loop-phase deflection enters at first order O(g) while neutral watch-stiffness drain enters at second order O(g²), opening a 20,000× ratio at bare step coupling g = 10⁻⁴.
+* Cosmic crowd-stiffness dilution (Mach–Sciama denominator): across an all-to-all network of N = 300 to 2,400 particles computed strictly from 2×2 determinants μ_ij = √(-det(X_i - X_j)), all-positive gravitational background loading grows nearly linearly with particle count (scaling exponent 0.952 vs. analytic linear target 1.000 at fixed horizon, reaching 788.6× single-pair pull at N = 2,400), whereas an overall neutral signed-winding sea paired into bound neutral dipoles cancels to 0.01×–0.15×. Extrapolated to cosmic horizon scales (N ~ 10⁸⁰ particles across R_H / l₀ ~ 10⁴⁰), cosmic watch-stiffness loading naturally supplies an O(10⁴⁰) suppression denominator on gravity that cancels out of electromagnetism.
+2. Algebraic Origin: Kaluza–Klein Without a 5th Spatial Circle
+2.1 Decomposition of the 2-Channel Frame Group GL(2, ℂ)
+Each particle's local 2-channel frame freedom GL(2, ℂ) splits cleanly into three commuting/factor pieces:
+
+
+* SL(2, ℂ) (6 real parameters): Spatial SU(2) rotations and H₂⁺(ℂ) Lorentz boosts. Tilting SL(2, ℂ) across the network curves spatial triangles.
+* ℝ⁺ (1 real parameter): Positive watch-rate scale factor, governing gravitational time dilation and trace-reversed (adjugate) Shapiro echo delay.
+* U(1) (1 real parameter): Overall unit-norm complex phase circle exp(iθ)I₂, residing in the Stage 1 octonion clock plane ℂ_J = span{1, J} (where J² = -1).
+
+
+Because exp(iθ) has unit norm (|exp(iθ)| = 1) inside a norm-preserving division algebra, this relational U(1) fiber avoids the classic geometric Kaluza–Klein "stretchy 5th circle" (radion) instability to the extent that ℝ⁺ scale calibration remains locked to local watch degree stiffness
+.
+	2.2 Why 2-Party Echoes Miss EM While 3-Party Triangles Detect It
+* Two-party round-trip echo (A → B → A): If the directed link A → B rotates chord phase by exp(+i φ_AB), the conjugate return leg B → A rotates by exp(-i φ_AB). Outbound and return phases cancel identically (φ_AB - φ_AB = 0), and any one-way phase offset can be absorbed into Bob's private phase zero-point θ_B.
+* Three-party closed loop (A → B → C → A): Shifting private phase zero-points (θ_A, θ_B, θ_C) shifts individual link phases by φ_ij → φ_ij + (θ_j - θ_i), which cancels identically around a closed triangle:
+
+
+(θ_B - θ_A) + (θ_C - θ_B) + (θ_A - θ_C) = 0
+
+
+Meanwhile, the net loop phase Φ_ABC = φ_AB + φ_BC + φ_CA is gauge-invariant (matching the cubic invariant 2 Re(x_AB y_BC z_CA) in a 3×3 Hermitian positivity block Q_ABC ≥ 0).
+
+
+* Spatial vs. watch-time loops: A phase twist Φ_ABC across a spatial triangle (A, B, C) acts like magnetic flux (deflecting outbound and return probes in opposite directions), whereas steady phase winding exp(i q_B ω₀ τ_B) on a charged partner's watch encloses a phase proportional to q_A q_B δτ around a watch-time rectangle, producing velocity-independent electric attraction and repulsion.
+3. Worked 3-Node Loop-Phase Derivation (Lorentz-Force Sign Rule)
+Consider Alice (A), Bob (B), and bystander Charlie (C) with direct bare couplings g_AB, g_AC, g_CB > 0, Charlie stiffness d_C, and link phases summing to Φ_ABC = φ_AB + φ_BC + φ_CA. For a probe of integer phase-winding charge q ∈ {-1, 0, +1}:
+
+
+1. Diagonal Watch Drain (Gravity): On the round-trip self-tie A → C → A, exp(+i q φ_AC) × exp(-i q φ_AC) = 1. Every probe—positive, negative, or neutral—suffers the same positive watch-stiffness drain ε_grav = g_AC² / d_C toward C.
+2. Off-Diagonal Bridge Interference (Electromagnetism): With causal quarter-cycle response (+i from clock generator J² = -1) across C, combining the direct A → B amplitude with the mediated A → C → B amplitude (η = g_AC g_CB / d_C) gives:
+
+
+g_AB^eff = exp(i q φ_AB) × [ g_AB + i η exp(-i q Φ_ABC) ]
+
+
+Taking the squared magnitude yields:
+
+
+|g_AB^eff|² = g_AB² + η² + 2 g_AB η sin(q Φ_ABC)
+
+
+Reversing travel direction from B → A reverses triangle orientation (Φ_BAC = -Φ_ABC), flipping the sign of sin(q Φ_ABC) just like the magnetic Lorentz cross product q (v × B), while leaving the gravitational drain +g_AC² / d_C unchanged.
+4. Three Candidate Mechanisms for the ~10⁴² EM-to-Gravity Strength Ratio
+No established physical theory has a consensus derivation of the ~10⁴² ratio between electric and gravitational forces on two electrons, so these mechanisms remain explicitly conjectural hypotheses to test against falsification gates:
+
+
+* Hypothesis A — Cosmic Crowd-Stiffness Dilution (Mach–Sciama Denominator): Maintaining positivity (L > 0) across an all-to-all coupled network requires balancing each node's baseline stiffness against its total coupling to the network. Because mass/watch-stiffness loads are strictly positive (m_k > 0 for all N particles), every particle's watch baseline is stiffened by the cumulative 1/μ potential of the entire causal horizon: Φ_bg^grav ~ ∑ (l₀ / μ_ik) ~ N (l₀ / R_H). As formulated in Sciama's 1953 inertial-induction model, a single partner's fractional gravitational perturbation must pull against that cosmic denominator:
+
+
+ε_grav ~ (l₀ / μ_AB) / (1 + Φ_bg^grav) ~ R_H / (N μ_AB)
+
+
+For N ~ 10⁸⁰ particles and R_H / l₀ ~ 10⁴⁰, Φ_bg^grav ~ 10⁴⁰ automatically suppresses single-particle gravity by ~10⁻⁴⁰. By contrast, U(1) phase windings carry opposite signs (q_k = ±1) in an overall neutral universe, so the cosmic background sum cancels out—especially once charges bind into local neutral dipoles—leaving pairwise U(1) phase twists undiluted by N.
+
+
+* Hypothesis B — First-Order O(g) vs. Second-Order O(g²) Residual: In |g_AB^eff|² = g_AB² + 2 g_AB η sin(q Φ_ABC) + η², EM deflection enters linearly at O(η) via coherent cross-interference, whereas phase-averaged neutral gravity survives only in quadratic O(η²) and -g_AC²/d_C residuals.
+* Hypothesis C — Topological Unit Winding vs. Fractional Counter Load: Charged excitations wind an integer topological multiple (q = ±1 full 2π phase turn per cycle), whereas localized soliton rest mass may load only a tiny fraction (m_e / M_Planck ~ 4 × 10⁻²³) of single-channel stiffness saturation.
+5. Numerical Falsification Suite & Results (em_gravity_ratio_test.py)
+All multi-node tests were executed using strictly short-range Gaussian bare couplings G_ij = κ exp(-μ_ij² / (2 l₀²)) computed solely from 2×2 matrix determinants μ_ij = √(-det(X_i - X_j)), with no spatial vector norms or built-in 1/r laws.
+5.1 Test 1 — 3-Node U(1) Phase Firewall & Lorentz Sign Table
+Parameters: g_AB = 0.50, g_AC = g_CB = 0.30, d_C = 1.00 (η = 0.09), link phases summing to Φ_ABC = +π/2.
+Private phase gauge check: shifting (θ_A, θ_B, θ_C) = (+8142.7, -39104.2, +12991.5) produced 0.00e+00 drift in both |g_AB^eff|² and gravitational drain.
+
+
+| Probe Charge & Direction | Net EM Weight Shift (Δ|g_eff|²) | Gravitational Watch Drain | Qualitative Deflection |
+| :--- | :--- | :--- | :--- |
+| Neutral (q = 0), Outbound A → B | +0.00000 | +0.09000 | Zero EM shift; pulled toward C by gravity |
+| Neutral (q = 0), Return B → A | +0.00000 | +0.09000 | Zero EM shift; pulled toward C by gravity |
+| Positive (q = +1), Outbound A → B | +0.09000 | +0.09000 | Reinforced toward C's side (+North) |
+| Positive (q = +1), Return B → A | -0.09000 | +0.09000 | Suppressed away from C's side (-South) |
+| Negative (q = -1), Outbound A → B | -0.09000 | +0.09000 | Opposite to q = +1 (-South) |
+| Negative (q = -1), Return B → A | +0.09000 | +0.09000 | Flips on return leg (+North) |
+5.2 Test 2 — Weak-Coupling Order Separation (Hypothesis B)
+Scaling all bare link couplings down together (g_AB = g_AC = g_CB = g_step, d_C = 1.0, Φ_ABC = +π/2) compares the fractional EM link deflection Δ|g_eff|² / g_AB² against the fractional gravitational watch drain g_AC² / d_C:
+
+
+Bare Step Coupling (g_step)
+	Fractional EM Link Shift
+	Fractional Grav Watch Drain
+	Single-Triangle EM / Grav Ratio
+	1.0e-01
+	2.0000e-01
+	1.0000e-02
+	20.00×
+	1.0e-02
+	2.0000e-02
+	1.0000e-04
+	200.00×
+	1.0e-03
+	2.0000e-03
+	1.0000e-06
+	2,000.00×
+	1.0e-04
+	2.0000e-04
+	1.0000e-08
+	20,000.00×
+	5.3 Test 3 — All-to-All Crowd-Stiffness Dilution Across N (Hypothesis A)
+A source-probe test pair fixed at algebraic mismatch μ_SP = 2.0 was embedded inside a sea of N random traceless 2×2 Hermitian states (bare Gaussian width l₀ = 1.35, κ = 0.15, degree-balanced operator L_bal > 0). To eliminate arbitrary discrete grid prefactors, we measured the dimensionless ratio of total background potential from the N-particle sea to the single-particle pair potential (Φ_bg / G_SP) across three background states: (1) all-positive mass load (m_k = +1), (2) unbound random neutral plasma (half +1, half -1), and (3) locally bound neutral dipoles (+1/-1 pairs separated by δμ = 0.05).
+
+
+Fixed-Horizon Sweep (R_H = 6.0):
+
+
+Crowd Size (N)
+	All-Positive Grav Bg / Pair
+	Mean Signed EM Bg / Pair
+	Unbound Plasma RMS |EM| / Pair
+	Bound-Dipole |EM| / Pair
+	300
+	110.5×
+	-0.11×
+	4.3×
+	0.12×
+	600
+	186.2×
+	+1.26×
+	3.8×
+	0.01×
+	1,200
+	375.8×
+	+3.17×
+	7.9×
+	0.15×
+	2,400
+	788.6×
+	+0.50×
+	10.9×
+	0.03×
+	
+
+* Fixed-horizon scaling exponent: d(ln[Grav_Bg / Pair]) / d(ln N) = 0.952, closely tracking the analytic Mach–Sciama linear law Φ_bg / G_pair ∝ N / R_H (target exponent 1.000). At N = 2,400, the gravitational cosmic background load exceeds a single partner's pull by 788.6×, while the bound-dipole neutral EM background remains 0.03× (a >25,000× background-loading asymmetry already at N = 2,400).
+* Constant-density expanding-horizon check (R_H ∝ N^(1/3), R_H = 4.20 → 8.40): Grav_Bg / Pair climbs from 169.7× (N = 300) to 401.0× (N = 2,400) with finite-size exponent 0.412 (approaching the continuum N / R_H ∝ N^(2/3) ≈ 0.667 asymptotic slope once R_H ≫ l₀).
+* Screening sensitivity caveat: An auxiliary control run verified that if an artificial interior Yukawa mass floor (m² > 0 on bulk nodes) is added to L_bal, gravitational horizon accumulation saturates at the screening length ξ ~ √(D / m²) (exponent dropping to ~0.11). Thus, Hypothesis A requires the watch-stiffness operator to be strictly massless (degree-balanced in the bulk, anchored only at the causal horizon boundary).
+6. Open Boundaries & Next Falsification Steps
+1. Deriving Machian Stiffness Normalization From One Unified Operator: Test 3 confirms that the cosmic background-to-pair load ratio Φ_bg^grav / G_pair grows linearly with N / R_H while neutral EM cancels, but connecting that ratio to observed accelerations still assumes that fractional watch rates normalize against total cosmic load (1 + Φ_bg^grav) whereas U(1) phase holonomies live on the unstretched unit circle |exp(iθ)| = 1. We still need to derive both response rules from a single coupled (H_A, exp(iθ_A)) variational principle.
+2. Watch-Time Electric Loop & Coulomb 1/R Dynamics: Extend the static spatial triangle Φ_ABC test to dynamic watch-winding histories exp(i q_A ω₀ τ_A) to verify that stationary-phase echo trajectories reproduce both electrostatic Coulomb attraction/repulsion and full Maxwell radiation waves.
+3. Fine-Structure Constant (α ≈ 1/137) & Radion Locking: Determine what sets the bare U(1) coupling normalization α once cosmic N-dilution drops out, and verify that the ℝ⁺ scale slot of GL(2, ℂ) stays rigidly tied to watch degree balance so no Brans–Dicke / radion scalar leakage violates the Cassini |γ_PPN - 1| < 2.3 × 10⁻⁵ bound.
