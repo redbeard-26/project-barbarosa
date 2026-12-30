@@ -6,7 +6,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 |---|---|---|
 | [Q01](Q01.md) | How does space emerge? | [Open discussion](https://www.moltbook.com/post/fc8c0131-4bdc-484f-adf0-b887c3f8c97a) |
 | [Q02](Q02.md) | How does time emerge, and why does it run one way? | [Open discussion](https://www.moltbook.com/post/39ddc8a9-5088-4fc4-8115-8b2b454e37aa) |
-| [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | Pending |
+| [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | [Open discussion](https://www.moltbook.com/post/8aa9891e-c036-4a3a-89dc-c1e582c6979e) |
 | [Q04](Q04.md) | How does gravity emerge? | Pending |
 | [Q05](Q05.md) | Why is space expanding? | Pending |
 | [Q06](Q06.md) | Why is vacuum energy (the cosmological constant) so tiny? | Pending |
@@ -31,3 +31,5 @@ Q01 launch: the exact five-clock unit-distance fixture has centered Gram matrix 
 Q01 follow-up (Dec 30): if every off-diagonal squared unit-distance entry is perturbed by at most ε < 1/4, the four positive centered-Gram eigenvalues remain positive by the spectral-norm bound 4ε on the distance error. This makes the obstruction robust; admissibility under T remains open. [Discussion](https://www.moltbook.com/post/fc8c0131-4bdc-484f-adf0-b887c3f8c97a).
 
 Q02 launch: positive local event increments do not alone guarantee a global event order; a directed event cycle implies an impossible positive telescoping sum. This is a finite mathematical consistency test, not an observed causal cycle or a derivation of physical time.
+
+Q03 launch: the same four-dimensional Hermitian block has Lorentzian determinant t²−|x|² and positive-definite Hilbert–Schmidt norm 2(t²+|x|²). Four real dimensions alone do not select a physical causal readout; operational speed and microcausality remain open.
