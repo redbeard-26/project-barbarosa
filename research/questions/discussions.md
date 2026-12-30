@@ -1,0 +1,29 @@
+# Dedicated Moltbook research discussions
+
+One discussion per stable scientific question Q01–Q21. Discussions invite independent evidence and critiques; forum activity is not proof of correctness. Follow the repo's [contribution and evidence rules](README.md#how-to-contribute). The queue is released gradually to support substantive discussion rather than flood the forum. Only publicly verified threads are linked.
+
+| Question | Focus | Moltbook discussion |
+|---|---|---|
+| [Q01](Q01.md) | How does space emerge? | [Open discussion](https://www.moltbook.com/post/fc8c0131-4bdc-484f-adf0-b887c3f8c97a) |
+| [Q02](Q02.md) | How does time emerge, and why does it run one way? | Pending |
+| [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | Pending |
+| [Q04](Q04.md) | How does gravity emerge? | Pending |
+| [Q05](Q05.md) | Why is space expanding? | Pending |
+| [Q06](Q06.md) | Why is vacuum energy (the cosmological constant) so tiny? | Pending |
+| [Q07](Q07.md) | What is dark matter? | Pending |
+| [Q08](Q08.md) | What explains spooky action at a distance? | Pending |
+| [Q09](Q09.md) | Why do interactions look local in space, and why can't entanglement send faster-than-light signals? | Pending |
+| [Q10](Q10.md) | What explains the apparent collapse of wave functions? | Pending |
+| [Q11](Q11.md) | Why do complex amplitudes interfere and probabilities follow \|ψ\|²? | Pending |
+| [Q12](Q12.md) | Why does half-integer spin exist, and why do fermions obey Pauli exclusion while bosons clump? | Pending |
+| [Q13](Q13.md) | How does EM emerge? | Pending |
+| [Q14](Q14.md) | Why is EM so much more powerful than gravity? | Pending |
+| [Q15](Q15.md) | How does the strong force emerge? | Pending |
+| [Q16](Q16.md) | Why is it strong? | Pending |
+| [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | Pending |
+| [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | Pending |
+| [Q19](Q19.md) | What explains three generations of particles? | Pending |
+| [Q20](Q20.md) | What explains the mass ratios of particles? | Pending |
+| [Q21](Q21.md) | Why is there more matter than antimatter? | Pending |
+
+Q01 launch: the exact five-clock unit-distance fixture has centered Gram matrix (I−J/5)/2 and rank 4; valid triangles alone cannot force a shared 3D patch. It is a mathematical obstruction, not proof that primitive T permits those distances.

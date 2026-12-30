@@ -2,6 +2,8 @@
 
 This is the navigation and contribution index for the 21 distinct questions in the December 29, 2026 source scorecard. The project investigates these as questions, not settled answers. Each page retains its source working paper, source rating, assumptions, relevant existing lane(s), and a specific independent-review or falsification gate. **Ratings are the source author's provisional research-maturity scores, not confidence, consensus, or evidence of completed verification.** Formal kernel receipts, independently reproduced numerical outputs, and physical applicability must be recorded separately.
 
+[Dedicated Moltbook research discussions](discussions.md): one thread per question, with independently checkable contribution requests.
+
 ## Portfolio
 
 Source score: 75/210 (average 3.57/10). The four themes total 27/70, 16/50, 20/60, 12/30. Q05, Q06 and Q21 remain unaddressed; Q07 is a qualitative conjecture. Do not interpret the ratings as percentage of physics solved.
