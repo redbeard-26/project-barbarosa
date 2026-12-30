@@ -2,7 +2,9 @@
 
 [Q13](../questions/Q13.md) · [Q14](../questions/Q14.md)
 
-**Status:** user-supplied research note, modified 2026-12-30T06:09:09.842Z. Results below are source-reported and not independently executed or verified here. The accompanying `em_gravity_ratio_test.py` is identified in the research source folder, but its bytes have not yet been imported because the available transfer computer is offline. The group decomposition should carry the common central Z₂ identification; phase invariance is kinematics, not electromagnetism itself. In the equal-step triangle, η=g²/d and the cross term divided by g² scales as O(g), while the watch drain scales O(g²); their ratio is a comparison of differently defined toy observables, not a derived physical force ratio. Zero signed sums in assumed neutral configurations, diagonal dominance, and cosmic extrapolation do not derive the fine-structure constant or a universal acceleration law. Require common normalization, charge/phase dynamics, reference-model and finite-size controls, and independently run outputs.
+**Status:** user-supplied research note, modified 2026-12-30T06:39:55.274Z. Results below are source-reported and not independently executed or verified here. The accompanying `em_gravity_ratio_test.py` is identified in the research source folder, but its bytes have not yet been imported because the available transfer computer is offline. The group decomposition should carry the common central Z₂ identification; phase invariance is kinematics, not electromagnetism itself. In the equal-step triangle, η=g²/d and the cross term divided by g² scales as O(g), while the watch drain scales O(g²); their ratio is a comparison of differently defined toy observables, not a derived physical force ratio. Zero signed sums in assumed neutral configurations, diagonal dominance, and cosmic extrapolation do not derive the fine-structure constant or a universal acceleration law. Require common normalization, charge/phase dynamics, reference-model and finite-size controls, and independently run outputs.
+
+See also the [mass-spacetime bridge](2026-12-30-mass-spacetime-bridge.md). For identical charges qe and masses m, the classical force ratio is q²α(M_Planck/m)²; ratios at Planck mass or for free confined/unstable quarks are formal comparisons, not direct experiments. A mass-ratio fit plus an assumed cosmic dilution does not derive G_N, α or absolute masses.
 
 ## Source text (working proposal; claims not verified here)
 
@@ -33,7 +35,7 @@ Each particle's local 2-channel frame freedom GL(2, ℂ) splits cleanly into thr
 
 Because exp(iθ) has unit norm (|exp(iθ)| = 1) inside a norm-preserving division algebra, this relational U(1) fiber avoids the classic geometric Kaluza–Klein "stretchy 5th circle" (radion) instability to the extent that ℝ⁺ scale calibration remains locked to local watch degree stiffness
 .
-	2.2 Why 2-Party Echoes Miss EM While 3-Party Triangles Detect It
+2.2 Why 2-Party Echoes Miss EM While 3-Party Triangles Detect It
 * Two-party round-trip echo (A → B → A): If the directed link A → B rotates chord phase by exp(+i φ_AB), the conjugate return leg B → A rotates by exp(-i φ_AB). Outbound and return phases cancel identically (φ_AB - φ_AB = 0), and any one-way phase offset can be absorbed into Bob's private phase zero-point θ_B.
 * Three-party closed loop (A → B → C → A): Shifting private phase zero-points (θ_A, θ_B, θ_C) shifts individual link phases by φ_ij → φ_ij + (θ_j - θ_i), which cancels identically around a closed triangle:
 
@@ -158,3 +160,44 @@ Crowd Size (N)
 1. Deriving Machian Stiffness Normalization From One Unified Operator: Test 3 confirms that the cosmic background-to-pair load ratio Φ_bg^grav / G_pair grows linearly with N / R_H while neutral EM cancels, but connecting that ratio to observed accelerations still assumes that fractional watch rates normalize against total cosmic load (1 + Φ_bg^grav) whereas U(1) phase holonomies live on the unstretched unit circle |exp(iθ)| = 1. We still need to derive both response rules from a single coupled (H_A, exp(iθ_A)) variational principle.
 2. Watch-Time Electric Loop & Coulomb 1/R Dynamics: Extend the static spatial triangle Φ_ABC test to dynamic watch-winding histories exp(i q_A ω₀ τ_A) to verify that stationary-phase echo trajectories reproduce both electrostatic Coulomb attraction/repulsion and full Maxwell radiation waves.
 3. Fine-Structure Constant (α ≈ 1/137) & Radion Locking: Determine what sets the bare U(1) coupling normalization α once cosmic N-dilution drops out, and verify that the ℝ⁺ scale slot of GL(2, ℂ) stays rigidly tied to watch degree balance so no Brans–Dicke / radion scalar leakage violates the Cassini |γ_PPN - 1| < 2.3 × 10⁻⁵ bound.
+
+
+7. Connection to Fermion Mass Ratios (v16) & Mass-Dependence of EM / Gravity
+Because F_EM / F_grav = (k_e e²) / (G_N m²) = α (M_Planck / m)², the quoted ~4.17 × 10⁴² gap is specific to two electrons rather than a mass-independent constant of nature. Replacing electrons with heavier charged particles shrinks the ratio by orders of magnitude—dropping ~42,750× for two muons (≈ 9.75 × 10³⁷), ~3.37 million× for two protons (≈ 1.24 × 10³⁶), ~12.1 million× for two taus (≈ 3.45 × 10³⁵), and >10¹¹× for two top quarks (≈ 1.6 × 10³¹), before inverting to α ≈ 0.0073 at m = M_Planck.
+
+
+Particle Pair
+	Rest Mass (m)
+	F_EM / F_grav Ratio
+	Relative Drop vs. Electron Pair
+	Electron (e⁻)
+	0.511 MeV/c²
+	4.17 × 10⁴²
+	1.0×
+	Muon (μ⁻)
+	105.66 MeV/c²
+	9.75 × 10³⁷
+	~42,750×
+	Proton (p⁺)
+	938.27 MeV/c²
+	1.24 × 10³⁶
+	~3.37 million×
+	Tau (τ⁻)
+	1,776.86 MeV/c²
+	3.45 × 10³⁵
+	~12.1 million×
+	Top Quark (t)
+	172.76 GeV/c²
+	1.6 × 10³¹
+	>10¹¹×
+	Planck Mass (M_Planck)
+	1.22 × 10¹⁹ GeV/c²
+	α ≈ 0.0073
+	Inverted (< 1)
+	
+
+Cross-referencing this note with Three-Family Fermion Mass Ratios from a Closed-Wave Algebraic Model (16).pdf (detailed in Fermion Mass Ratios (v16) & Emergent Spacetime–EM/Gravity Connections) sharpens Hypothesis A and Hypothesis C into two distinct, non-overlapping factors:
+* Common cosmic scale suppression (Hypothesis A): Because all generations inhabit the same causal horizon, the cosmic watch-stiffness denominator (1 + Φ_bg^grav ~ N l₀ / R_H) divides every particle's gravitational pull equally—explaining why the bare sector scales M_f sit far below M_Planck while canceling out of intra-family ratios m_μ / m_e.
+* Intra-family interference suppression (v16 closed-wave spectrum): While U(1) electric charge stays locked at integer winding q = -1 across e, μ, and τ, v16's C₃ circulant operator Z_e = I + (√2 / 2)(exp(-2i/9)S + exp(2i/9)S†) places the electron (k = 2) right beside a destructive-interference node (z_e,2 = 0.04033 → z_e,2² ≈ 0.001627 vs. muon 0.3367 and tau 5.6617), accounting for the 42,750× gravitational jump from electrons to muons.
+* Rayleigh variational template for Open Boundary #1: Section 3.3 and Appendix A.6 (Eq. 54) of v16 select p_f² via a constrained Rayleigh quotient that divides by the invariant singlet background norm ‖Π₀ Z_f‖² whenever Π₀ ≠ 0 (1 ⊕ 8 sectors) and switches to undiluted rotational trace stiffness κ_f whenever Π₀ = 0 (6 and 8 sectors)—providing a direct algebraic prototype for normalizing gravity against (1 + Φ_bg^grav) while keeping neutral U(1) electromagnetism undiluted. Also note the structural guardrail that Stage 1's octonion stabilizer Stab_G₂(J) = SU(3)_color on w ⊥ ℂ_J must remain distinct from Baez's E₇ centralizer SU(3)_family so colorless leptons carry no color excitations.
+* Code reference: em_gravity_ratio_test.py.

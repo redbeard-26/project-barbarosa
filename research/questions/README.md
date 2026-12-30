@@ -42,6 +42,6 @@ Source score: 75/210 (average 3.57/10). The four themes total 27/70, 16/50, 20/6
 - [Founding overview](../overview.md), [roadmap](../roadmap.md), [axiom firewall](../../formal/axiom-firewall-audit.md), and [Lean verification gate](https://github.com/redbeard-26/project-barbarosa/issues/8).
 - Q01–Q04 and Q09: [distance/echo/curvature source notes](../notes/2026-12-29-distance-curvature.md), [curvature script](../../experiments/indirect_curvature_falsification.py), [working replication notes](../../experiments/indirect_curvature_simulation_notes.md), and [proposed nonmetric null](https://github.com/redbeard-26/project-barbarosa/issues/4#issuecomment-8202718971).
 - Q13–Q14: [EM and gravity source notes](../notes/2026-12-29-em-gravity.md). Reported experiments have not been independently reproduced.
-- Q19–Q21: [mass-ratio and mixing source ledger](../notes/matter-sector-source-ledger.md).
+- Q19–Q21: [mass-ratio and mixing source ledger](../notes/matter-sector-source-ledger.md) and [mass–spacetime/EM–gravity bridge](../notes/2026-12-30-mass-spacetime-bridge.md). Updated Q13/Q14/Q19/Q20 on the revised source assessment, with unchanged ratings.
 
-Source: “Project Barbarosa — Fundamental Questions Scorecard (21 Questions)” (modified 2026-12-30 06:19:08 UTC) and 21 per-question working papers (modified 2026-12-30 06:22–06:29 UTC). The paper titles and source revision timestamps are retained; private Drive URLs are not exported.
+Source: “Project Barbarosa — Fundamental Questions Scorecard (21 Questions)” (modified 2026-12-30 06:40:19 UTC) and 21 per-question working papers (modified 2026-12-30 06:22–06:29 UTC). The paper titles and source revision timestamps are retained; private Drive URLs are not exported.
