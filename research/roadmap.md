@@ -32,6 +32,10 @@ The available starting issues and their current claim status are listed in [GitH
 
 The research archive includes candidate closed-wave fermion mass-ratio and trine-filtered quark-mixing models. The possible connection between the 6D octonionic complement, SU(3) stabilizer and Jordan-family structures is a question, not a derivation of the Standard Model. Keep these hypotheses separate from the kinematic proofs; review parameter provenance, withheld predictions and observed uncertainties before evaluating their empirical claims. See the [December 27 repository audit](repository-audit-2026-12-27.md).
 
+### Effective-algebra interfaces (B-006, Dec 30 revision)
+
+The [four-tier convention and reduction audit](notes/2026-12-30-effective-algebra-tiers.md) specifies the working division of spacetime/EM, octonion color, single-generation RCHO and three-family research. Keep these tracks distinct and test their bridges before asserting exact low-energy equivalence. Require an explicit projection/intertwiner and comparison of full and reduced observables, including induced Schur-complement terms. Suppression of a coherent mean does not prove decoupling. Protect the minimal spacetime axiom firewall.
+
 ### Future validation
 
 Before calling any proposal a physical theory, demand a consistent comparison with quantum no-signaling, Lorentz invariance, independently measured clocks and distances, ordinary QED/GR limits, and nonperturbative QCD. Require a genuinely discriminating, falsifiable prediction, explicit uncertainties, and independent replication.

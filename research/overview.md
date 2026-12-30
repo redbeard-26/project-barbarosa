@@ -46,6 +46,10 @@ For weak-field gravity, compare the trace-reversed spin-2 coupling and light def
 
 QCD confinement motivated the relational idea, but group symmetry alone cannot imply confinement, a mass gap, or a femtometre scale. Actual gauge-invariant dynamics, string breaking, and observed hadronic and atomic behavior are constraints. Do not identify a change in effective description with an avoided crossing unless the relevant states and couplings have been justified. Relational entanglement does not imply superluminal messaging.
 
+## Four-tier effective-algebra convention (Dec 30 source revision)
+
+Use the minimal H₂(C_J) × U(1) spacetime/EM arena for macroscopic geometry and gravity; use O (or its complexification) for the clock filter and color candidates; use R⊗C⊗H⊗O for a one-generation gauge representation; use the closed-wave H₃(C)/C₃ sector for family ratios and mixing. Preserve the minimal Lean axioms and do not impose the full gauge fiber on the core. This is a proposed organization of effective descriptions, not four proven nested physical quotient algebras. Clock-plane projection alone does not preserve arbitrary products, and projecting out a channel can differ from integrating it out. [Four-tier source revision and exact reduction checks](notes/2026-12-30-effective-algebra-tiers.md) state the maps and independent verification gates. The five imported Python benchmarks are source artifacts, not independently reproduced physics.
+
 ## What would count as progress?
 
 A precise definition of T and its admissible relations; a theorem or counterexample about information invariance; verified clock-filter/geometry lemmas with assumptions exposed; a reproducible model with stable localized modes and a well-defined operational geometry; then recovery of measured physics and a distinct falsifiable prediction. Failure to recover a known limit is useful evidence.
