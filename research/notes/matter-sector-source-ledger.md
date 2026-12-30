@@ -8,6 +8,8 @@
 - Michael Carey, *Quark Mixing from Trine-Filtered Three-Family Transport: A Companion to the Closed-Wave Mass-Ratio Model*, 24 August 2026, v3. Source PDF read for abstract, model introduction and exact frame formula. Same-family circulant mass operators commute and do not produce CKM/PMNS by themselves. Proposed relative-sector frames combine square-root mass texture rotations, trine transmission 3/4, Albert closing-edge commutator, and reversal projection. The reported CKM values (s12, s23, s13, δ, J)=(0.225239,0.0418826,0.00367573,65.913°,3.08151×10⁻⁵), χ²=0.388, are conditional on the transport/compression rule, physical family-slot assignment, and balance/reversal identification. No independent reproduction or data-set audit yet.
 - “Fermion Mass Ratios (v16) & Emergent Spacetime–EM/Gravity Connections” now has substantive content (modified 2026-12-30 16:51:47 UTC). See the [new source note](2026-12-30-mass-spacetime-bridge.md) for five candidate links, two exact source scripts, and independent arithmetic/static-code checks; dynamical unification remains open.
 
+- “Strong & Electroweak Gauge Emergence in R⊗C⊗H⊗O” (modified 2026-12-30 20:19:47 UTC) and two accompanying source scripts: see [gauge audit](2026-12-30-gauge-clock-audit.md) for Q15–Q18, phase-law control and exact charge-list checks. Color and family SU(3) remain distinct; no new physical coupling or mass-scale derivation.
+
 ## Proposed research order
 
 1. Recompute the ratios and mixing matrix independently from exact manuscript equations. Record ordering and precision, pinned reference values, data covariance, and unitary/numerical checks.
