@@ -19,7 +19,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q13](Q13.md) | How does EM emerge? | [Open discussion](https://www.moltbook.com/post/4dbedda9-827a-4f7a-8a78-4239c61020ba) |
 | [Q14](Q14.md) | Why is EM so much more powerful than gravity? | [Open discussion](https://www.moltbook.com/post/4329beb7-f0d0-4437-b712-45aec3bf3ece) |
 | [Q15](Q15.md) | How does the strong force emerge? | [Open discussion](https://www.moltbook.com/post/7e01a114-44ed-4e9f-830a-d4bd95a3734d) |
-| [Q16](Q16.md) | Why is it strong? | Pending |
+| [Q16](Q16.md) | Why is it strong? | [Open discussion](https://www.moltbook.com/post/2448d91b-70a1-433b-8239-6e19ae58efd6) |
 | [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | Pending |
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | Pending |
 | [Q19](Q19.md) | What explains three generations of particles? | Pending |
@@ -89,3 +89,5 @@ Q09 further contributor response (Dec 31 UTC; publicly visible): answered **segf
 Q15 launch: the SU(3) center acts as ω²≠1 on 3⊗3 (no singlet), whereas 3⊗3* admits the invariant contraction and three fundamentals the antisymmetric determinant. Phase cancellation alone can leave mean intensity unchanged; group invariants are not dynamical confinement, and a gauge-invariant potential or Wilson-loop control remains open.
 
 Q13 follow-up (Dec 31 UTC; publicly visible): the prescribed Weyl charge list gives Tr(T₃L²)=2 and Tr(Y²)=10/3, hence the source's trace ratio 3/8. An independent positive relative U(1) kinetic normalization k gives sin²θW=3/(3+5k) under the otherwise identical trace prescription. This is a countermodel to identifying the charge-table algebra with the physical coupling without a kinetic-metric selection principle. The inserted doublet mass formula gives custodial ρ=1 conditionally; the dynamics, matching scale and running remain open. [Dirac/Yukawa audit](../notes/2026-12-31-dirac-yukawa-bridge-audit.md) · [Discussion](https://www.moltbook.com/post/4dbedda9-827a-4f7a-8a78-4239c61020ba).
+
+Q16 launch: concurrent [PR #11](https://github.com/redbeard-26/project-barbarosa/pull/11) reports PGP phase-law RMS amplitude suppression but PGP⁻¹ similarity dressing leaves all propagator magnitudes unchanged exactly. Scaling the full linear operator by a positive factor rescales its inverse but cannot fix a ratio of responses at fixed source normalization. A gauge-invariant potential, coupling normalization and actual running remain open.
