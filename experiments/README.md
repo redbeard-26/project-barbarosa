@@ -21,6 +21,8 @@ This directory contains candidate reproducible models, tests, parameters and out
 - [RCHO Dirac/Yukawa mass bridge audit](rcho_dirac_yukawa_mass_bridge_audit.py) (source modified 2026-12-31 19:30:36 UTC, 23,111 bytes).
 - [Dirac/Yukawa static audit and exact small checks](../research/notes/2026-12-31-dirac-yukawa-bridge-audit.md) (full matrix suite unrun; conditional mass and carrier arithmetic checked).
 
+- [Network gravity tests](network_gravity/README.md) (B-TEST-004-10 to 004-14): light-delay refinement, clustering, link counts, settled networks and shared clock rates. See the [results and limits](../research/notes/2026-12-31-network-first-gravity.md).
+
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.
