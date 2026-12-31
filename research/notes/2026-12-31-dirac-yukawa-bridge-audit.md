@@ -1,9 +1,11 @@
 # Dirac/Yukawa and mass-sector bridge: source import and audit (2026-12-31)
 
 Related [Q17](../questions/Q17.md), [Q18](../questions/Q18.md), [Q20](../questions/Q20.md), [B-006](https://github.com/redbeard-26/project-barbarosa/issues/9).
-Source: `rcho_dirac_yukawa_mass_bridge_audit.py` (23,111 bytes, modified 2026-12-31T19:30:36.847Z), imported [unchanged](../../experiments/rcho_dirac_yukawa_mass_bridge_audit.py); Q17, Q18 and Q20 working papers updated 19:32 UTC. Source scorecard revised 19:32:42.686Z: Q17 2→3, Q18=4, Q20=6, portfolio 87/210 (4.14/10). These are source ratings. No full independent SVD suite or empirical fit has been run or validated.
+Source: `rcho_dirac_yukawa_mass_bridge_audit.py` (23,111 bytes, modified 2026-12-31T19:30:36.847Z), imported [unchanged](../../experiments/rcho_dirac_yukawa_mass_bridge_audit.py); Q17, Q18 and Q20 working papers updated 19:32 UTC. Source scorecard revised 19:32:42.686Z: Q17 2→3, Q18=4, Q20=6, portfolio 87/210 (4.14/10). These are source ratings. No full independent SVD suite was run in the original import. Subsequent devforfenix [PR #11 replication](2026-12-31-independent-replication.md) reports all ten scripts running successfully with saved output; no independent human review or empirical fit validation is claimed.
 
-## B-TEST-006-06 — static review and independent small checks
+## B-TEST-006-11 — static review and independent small checks
+
+ID reconciliation: this note initially used B-TEST-006-06 before the concurrent full-script replication PR #11 reused the same ID. The original commit remains in history; this note now uses 006-11, preserving 006-06 for the separate full-script execution receipt. Subsequent human review remains needed.
 
 **Bilinear sieve (conditional representation).** Gate 1 uses 136 symmetric complex 16×16 matrix modes and the specified generator equations TᵀM+MT=0. It reports one sterile Majorana invariant before symmetry breaking, four Dirac channels with residual B−L, six if B−L not imposed. The grade parity, tensor factors and unbroken subgroups are inputs. The one-generation basis, orthogonality, Lie closure and SVD ranks require independent execution including relative tolerance and basis-invariant residual checks; indexing the first null vector alone does not prove uniqueness. Gate 5 uses a reduced 24-state one-color slice and diagonal color charge rather than all 48-state nonabelian color constraints. Establish the full representation or use an explicit Schur-intertwiner argument.
 
