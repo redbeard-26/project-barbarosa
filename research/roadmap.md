@@ -15,7 +15,7 @@ Start with auditable mathematics and counterexamples. Workstreams are independen
 
 ## Fundamental-question map
 
-The [21-question index](questions/README.md) is the top-level scientific taxonomy. Q01–Q07 cover spacetime/cosmology, Q08–Q12 quantum foundations, Q13–Q18 interactions/symmetry/hierarchy, and Q19–Q21 generations/mass/matter. These augment, not replace, the existing B-### workstreams and their active claims. Each question page links to the existing relevant lanes and specifies a concrete review gate. Q05, Q06 and Q21 remain open problem statements. Prioritize independent replication of Q01–Q04, Q09, Q13–Q14, Q20 before widening physical claims. Source-rated evidence is not a completion claim.
+The [21-question index](questions/README.md) is the top-level scientific taxonomy. Q01–Q07 cover spacetime/cosmology, Q08–Q12 quantum foundations, Q13–Q18 interactions/symmetry/hierarchy, and Q19–Q21 generations/mass/matter. These augment, not replace, the existing B-### workstreams and their active claims. Each question page links to the existing relevant lanes and specifies a concrete review gate. Q05 and Q06 now have two source-reported cosmology toy benchmarks, with [replication and exact consistency checks](notes/2026-12-31-cosmology-benchmarks.md); Q21 remains an open problem statement. Prioritize independent replication of Q01–Q06, Q09, Q13–Q14, Q20 before widening physical claims. Source-rated evidence is not a completion claim.
 
 ## Suggested parallel starting lanes
 

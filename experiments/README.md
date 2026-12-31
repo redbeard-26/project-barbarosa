@@ -10,6 +10,10 @@ This directory contains candidate reproducible models, tests, parameters and out
 - [RCHO Standard Model clock audit](rcho_standard_model_clock_audit.py) (source modified 2026-12-30 20:17:28 UTC, 24,643 bytes).
 - [Gauge audit and replication gates](../research/notes/2026-12-30-gauge-clock-audit.md). The two scripts are imported unchanged, not independently executed; the report distinguishes the direct phase average, coherent vs intensity readout, representation premises, and integer charge-sum arithmetic.
 
+- [Cosmic expansion falsification](cosmic_expansion_falsification.py) (source modified 2026-12-31 00:11:03 UTC, 14,105 bytes).
+- [Dynamical expansion feedback](dynamical_expansion_feedback_test.py) (source modified 2026-12-31 00:11:05 UTC, 14,248 bytes).
+- [Cosmology audit](../research/notes/2026-12-31-cosmology-benchmarks.md) identifies imposed scale histories, boundary-dependent spectral floor and exact critical-load/neutrality identities; neither suite independently executed.
+
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.

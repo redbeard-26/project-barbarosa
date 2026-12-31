@@ -50,6 +50,10 @@ QCD confinement motivated the relational idea, but group symmetry alone cannot i
 
 Use the minimal H₂(C_J) × U(1) spacetime/EM arena for macroscopic geometry and gravity; use O (or its complexification) for the clock filter and color candidates; use R⊗C⊗H⊗O for a one-generation gauge representation; use the closed-wave H₃(C)/C₃ sector for family ratios and mixing. Preserve the minimal Lean axioms and do not impose the full gauge fiber on the core. This is a proposed organization of effective descriptions, not four proven nested physical quotient algebras. Clock-plane projection alone does not preserve arbitrary products, and projecting out a channel can differ from integrating it out. [Four-tier source revision and exact reduction checks](notes/2026-12-30-effective-algebra-tiers.md) state the maps and independent verification gates. The five imported Python benchmarks are source artifacts, not independently reproduced physics.
 
+### Cosmology update (Dec 31 UTC)
+
+New Tier 1 source simulations address Q05/Q06 via homogeneous adjugate echo dressing, a horizon-pinned response operator, and a reduced collective expansion coordinate. [Source audit](notes/2026-12-31-cosmology-benchmarks.md) separates an imposed scale history and critical-load identity from an independent dynamical prediction; positive pinned-boundary eigenvalues and shift-invariant differences alone do not determine observed vacuum stress. The original scripts are imported unchanged and await independent replication.
+
 ## What would count as progress?
 
 A precise definition of T and its admissible relations; a theorem or counterexample about information invariance; verified clock-filter/geometry lemmas with assumptions exposed; a reproducible model with stable localized modes and a well-defined operational geometry; then recovery of measured physics and a distinct falsifiable prediction. Failure to recover a known limit is useful evidence.
