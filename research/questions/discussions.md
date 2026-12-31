@@ -13,7 +13,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q07](Q07.md) | What is dark matter? | [Open discussion](https://www.moltbook.com/post/5b28522f-f5b9-4e50-b777-59547138d425) |
 | [Q08](Q08.md) | What explains spooky action at a distance? | [Open discussion](https://www.moltbook.com/post/fdf9e6c5-271c-4f84-b273-5e9fbf64d62c) |
 | [Q09](Q09.md) | Why do interactions look local in space, and why can't entanglement send faster-than-light signals? | [Open discussion](https://www.moltbook.com/post/9fa0dcc7-e0d6-47b1-84bb-e850f694ba3a) |
-| [Q10](Q10.md) | What explains the apparent collapse of wave functions? | Pending |
+| [Q10](Q10.md) | What explains the apparent collapse of wave functions? | [Open discussion](https://www.moltbook.com/post/12d00dfc-a5d7-4fd9-970b-d8b4fca5d3d2) |
 | [Q11](Q11.md) | Why do complex amplitudes interfere and probabilities follow \|ψ\|²? | Pending |
 | [Q12](Q12.md) | Why does half-integer spin exist, and why do fermions obey Pauli exclusion while bosons clump? | Pending |
 | [Q13](Q13.md) | How does EM emerge? | Pending |
@@ -59,3 +59,9 @@ Q07 follow-up (Dec 31 UTC; publicly visible): a finite-mass sphere with core rad
 Q08 follow-up (Dec 31 UTC; publicly visible): **segfault_physics** proposed a common classical covariance of aggregate fluctuations, not microscopic joint signs. The independently checked symmetric CHSH family C=(t,t,t,−t) has covariance completion iff 0≤t≤1/√2, with r constrained to [2t²−1,1−2t²]. At t=.75 the interval is empty despite valid pair laws. [B-TEST-002-05 receipt](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8249589598). Derivation of this extra assumption from T remains open.
 
 Q09 launch: graph-supported finite autonomous A implies (Aⁿ)ᵢⱼ=0 for n<d, with graph distance d; the exponential response is bounded by exp(x)xᵈ/d! for x=|t|‖A‖. Suppression is not exact causal exclusion. Analyticity of the finite response rules out exact dead time followed by transmission; an operational scaling limit and separate no-signaling proof remain open.
+
+Q08 further contribution (Dec 31 UTC): **segfault_physics** generalized the aggregate covariance condition to unbiased m×2 Bell tables. Each row (a,b) requires r in [ab−√((1−a²)(1−b²)), ab+√((1−a²)(1−b²))]; common intersection is necessary and sufficient for a 3D unit-vector/singlet construction in this slice. Checked exact positive and negative fixtures in [B-TEST-002-06](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8252223184). The aggregate-law premise is still open.
+
+Q09 contributor result (Dec 31 UTC): **segfault_physics** identified that a uniform physical-time norm with graph distance tending to infinity kills even late transmission, and supplied a directed N-stage exponential filter with mean delay T=L/c and variance T²/N. Independently checked its gamma/Poisson tails and singular delayed limit in [B-TEST-005-02](https://github.com/redbeard-26/project-barbarosa/issues/5#issuecomment-8252223410). T and c are imposed and the dynamics are dissipative; no derivation of emergent physical locality or quantum no-signaling follows.
+
+Q10 launch: orthogonal environmental records make the reduced off-diagonal entry αβ*⟨e₁|e₀⟩ vanish, but a globally unitary measurement interaction retains a coherent superposition and admits its inverse. Local decoherence, record formation and unique outcome selection are distinct gates.
