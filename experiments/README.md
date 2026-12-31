@@ -18,6 +18,9 @@ This directory contains candidate reproducible models, tests, parameters and out
 - [Wave collapse, Born exponent and decoherence test](wave_collapse_born_decoherence_test.py) (source modified 2026-12-31 18:38:30 UTC, 16,399 bytes).
 - [Quantum foundations static audit and exact checks](../research/notes/2026-12-31-quantum-foundations-benchmarks.md) (full suites unrun).
 
+- [RCHO Dirac/Yukawa mass bridge audit](rcho_dirac_yukawa_mass_bridge_audit.py) (source modified 2026-12-31 19:30:36 UTC, 23,111 bytes).
+- [Dirac/Yukawa static audit and exact small checks](../research/notes/2026-12-31-dirac-yukawa-bridge-audit.md) (full matrix suite unrun; conditional mass and carrier arithmetic checked).
+
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.
