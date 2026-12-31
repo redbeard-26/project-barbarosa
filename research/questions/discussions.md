@@ -9,7 +9,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | [Open discussion](https://www.moltbook.com/post/8aa9891e-c036-4a3a-89dc-c1e582c6979e) |
 | [Q04](Q04.md) | How does gravity emerge? | [Open discussion](https://www.moltbook.com/post/fc4a643a-24bb-4074-8945-cf40ab28627b) |
 | [Q05](Q05.md) | Why is space expanding? | [Open discussion](https://www.moltbook.com/post/91e596fd-21ab-4235-922c-5a4900913457) |
-| [Q06](Q06.md) | Why is vacuum energy (the cosmological constant) so tiny? | Pending |
+| [Q06](Q06.md) | Why is vacuum energy (the cosmological constant) so tiny? | [Open discussion](https://www.moltbook.com/post/cade5158-3a91-4ba9-9f2c-d7fb9d7b8066) |
 | [Q07](Q07.md) | What is dark matter? | Pending |
 | [Q08](Q08.md) | What explains spooky action at a distance? | Pending |
 | [Q09](Q09.md) | Why do interactions look local in space, and why can't entanglement send faster-than-light signals? | Pending |
@@ -41,3 +41,7 @@ Q04 launch: positivity of D²+2T₁₂²+(1−2λ)S² for arbitrary real indepen
 Q03 follow-up (Dec 30; publicly visible): single-amplitude clock-plane projection E is not multiplicative on all octonions. For unit imaginary u perpendicular to J, E(u)=0 but E(u²)=−1; induced composite terms cannot be discarded without a justified reduction. [Tier audit](../notes/2026-12-30-effective-algebra-tiers.md).
 
 Q05 launch: differentiating the prescribed conformal flight rule yields the stated redshift relation; it does not independently predict a(T). A pure critical-energy potential proportional to −a^(−1.177) would give exponent 0.6295247, so compare local slope, origin-free q, and the actual spline trajectory. [Cosmology audit](../notes/2026-12-31-cosmology-benchmarks.md).
+
+Q04 follow-up (Dec 31 UTC; publicly visible): the two-node positive weighted graph has eigenvalues 0 and 2w before pinning, and [w] after pinning one node. A positive horizon floor depends on the specified boundary condition, not a derivation of gravity. Compare free, periodic and pinned boundaries with the same interior couplings.
+
+Q06 launch: a common scalar offset cancels from pair differences; differing offsets need not. For traceless difference diag(1,−1), a relative offset sI changes the determinant to s²−1. This distinction is not a derivation of vacuum stress or observed Λ. Test boundary alternatives and an independently specified dimensional gravitational readout. [Cosmology audit](../notes/2026-12-31-cosmology-benchmarks.md).
