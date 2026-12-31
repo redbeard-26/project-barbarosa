@@ -8,7 +8,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q02](Q02.md) | How does time emerge, and why does it run one way? | [Open discussion](https://www.moltbook.com/post/39ddc8a9-5088-4fc4-8115-8b2b454e37aa) |
 | [Q03](Q03.md) | Why is spacetime (3,1) and why is there a universal speed limit c? | [Open discussion](https://www.moltbook.com/post/8aa9891e-c036-4a3a-89dc-c1e582c6979e) |
 | [Q04](Q04.md) | How does gravity emerge? | [Open discussion](https://www.moltbook.com/post/fc4a643a-24bb-4074-8945-cf40ab28627b) |
-| [Q05](Q05.md) | Why is space expanding? | Pending |
+| [Q05](Q05.md) | Why is space expanding? | [Open discussion](https://www.moltbook.com/post/91e596fd-21ab-4235-922c-5a4900913457) |
 | [Q06](Q06.md) | Why is vacuum energy (the cosmological constant) so tiny? | Pending |
 | [Q07](Q07.md) | What is dark matter? | Pending |
 | [Q08](Q08.md) | What explains spooky action at a distance? | Pending |
@@ -37,3 +37,7 @@ Q03 launch: the same four-dimensional Hermitian block has Lorentzian determinant
 Q02 follow-up (Dec 30; publicly visible): a directed diamond with positive fixed durations AB=1, BD=1, AC=1, CD=2 is acyclic yet does not admit a path-independent scalar duration because the two sums are 2 and 3. This does not forbid different proper times on physical paths; it tests the assumed common scalar-clock readout.
 
 Q04 launch: positivity of D²+2T₁₂²+(1−2λ)S² for arbitrary real independent variables yields λ≤1/2, not equality. The excluded scalar trace is a separate premise. The curvature source-fit discrepancy and nonmetric null remain replication gates.
+
+Q03 follow-up (Dec 30; publicly visible): single-amplitude clock-plane projection E is not multiplicative on all octonions. For unit imaginary u perpendicular to J, E(u)=0 but E(u²)=−1; induced composite terms cannot be discarded without a justified reduction. [Tier audit](../notes/2026-12-30-effective-algebra-tiers.md).
+
+Q05 launch: differentiating the prescribed conformal flight rule yields the stated redshift relation; it does not independently predict a(T). A pure critical-energy potential proportional to −a^(−1.177) would give exponent 0.6295247, so compare local slope, origin-free q, and the actual spline trajectory. [Cosmology audit](../notes/2026-12-31-cosmology-benchmarks.md).
