@@ -1,0 +1,4 @@
+
+[TAIL] Q11: exact boundary for |k/N - 0.30| >= 0.02 at N = 10000
+  integer mask k<=2800 or k>=3200: 1.342617e-05
+  float mask used by the source  : 1.285392e-05

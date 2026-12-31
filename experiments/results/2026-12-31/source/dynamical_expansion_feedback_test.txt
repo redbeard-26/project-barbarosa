@@ -1,0 +1,21 @@
+========================================================================================
+PROJECT BARBAROSA — DYNAMICAL EXPANSION FEEDBACK & LATE-TIME dG_N/dt SUITE (Q05 & Q06)
+========================================================================================
+
+[GATE D1] Emergent Multi-Hop Matter Deceleration From 2x2 Determinant Network (No 1/r Input)
+  Zero-parameter horizon positivity floor lambda_min(L_int) : 0.108710
+  Emergent collective potential slope d(ln |E_grav|)/d(ln a): -1.177 (continuum -1/a target = -1.000)
+  Origin-free deceleration param q = -a*a_tt/(a_t)^2        : +0.642 (Friedmann matter target = +0.500)
+  Dynamical trajectory power-law d(ln a)/d(ln T)            : 0.674 (Friedmann T^(2/3) target = 0.667)
+
+[GATE D2] Horizon-Floor Kinetic Sign Test: Euclidean Recollapse vs Trace-Reversed Acceleration
+  D2-A. Naive Euclidean Spring Sign (+1/2 * lambda_min * a^2)
+      Early d2a/dT2 = -0.5881 (q = +0.441) -> Late d2a/dT2 = -0.5828 (q = +774.571) | FALSIFIED (no late acceleration)
+  D2-B. Lorentzian Trace-Reversed Sign (-1/2 * lambda_min * a^2)
+      Early d2a/dT2 = -0.2946 (q = +0.181) -> Late d2a/dT2 = +0.2579 (q = -0.524) | PASS (deceleration q>0 -> acceleration q<0)
+
+[GATE D3] Accelerating-Era Lunar Laser Ranging Test (|(dG/dT)/(G*H_0)| < 0.0014 at Omega_floor = 0.69)
+  D3-A. Hubble-Sphere Matter Only      (rho_m * R_H^2)           : (dG/dT)/(G*H_0) = +2.069968 -> FALSIFIED (1,479x over LLR bound)
+  D3-B. Particle-Horizon Matter Only   (M_part / R_part)         : (dG/dT)/(G*H_0) = +0.387234 -> FALSIFIED (277x over LLR bound)
+  D3-C. Matter + Horizon Floor Stiffness ((rho_m+rho_flr)*R_H^2) : (dG/dT)/(G*H_0) = -0.000000 -> PASSES LLR (< 0.0014)
+========================================================================================

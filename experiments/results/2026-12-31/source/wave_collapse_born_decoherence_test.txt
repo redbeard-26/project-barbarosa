@@ -1,0 +1,33 @@
+=== GATE 1: No-Master-Compass SU(2) Invariance Pins Born Exponent p = 2 ===
+  Exponent p = 0.5 | max SU(2) private-compass drift: 6.818e-01 -> FALSIFIED (compass-dependent)
+  Exponent p = 1.0 | max SU(2) private-compass drift: 4.142e-01 -> FALSIFIED (compass-dependent)
+  Exponent p = 1.5 | max SU(2) private-compass drift: 1.892e-01 -> FALSIFIED (compass-dependent)
+  Exponent p = 2.0 | max SU(2) private-compass drift: 1.332e-15 -> PASS (exact Herm2.pureLink trace)
+  Exponent p = 3.0 | max SU(2) private-compass drift: 2.929e-01 -> FALSIFIED (compass-dependent)
+  Exponent p = 4.0 | max SU(2) private-compass drift: 5.000e-01 -> FALSIFIED (compass-dependent)
+
+=== GATE 2: Double-Slit Fringes, Anti-Bunching (P_11 = 0) & Norm Concentration ===
+  N =   100 runs | non-Born maverick norm weight (|f - 0.30| >= 0.02): 6.633e-01 <= Chebyshev 5.250e+00
+  N =  1000 runs | non-Born maverick norm weight (|f - 0.30| >= 0.02): 1.677e-01 <= Chebyshev 5.250e-01
+  N = 10000 runs | non-Born maverick norm weight (|f - 0.30| >= 0.02): 1.285e-05 <= Chebyshev 5.250e-02
+  2-slit interference fringe visibility (watch offsets cancelled): 0.998885
+  Unitary single-quantum double-click weight P(1_A, 1_B)         : 0.00e+00 (PASS)
+  Falsified BKS classical independent-wave double-click P_11     : 0.250000
+
+=== GATE 3: Unitary M-Watch Decoherence, Quantum Eraser & Zeno Freezing ===
+  tau_dec across M = [4, 16, 64, 256]: [0.6625, 0.36, 0.176, 0.0885] (log-log slope = -0.4872 vs -0.5000)
+  J-commuting pointer-basis population drift: 1.11e-16
+  M=64 off-diagonal coherence before vs. after Quantum Eraser: 2.895e-29 -> 0.458258 (target 0.458258)
+  Unitary Zeno transition P(0->1): free = 1.0000 -> K=128 watch probes = 0.0189
+
+=== GATE 4: Unitary Stern-Gerlach State Reset & Mott Cloud-Chamber Tracks ===
+  Stern-Gerlach Z1->Z2 (-z leak): 0.00e+00 | Z1->X->Z3 (-z revival): 0.500000
+  Total conserved unitary norm across beam + absorber sinks: 1.00000000
+  Mott s-wave Ring-1 marginal isotropy drift: 1.08e-18
+  Mott conditional 2nd-droplet collinear/perpendicular intensity ratio: 18459706632963649536.0x
+
+=== GATE 5: Falsified Winner-Take-All Collapse vs. Unitary Envariance / Born Law ===
+  Naive cubic winner-take-all collapse max Born distortion : 0.3000 (FALSIFIED: step-function bias)
+  Unitary envariance / Gleason trace measure max Born error: 0.0059 (PASS: matches |psi|^2)
+
+ALL 5 APPARENT-COLLAPSE & BORN-EXPONENT FALSIFICATION GATES PASSED.

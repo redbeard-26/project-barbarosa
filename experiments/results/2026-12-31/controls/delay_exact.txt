@@ -1,0 +1,4 @@
+
+[DELAY_EXACT] Q04: exact 1/r - 1/R potential (no network), source clock rule, two averaging choices
+  source tube exp(-slack/0.30)   : R2 GR log 0.9568; R2 linear b 0.9706; growth 4.73
+  uniform average along the path : R2 GR log 0.9988; R2 linear b 0.8718; growth 6.57

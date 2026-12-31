@@ -1,0 +1,8 @@
+
+[SHAPIRO] Q04: does the chord delay single out the logarithm?
+  R2 vs GR log           : 0.8575 (min 0.8104, max 0.9097)
+  R2 vs linear b         : 0.9935 (min 0.9858, max 0.9967)
+  R2 vs b^2              : 0.9621 (min 0.9258, max 0.9864)
+  R2 vs Gaussian b (ell) : 0.9751 (min 0.9510, max 0.9958)
+  R2 vs 1/b              : 0.6566 (min 0.5987, max 0.7255)
+  surge 2.87 (min 2.51, max 3.41); GR 3.15

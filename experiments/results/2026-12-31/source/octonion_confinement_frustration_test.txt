@@ -1,0 +1,36 @@
+====================================================================================
+PROJECT BARBAROSA — TEST 1: OCTONIONIC CONFINEMENT & ALGEBRAIC FRUSTRATION SUITE
+====================================================================================
+  Verified Lie algebras from octonion product: dim(g_2) = 14, dim(Stab_g2(J) = su(3)_c) = 8
+
+[GATE 1A] Private Watch-Zero Filter (1/pi int_0^pi e^(J*d) X e^(-J*d) dd) & SU(3)_c Casimir
+  Composite / State                  |  ||X|| | C_J Frac | Watch-Avg Survival | SU(3)_c Action ||D*X||
+  --------------------------------------------------------------------------------------------------
+  Lepton / Vacuum (0q, 1)            |  0.707 |   1.0000 |            100.00% |                 0.0000
+  Single Quark r (1q, 3)             |  0.707 |   0.0000 |              0.00% |                 1.1547
+  Single Antiquark g_bar (1qbar, 3-bar) |  0.707 |   0.0000 |              0.00% |                 1.1547
+  Diquark Pair rg (2q, 3-bar)        |  0.707 |   0.0000 |              0.00% |                 1.1547
+  Meson Singlet sum q_i*qbar_i (1)   |  0.707 |   1.0000 |            100.00% |                 0.0000
+  Baryon Singlet r*g*b (3q, 1)       |  0.707 |   1.0000 |            100.00% |                 0.0000
+
+[GATE 1B] Multi-Hop Non-Associative Path-Parenthesization Coherence vs Hop Count m
+  Coherence R_assoc = || E_trees[ prod(U_1..U_m) ] || / E_trees[ || prod(U_1..U_m) || ]
+  Hop Count m | C_J Clock-Plane Coherence | Transverse w (Color) Coherence
+  --------------------------------------------------------------------------
+            2 |                  1.000000 |                       1.000000
+            3 |                  1.000000 |                       0.724883
+            5 |                  1.000000 |                       0.502962
+            8 |                  1.000000 |                       0.341495
+           12 |                  1.000000 |                       0.213357
+
+[GATE 1C] N=800 Network Multi-Hop Propagation Across Unsynchronized Private Watches (120 MC trials)
+  Mismatch Shell mu    | C_J Long-Range Amp |   Open-Color w Amp |  Suppression (w / C_J)
+  --------------------------------------------------------------------------------------
+  [ 0.5,  1.5)         |            0.01018 |            0.00161 |                0.1581x
+  [ 1.5,  2.5)         |            0.00692 |            0.00079 |                0.1147x
+  [ 2.5,  3.5)         |            0.00399 |            0.00019 |                0.0469x
+  [ 3.5,  4.5)         |            0.00251 |            0.00003 |                0.0132x
+  [ 4.5,  5.5)         |            0.00142 |            0.00000 |                0.0025x
+  --------------------------------------------------------------------------------------
+  Nearest neighbor (mu=0.446): Phase-locked singlet link = 0.00547 vs Unsynchronized color link = 0.00224
+====================================================================================

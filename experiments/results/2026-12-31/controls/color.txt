@@ -1,0 +1,9 @@
+
+[COLOR] Q15: is open-color propagation suppressed, or only its phase average?
+  ratios to the clock-plane amplitude; |mean| noise floor is RMS/sqrt(120)
+  source P G P         mu [0.5,1.5): |mean| 0.1725  RMS 0.3879
+  source P G P         mu [2.5,3.5): |mean| 0.0503  RMS 0.1218
+  source P G P         mu [4.5,5.5): |mean| 0.0022  RMS 0.0103
+  similarity P G P^-1  mu [0.5,1.5): |mean| 0.0922  RMS 1.0000
+  similarity P G P^-1  mu [2.5,3.5): |mean| 0.0926  RMS 1.0000
+  similarity P G P^-1  mu [4.5,5.5): |mean| 0.0811  RMS 1.0000

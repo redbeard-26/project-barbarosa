@@ -1,0 +1,5 @@
+
+[SCREENING] Q04: is the multi-hop tail 1/mu, or a screened exp(-mu/xi)/mu?
+  operator  | min eig | mean interior on-site mass | R2 1/mu | R2 Yukawa | fitted 1/xi | raw log-log slope | 1/mu coefficient / continuum 1/(4 pi D rho) | radius where the fit reaches zero (box 7.5)
+  source    | 0.6216+-0.0263 | 0.1350+-0.0588 | 0.9442+-0.0372 | 0.9442+-0.0372 | 0.0000+-0.0000 | -1.7541+-0.0775 | 0.8517+-0.0317 | 9.1765+-0.5768
+  massless  | 0.6265+-0.0134 | 0.0000+-0.0000 | 0.9678+-0.0174 | 0.9678+-0.0174 | 0.0000+-0.0000 | -1.7730+-0.0819 | 0.9440+-0.0689 | 9.1058+-0.6087

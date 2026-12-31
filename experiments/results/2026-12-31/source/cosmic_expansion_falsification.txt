@@ -1,0 +1,42 @@
+========================================================================================
+PROJECT BARBAROSA — PARAMETER-FREE COSMIC EXPANSION & HORIZON-FLOOR FALSIFICATION SUITE
+========================================================================================
+
+[GATE 1] Spatial Flatness & Redshift: Pure SL(2,C) Boost Fan-Out vs Adjugate Background u(T)
+  1A. Pure Empty SL(2,C) Boost Fan-Out (Candidate C alone, rapidities 0.30 x 0.40):
+      R_AB^2 + R_AC^2 = 54.4457 vs R_BC^2 = 76.0335 | Curvature defect = +39.65% -> FALSIFIED by CMB flatness
+
+  1B. Uniform Adjugate Schur Background u(T) — Lemaître Redshift & Watch-Dial Invariance:
+      Bare R_0 |  Measured 1 + z |  a(T_recv)/a(T_emit) |  Lemaître Error | Dial-Shift Drift
+      ------------------------------------------------------------------------------------
+          1.50 |       1.0328202 |            1.0328201 |        3.15e-08 |         1.11e-07
+          3.00 |       1.0680423 |            1.0680422 |        6.81e-08 |         1.25e-08
+          4.50 |       1.1059691 |            1.1059690 |        1.11e-07 |         3.18e-08
+          6.00 |       1.1469594 |            1.1469592 |        1.61e-07 |         9.91e-08
+      3-4-5 Comoving Spatial Flatness Defect = +2.22e-16 (PASS) | Hubble z vs R_0 R^2 = 0.99885
+
+[GATE 2] Bound U(1) Atom Size vs Comoving Galaxy Distance (Network Neutral-Dipole Check)
+      Epoch T =  0.0 | Comoving Galaxy Scale a(T)/a(0) =  1.000x | Network Bound Atom r_Bohr/r_0 = 1.00000x
+      Epoch T = 10.0 | Comoving Galaxy Scale a(T)/a(0) =  1.175x | Network Bound Atom r_Bohr/r_0 = 1.00000x
+      Epoch T = 20.0 | Comoving Galaxy Scale a(T)/a(0) =  1.386x | Network Bound Atom r_Bohr/r_0 = 1.00000x
+      Epoch T = 30.0 | Comoving Galaxy Scale a(T)/a(0) =  1.644x | Network Bound Atom r_Bohr/r_0 = 1.00000x
+
+[GATE 3] Effective Gravitational Constant Drift d(ln G_eff)/d(ln R_H) on Horizon-Pinned Network
+  3A. Static-Density Horizon Ingrowth (N_H ~ R_H^3)  : slope = -1.709 -> FALSIFIED (order-H_0 G_N drift)
+  3B. Friedmann Critical Balance      (N_H ~ R_H^1)  : slope = +0.350 -> FALSIFIED (order-H_0 G_N drift)
+  3C. Isolated Fixed-N Cloud Dilution (N_H = const)  : slope = +1.292 -> FALSIFIED (order-H_0 G_N drift)
+
+[GATE 4] Vacuum Zero-Point Cancellation & Parameter-Free 1/R_H^2 Horizon Positivity Floor (Q06)
+  4A. Uniform Vacuum Offset H_i -> H_i + (10^12)*I_2 : Arrival drift = 0.00e+00 (exact cancellation)
+
+  4B. Horizon-Pinned Positivity Floor lambda_min(L_int) vs Causal Radius R_H (zero added mass):
+      Causal R_H | Mean N_int |  <lambda_min(L_int)> |  Scaled R_H^2 * lambda_min
+      --------------------------------------------------------------------------
+            2.00 |         33 |             0.371444 |                    1.48578
+            2.50 |         70 |             0.264095 |                    1.65059
+            3.00 |        117 |             0.201628 |                    1.81465
+            3.50 |        189 |             0.164403 |                    2.01394
+            4.00 |        292 |             0.126500 |                    2.02400
+      --------------------------------------------------------------------------
+      Measured Horizon-Floor Scaling Exponent d(ln lambda_min)/d(ln R_H) = -1.522 (continuum R_H^-2 target = -2.000)
+========================================================================================
