@@ -14,6 +14,10 @@ This directory contains candidate reproducible models, tests, parameters and out
 - [Dynamical expansion feedback](dynamical_expansion_feedback_test.py) (source modified 2026-12-31 00:11:05 UTC, 14,248 bytes).
 - [Cosmology audit](../research/notes/2026-12-31-cosmology-benchmarks.md) identifies imposed scale histories, boundary-dependent spectral floor and exact critical-load/neutrality identities; neither suite independently executed.
 
+- [Bell, Tsirelson and Lieb–Robinson test](bell_tsirelson_lieb_robinson_test.py) (source modified 2026-12-31 17:01:17 UTC, 12,390 bytes).
+- [Wave collapse, Born exponent and decoherence test](wave_collapse_born_decoherence_test.py) (source modified 2026-12-31 18:38:30 UTC, 16,399 bytes).
+- [Quantum foundations static audit and exact checks](../research/notes/2026-12-31-quantum-foundations-benchmarks.md) (full suites unrun).
+
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.

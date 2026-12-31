@@ -13,3 +13,7 @@ lake build
 ```
 
 Record exact dependency commits and inspect every relevant `#print axioms` result. No admitted proof counts as verified, and independently judge if each theorem establishes the intended statement. See [research roadmap](../research/roadmap.md).
+
+## December 31 source revision
+
+[EmergentSpacetime.lean](source-revisions/2026-12-31/EmergentSpacetime.lean) extracts the complete code section from “Emergent Spacetime — Lean 4 Formalization (Axiom Firewall)”, modified 2026-12-31 18:42:25 UTC, normalizing document line endings and omitting Google Docs code-block markers. It adds Modules 7 and 8; preserved separately from the original pinned starter, not substituted into its build. Source claims zero sorry; no kernel build or axiom output verified here. [Audit](../research/notes/2026-12-31-quantum-foundations-benchmarks.md) identifies theorem statements, premises and experimental controls. A compatible pinned toolchain, independently checked dependencies, and actual kernel receipts are needed.

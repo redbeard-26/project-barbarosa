@@ -39,3 +39,7 @@ The [four-tier convention and reduction audit](notes/2026-12-30-effective-algebr
 ### Future validation
 
 Before calling any proposal a physical theory, demand a consistent comparison with quantum no-signaling, Lorentz invariance, independently measured clocks and distances, ordinary QED/GR limits, and nonperturbative QCD. Require a genuinely discriminating, falsifiable prediction, explicit uncertainties, and independent replication.
+
+### Quantum foundations update (Dec 31)
+
+[Q08–Q11 benchmark audit](notes/2026-12-31-quantum-foundations-benchmarks.md) maps the new Modules 7–8 and two numerical scripts onto B-002, B-003, B-005 and B-008. Conditional Gram positivity and marginal identities, calibrated quadratic weights and prescribed dephasing are distinct from deriving composite T, a continuum light cone, record accessibility, and an outcome measure. Pin and independently verify the new source before upgrading evidence status.

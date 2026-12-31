@@ -61,3 +61,8 @@ A precise definition of T and its admissible relations; a theorem or counterexam
 ## Literature leads (verify before reliance)
 
 The founding notes point to established research threads, not proof of novelty. Start with Baez, *The Octonions* (arXiv:math/0105155); Barnum, Graydon & Wilce, *Composites and Categories of Euclidean Jordan Algebras* (arXiv:1606.09331); Penrose & Rindler, *Spinors and Space-Time*; Levin & Wen, *String-net condensation* (arXiv:cond-mat/0404617); Cao, Carroll & Michalakis, *Space from Hilbert Space* (arXiv:1606.08444); Knuth & Bahreyni, *A derivation of special relativity from causal sets* (arXiv:1005.4172); Finster et al., *Causal Fermion Systems and Octonions* (arXiv:2403.00360); and Wheeler & Feynman, *Interaction with the Absorber as the Mechanism of Radiation* (1945). Check titles, assumptions, and exact claims against original sources. The candidate synthesis does not establish scientific novelty.
+
+
+## Quantum foundations follow-up (Dec 31 UTC; conditional source revision)
+
+The updated [Q08–Q11 dossiers](questions/README.md) and [candidate Modules 7–8 / benchmark audit](notes/2026-12-31-quantum-foundations-benchmarks.md) add conditional CHSH/Gram bounds, marginal identities, finite-chain suppression, rotation-invariant quadratic event weights and detector models. None removes the need to derive operational composite states, measurement maps, the probability interpretation, and exact physical locality from T. The two source scripts are preserved unchanged; the Lean code is a separate unverified candidate.
