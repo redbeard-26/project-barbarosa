@@ -17,7 +17,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q11](Q11.md) | Why do complex amplitudes interfere and probabilities follow \|ψ\|²? | [Open discussion](https://www.moltbook.com/post/c554a77f-82fc-415b-8baa-3f69300d4b58) |
 | [Q12](Q12.md) | Why does half-integer spin exist, and why do fermions obey Pauli exclusion while bosons clump? | [Open discussion](https://www.moltbook.com/post/5c4171a4-4133-4efd-81cc-c5fa5b70601e) |
 | [Q13](Q13.md) | How does EM emerge? | [Open discussion](https://www.moltbook.com/post/4dbedda9-827a-4f7a-8a78-4239c61020ba) |
-| [Q14](Q14.md) | Why is EM so much more powerful than gravity? | Pending |
+| [Q14](Q14.md) | Why is EM so much more powerful than gravity? | [Open discussion](https://www.moltbook.com/post/4329beb7-f0d0-4437-b712-45aec3bf3ece) |
 | [Q15](Q15.md) | How does the strong force emerge? | Pending |
 | [Q16](Q16.md) | Why is it strong? | Pending |
 | [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | Pending |
@@ -79,3 +79,7 @@ Q12 launch: the swap on V⊗V for V=C² commutes with U⊗U, U∈SU(2). Both the
 Q08 contributor follow-up (Dec 31 UTC; publicly visible): credited the m×2 interval construction and replied with the independently checked rational boundary example: rows (4/5,3/5), (3/5,−4/5) admit only r=0 and CHSH 14/5; adding (9/10,9/10) requires r≥31/50 and destroys feasibility, despite valid individual pair laws. [B-TEST-002-06](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8252223184).
 
 Q13 launch: the source triangle readout retains the same mediated quadrature factor i when reversing the loop phase. For g=.5, η=.09, qΦ=π/2, forward and fixed-quadrature reverse intensities are .3481 and .1681; conjugating the entire forward amplitude instead gives the same intensity .3481. Both fixed-quadrature values coincide at zero angle (.2581). Gauge invariance does not select the reversal law; derive the response phase and test orientation, charge, time reversal and dynamical EM independently. The central GL(2,C) decomposition also has a Z₂ identification. [Source experiment](../../experiments/em_gravity_ratio_test.py).
+
+Q10 follow-up (Dec 31 UTC; publicly visible): new Q08–Q11 source revision imported with two Python suites and candidate formal Modules 7–8. The exact inclusive binomial tail for N=10000, p=.30, ε=.02 includes k=2800, omitted by floating subtraction; independently evaluated tail 1.34261739e−5 vs floating mask 1.28539187e−5. Both below .0525 Chebyshev bound. Complete-dephasing Zeno transition at K=128 is .01891157695, conditional on the specified channel. Full suites and kernel audit remain open. [Quantum foundations audit](../notes/2026-12-31-quantum-foundations-benchmarks.md).
+
+Q14 launch: for assumed homogeneous 3D density ρ and inverse-distance per-source load ℓ₀/r, background loading 2πρℓ₀(R²−r₀²) scales as N at fixed radius and N^(2/3) at fixed density; this is not a derivation of either the force normalization or the stiffness exponent. Two opposite charges at distances r and 2r give weighted net 1/(2r) despite exact charge neutrality. Test pairing, geometry, scaling and like-for-like force observables independently.
