@@ -1,0 +1,39 @@
+seed 1: n=65910, cluster 91, extra links 3366
+1 averaging only, extra links            : largest rate change anywhere 0.0e+00
+2 slow cluster released, step   100      : cluster rate change 1.44e-02 (started 1e-01)
+2 slow cluster released, step  1000      : cluster rate change 2.30e-04 (started 1e-01)
+2 slow cluster released, step  3000      : cluster rate change 7.55e-07 (started 1e-01)
+3 each extra link slows its particle     : GM(1/r-1/R) R2 0.99963; GM/no-fit prediction 1.104; rate change at r=2.5 8.79e-04
+   GM per extra link, varying link count at fixed size: 866:0.410  1708:0.409  3366:0.409  
+   GM per extra link, varying cluster size: radius 1.0:0.410  radius 1.5:0.409  radius 2.0:0.407  
+4 cluster simply held 10% slow           : radius 1.0: 25 particles, GM 0.0725, GM/particle 2.90e-03, R2 0.9997; radius 1.5: 91 particles, GM 0.1346, GM/particle 1.48e-03, R2 0.9996; radius 2.0: 214 particles, GM 0.2001, GM/particle 9.35e-04, R2 0.9997; 
+5 every link slows, 1e-03 per link       : range of the mass's effect 9.10 (screening formula sqrt(0.1/eps) = 10.00); rate far from any mass 0.777
+5 every link slows, 1e-02 per link       : range of the mass's effect 2.91 (screening formula sqrt(0.1/eps) = 3.16); rate far from any mass 0.156
+5 every link slows, 1e-01 per link       : range of the mass's effect 0.94 (screening formula sqrt(0.1/eps) = 1.00); rate far from any mass 0.000
+6 light delay: R2 log 0.99959, straight line 0.9530; log coefficient / GR's full value 0.502   (9s)
+seed 2: n=65910, cluster 114, extra links 5374
+1 averaging only, extra links            : largest rate change anywhere 0.0e+00
+2 slow cluster released, step   100      : cluster rate change 2.12e-02 (started 1e-01)
+2 slow cluster released, step  1000      : cluster rate change 4.21e-04 (started 1e-01)
+2 slow cluster released, step  3000      : cluster rate change 1.47e-06 (started 1e-01)
+3 each extra link slows its particle     : GM(1/r-1/R) R2 0.99971; GM/no-fit prediction 1.132; rate change at r=2.5 1.44e-03
+   GM per extra link, varying link count at fixed size: 1351:0.420  2753:0.420  5374:0.419  
+   GM per extra link, varying cluster size: radius 1.0:0.420  radius 1.5:0.419  radius 2.0:0.415  
+4 cluster simply held 10% slow           : radius 1.0: 27 particles, GM 0.0844, GM/particle 3.13e-03, R2 0.9996; radius 1.5: 114 particles, GM 0.1575, GM/particle 1.38e-03, R2 0.9997; radius 2.0: 257 particles, GM 0.2135, GM/particle 8.31e-04, R2 0.9997; 
+5 every link slows, 1e-03 per link       : range of the mass's effect 8.63 (screening formula sqrt(0.1/eps) = 10.00); rate far from any mass 0.776
+5 every link slows, 1e-02 per link       : range of the mass's effect 2.87 (screening formula sqrt(0.1/eps) = 3.16); rate far from any mass 0.153
+5 every link slows, 1e-01 per link       : range of the mass's effect 0.95 (screening formula sqrt(0.1/eps) = 1.00); rate far from any mass 0.000
+6 light delay: R2 log 0.99962, straight line 0.9516; log coefficient / GR's full value 0.505   (9s)
+seed 3: n=65910, cluster 85, extra links 2870
+1 averaging only, extra links            : largest rate change anywhere 0.0e+00
+2 slow cluster released, step   100      : cluster rate change 1.50e-02 (started 1e-01)
+2 slow cluster released, step  1000      : cluster rate change 1.92e-04 (started 1e-01)
+2 slow cluster released, step  3000      : cluster rate change 5.38e-07 (started 1e-01)
+3 each extra link slows its particle     : GM(1/r-1/R) R2 0.99893; GM/no-fit prediction 1.144; rate change at r=2.5 7.84e-04
+   GM per extra link, varying link count at fixed size: 720:0.424  1409:0.424  2870:0.424  
+   GM per extra link, varying cluster size: radius 1.0:0.425  radius 1.5:0.424  radius 2.0:0.421  
+4 cluster simply held 10% slow           : radius 1.0: 29 particles, GM 0.0699, GM/particle 2.41e-03, R2 0.9988; radius 1.5: 85 particles, GM 0.1192, GM/particle 1.40e-03, R2 0.9989; radius 2.0: 208 particles, GM 0.1899, GM/particle 9.13e-04, R2 0.9986; 
+5 every link slows, 1e-03 per link       : range of the mass's effect 7.56 (screening formula sqrt(0.1/eps) = 10.00); rate far from any mass 0.780
+5 every link slows, 1e-02 per link       : range of the mass's effect 2.79 (screening formula sqrt(0.1/eps) = 3.16); rate far from any mass 0.159
+5 every link slows, 1e-01 per link       : range of the mass's effect 0.95 (screening formula sqrt(0.1/eps) = 1.00); rate far from any mass 0.000
+6 light delay: R2 log 0.99773, straight line 0.9401; log coefficient / GR's full value 0.532   (9s)

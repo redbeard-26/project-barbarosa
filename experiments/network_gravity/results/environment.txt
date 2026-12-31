@@ -1,0 +1,2 @@
+Python 3.13.18 NumPy 2.5.3 SciPy 1.18.1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0

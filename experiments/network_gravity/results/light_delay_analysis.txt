@@ -1,0 +1,56 @@
+units: delay = 4h(2 link - clock) with potential 1/r; slope target 8 for pure log
+pure GR log (x8)                   surge  3.15  R2log 1.0000  R2lin 0.8940 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  7.96  7.90  7.76  7.48  6.77
+exact 1/r, line,       box 7.5     surge  6.60  R2log 0.9988  R2lin 0.8720 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  7.93  7.80  7.53  7.01  5.82
+exact 1/r, tube .30,   box 7.5     surge  4.75  R2log 0.9571  R2lin 0.9700 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.85  2.09  4.40  6.49  6.94
+exact 1/r, line,       box 15.0    surge  5.16  R2log 0.9988  R2lin 0.8718 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  7.93  7.80  7.53  7.01  5.81
+exact 1/r, tube .30,   box 15.0    surge  3.87  R2log 0.9558  R2lin 0.9705 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.92  2.02  4.35  6.52  6.97
+--- massless ell=1.35 R=7.5 seeds=5 n=5844 neigh=203 sink=0.0000 screening length=None its=18 sec=0
+   line                            surge  1.99  R2log 0.8157  R2lin 0.9874 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.07  0.20  0.47  1.00  2.14
+      per-seed R2log 0.8028-0.8256 R2lin 0.9834-0.9900 surge 1.82-2.12; sim/exact at six b: [1.011 0.827 0.646 0.498 0.388 0.305] R2 vs exact 1:1 shape 0.7884
+   tube                            surge  2.73  R2log 0.8634  R2lin 0.9961 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.19  0.52  1.23  2.43  4.36
+      per-seed R2log 0.8551-0.8727 R2lin 0.9951-0.9966 surge 2.46-2.94; sim/exact at six b: [1.067 0.963 0.823 0.709 0.643 0.612] R2 vs exact 1:1 shape 0.9609
+--- massless ell=0.8 R=7.5 seeds=5 n=17684 neigh=218 sink=0.0000 screening length=None its=28 sec=0
+   line                            surge  3.42  R2log 0.9177  R2lin 0.9919 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.35  0.92  2.02  3.45  4.77
+      per-seed R2log 0.8882-0.9556 R2lin 0.9713-0.9975 surge 3.24-3.61; sim/exact at six b: [1.041 0.999 0.918 0.795 0.663 0.539] R2 vs exact 1:1 shape 0.8984
+   tube                            surge  3.85  R2log 0.9318  R2lin 0.9864 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.51  1.33  2.89  4.75  6.03
+      per-seed R2log 0.9050-0.9651 R2lin 0.9598-0.9958 surge 3.58-4.12; sim/exact at six b: [1.029 0.99  0.938 0.886 0.85  0.834] R2 vs exact 1:1 shape 0.9956
+--- massless ell=0.4 R=7.5 seeds=3 n=96010 neigh=232 sink=0.0000 screening length=None its=54 sec=1
+   line                            surge  5.14  R2log 0.9832  R2lin 0.9424 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  1.39  3.14  5.35  6.61  5.98
+      per-seed R2log 0.9712-0.9899 R2lin 0.9278-0.9561 surge 4.90-5.39; sim/exact at six b: [1.044 1.034 1.029 1.007 0.933 0.814] R2 vs exact 1:1 shape 0.9751
+   tube                            surge  4.37  R2log 0.9441  R2lin 0.9790 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.73  1.80  3.69  5.95  7.00
+      per-seed R2log 0.9346-0.9527 R2lin 0.9748-0.9818 surge 4.34-4.42; sim/exact at six b: [1.044 1.033 1.019 0.994 0.97  0.961] R2 vs exact 1:1 shape 0.9987
+--- massless ell=0.2 R=7.5 seeds=3 n=619873 neigh=241 sink=0.0000 screening length=None its=99 sec=11
+   line                            surge  6.36  R2log 0.9994  R2lin 0.8800 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  4.98  7.25  7.57  7.17  5.88
+      per-seed R2log 0.9985-0.9997 R2lin 0.8695-0.8895 surge 6.14-6.58; sim/exact at six b: [1.036 1.031 1.023 1.022 1.019 0.999] R2 vs exact 1:1 shape 0.9997
+   tube                            surge  4.61  R2log 0.9538  R2lin 0.9727 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.91  2.07  4.22  6.51  7.01
+      per-seed R2log 0.9486-0.9584 R2lin 0.9703-0.9751 surge 4.53-4.69; sim/exact at six b: [1.038 1.033 1.023 1.018 1.009 1.007] R2 vs exact 1:1 shape 0.9999
+--- massless ell=0.135 R=7.5 seeds=1 n=1873449 neigh=245 sink=0.0000 screening length=None its=141 sec=45
+   line                            surge  6.50  R2log 0.9992  R2lin 0.8782 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  6.08  7.52  7.28  7.55  5.78
+      per-seed R2log 0.9992-0.9992 R2lin 0.8782-0.8782 surge 6.50-6.50; sim/exact at six b: [1.019 1.03  1.008 1.029 1.015 1.004] R2 vs exact 1:1 shape 0.9997
+   tube                            surge  4.71  R2log 0.9541  R2lin 0.9713 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.82  2.08  4.14  6.95  6.93
+      per-seed R2log 0.9541-0.9541 R2lin 0.9713-0.9713 surge 4.71-4.71; sim/exact at six b: [1.021 1.033 1.012 1.027 1.014 1.012] R2 vs exact 1:1 shape 0.9998
+--- massless ell=0.4 R=15.0 seeds=1 n=619873 neigh=241 sink=0.0000 screening length=None its=95 sec=30
+   line                            surge  4.11  R2log 0.9886  R2lin 0.9367 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  1.55  3.41  5.50  6.15  5.62
+      per-seed R2log 0.9886-0.9886 R2lin 0.9367-0.9367 surge 4.11-4.11; sim/exact at six b: [1.015 1.013 0.994 0.963 0.908 0.808] R2 vs exact 1:1 shape 0.9815
+   tube                            surge  3.53  R2log 0.9487  R2lin 0.9803 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.78  1.88  3.66  5.40  6.55
+      per-seed R2log 0.9487-0.9487 R2lin 0.9803-0.9803 surge 3.53-3.53; sim/exact at six b: [1.014 1.01  0.978 0.943 0.927 0.926] R2 vs exact 1:1 shape 0.9990
+--- source ell=1.35 R=7.5 seeds=5 n=1600 neigh=172 sink=0.0272 screening length=4.579726533982947 its=18 sec=0
+   line                            surge  2.10  R2log 0.8094  R2lin 0.9855 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.07  0.19  0.47  1.00  2.20
+      per-seed R2log 0.7838-0.8412 R2lin 0.9766-0.9935 surge 2.01-2.13; sim/exact at six b: [0.93  0.789 0.624 0.482 0.376 0.296] R2 vs exact 1:1 shape 0.7818
+   tube                            surge  2.88  R2log 0.8561  R2lin 0.9953 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.18  0.51  1.21  2.42  4.49
+      per-seed R2log 0.8283-0.8897 R2lin 0.9905-0.9957 surge 2.56-3.39; sim/exact at six b: [0.999 0.942 0.814 0.702 0.636 0.605] R2 vs exact 1:1 shape 0.9562
+--- source ell=0.8 R=7.5 seeds=5 n=7689 neigh=207 sink=0.0664 screening length=1.9924630079690993 its=25 sec=0
+   line                            surge  5.18  R2log 0.9147  R2lin 0.9898 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.26  0.67  1.53  2.76  3.88
+      per-seed R2log 0.8909-0.9273 R2lin 0.9825-0.9953 surge 4.45-6.28; sim/exact at six b: [0.47  0.569 0.591 0.536 0.452 0.37 ] R2 vs exact 1:1 shape 0.8954
+   tube                            surge  5.92  R2log 0.9279  R2lin 0.9845 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.39  1.02  2.27  3.95  5.12
+      per-seed R2log 0.9046-0.9391 R2lin 0.9752-0.9933 surge 4.90-7.49; sim/exact at six b: [0.486 0.594 0.639 0.633 0.615 0.605] R2 vs exact 1:1 shape 0.9950
+--- source ell=0.4 R=7.5 seeds=3 n=61509 neigh=229 sink=0.0809 screening length=0.96412737882866 its=31 sec=1
+   line                            surge 30.11  R2log 0.9880  R2lin 0.8591 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  1.00  2.23  3.66  3.95  2.21
+      per-seed R2log 0.9840-0.9896 R2lin 0.8267-0.8732 surge 25.52-36.70; sim/exact at six b: [0.079 0.148 0.247 0.341 0.378 0.359] R2 vs exact 1:1 shape 0.9895
+   tube                            surge 18.12  R2log 0.9709  R2lin 0.9359 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.49  1.18  2.36  3.52  3.00
+      per-seed R2log 0.9633-0.9782 R2lin 0.9284-0.9478 surge 15.66-19.78; sim/exact at six b: [0.104 0.193 0.291 0.355 0.383 0.397] R2 vs exact 1:1 shape 0.9932
+--- source ell=0.2 R=7.5 seeds=3 n=492075 neigh=241 sink=0.0909 screening length=0.4473069569214617 its=32 sec=4
+   line                            surge 584.47  R2log 0.8936  R2lin 0.6271 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  2.71  3.78  3.04  1.59  0.45
+      per-seed R2log 0.8862-0.9046 R2lin 0.6162-0.6431 surge 533.77-674.29; sim/exact at six b: [0.003 0.015 0.043 0.095 0.172 0.244] R2 vs exact 1:1 shape 0.9131
+   tube                            surge 103.20  R2log 0.9775  R2lin 0.8859 | dY/dln(1/b) at b=.3,.5,.8,1.2,2:  0.22  0.65  1.49  1.86  1.19
+      per-seed R2log 0.9729-0.9792 R2lin 0.8732-0.9040 surge 93.76-112.73; sim/exact at six b: [0.009 0.042 0.097 0.145 0.174 0.185] R2 vs exact 1:1 shape 0.9699
