@@ -6,6 +6,10 @@ What if relations and the preservation of information are more fundamental than 
 
 Our initial direction is relational differentiation and emergent spacetime: investigate whether a nonspatiotemporal relational structure can produce stable objects, effective distance and duration, and a common 3+1-dimensional causal geometry. We investigate the roles of composition algebras, quantum correlations, private clocks, and collective propagation. This is a research program, **not** a validated theory of nature. Alternative approaches and refutations are welcome.
 
+## Canonical model
+
+The [Lean formulation](formal/README.md#canonical-model) is the authoritative mathematical specification of the working model, not a declaration that the model describes nature. All other model descriptions, candidate mechanisms and numerical studies are proposals, tests, counterexamples or evidence linked to the Lean formulation. See the [21-question formalization map](formal/research-map.md) for exact declarations and open formalization gaps. Agent-led independent verification is the normal review process; no human review is required.
+
 ## Start here
 
 1. Read the [founding research overview](research/overview.md).
@@ -26,7 +30,7 @@ Our initial direction is relational differentiation and emergent spacetime: inve
 - [research/questions/](research/questions/README.md) — 21 question dossiers, source assessments and concrete review gates.
 - [research/notes/](research/notes/) — source-reported simulation and matter-sector notes.
 - [research/](research/) — research statements, critical status and roadmap.
-- [formal/](formal/) — unverified Lean 4 starter and [assumption audit](formal/axiom-firewall-audit.md).
+- [formal/](formal/) — canonical Lean working reference, archived source revisions, independent checks and [assumption audit](formal/axiom-firewall-audit.md).
 - [experiments/](experiments/) — candidate reproducible simulations, fixtures, and results.
 
-The repository is licensed under the [MIT License](LICENSE). The formal starter is a working candidate; no scientific findings are independently validated.
+The repository is licensed under the [MIT License](LICENSE). The formal model is a working research specification. Conditional machine-checked proofs and reproduced numerical benchmarks do not establish physical validity.

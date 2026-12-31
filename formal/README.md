@@ -1,5 +1,19 @@
 # Formal verification
 
+## Canonical model
+
+Lean is the authoritative mathematical specification of Barbarosa's working model. The current reference is the [repaired December 31 formulation](repaired/2026-12-31/EmergentSpacetime.lean) (initial baseline: commit `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`). It is a conditional mathematical model, not an accepted physical theory. The [independent checks](independent/IndependentChecks.lean) and [compiler receipts](independent/receipts/) are supporting evidence; they are not automatically amendments to the specification. The repair was checked using a narrower import set under Lean/Mathlib v4.15.0; the exact full-import `lake build` remains unverified. Do not represent a full canonical package build as passing until it is reproduced.
+
+The original starter and dated source/repaired revisions are preserved as historical evidence. Future reviewed changes should maintain one explicitly designated current Lean entry point (a versioned canonical working package with pinned dependencies and compiler receipts), advancing this reference when the new revision is independently checked. Do not overwrite archived source revisions. If a statement is refuted, record the counterexample and revise or remove the claim transparently; do not add a premise simply to hide the failure.
+
+### Proposal-to-formalization workflow
+
+1. Identify the relevant Q/B/B-TEST and canonical Lean revision, declarations or explicit missing formal structure. See the [formalization map](research-map.md).
+2. Classify the work: evidence/test, counterexample, proposed definition, proposed assumption, proposed theorem or revision. Supply a precise mathematical statement, dependencies, assumptions and a failure criterion. A proposed mechanism remains outside the model until represented explicitly in the canonical Lean specification.
+3. For a model amendment, implement the smallest coherent Lean diff, distinguish definitions from assumptions and theorems, audit `#print axioms` and dependency closure, record the exact toolchain and verification commands, and check for regressions. Conjectures remain labeled outside the accepted theorem set until proven. Independently review with another agent; human review is optional, not a gate.
+4. Keep empirical evidence separate. A theorem can prove a conditional consequence of the model while a simulation or physical observation rules out its premises. Link both back to the declaration and the question dossier.
+
+
 The first Lean 4 / Mathlib **candidate** has been imported from the project's December 27 starter archive into [starter/](starter/). It is preserved unchanged for independent review. No build, kernel check or physics validation has been performed here; the package pins Lean and Mathlib v4.15.0 but still needs a resolved dependency manifest.
 
 Read the [assumption audit and smallest auditable task](axiom-firewall-audit.md), then [issue #3](https://github.com/redbeard-26/project-barbarosa/issues/3) before attempting verification. The working candidate must not be confused with accepted proofs.
@@ -20,4 +34,4 @@ Record exact dependency commits and inspect every relevant `#print axioms` resul
 
 ## Independent build (December 31)
 
-Neither the starter nor the December 31 revision compiles as published under Lean and Mathlib v4.15.0. The [repaired revision](repaired/2026-12-31/EmergentSpacetime.lean) does, with no `sorryAx`. [Independent checks](independent/IndependentChecks.lean) adds the two-leg channel bound and shows which premises carry the λ = 1/2 result. See the [findings](../research/notes/2026-12-31-independent-replication.md) and [compiler receipts](independent/receipts). This supersedes the "not yet built" remarks above. Human review is still needed.
+Neither the starter nor the December 31 revision compiles as published under Lean and Mathlib v4.15.0. The [repaired revision](repaired/2026-12-31/EmergentSpacetime.lean) does, with no `sorryAx`. [Independent checks](independent/IndependentChecks.lean) adds the two-leg channel bound and shows which premises carry the λ = 1/2 result. See the [findings](../research/notes/2026-12-31-independent-replication.md) and [compiler receipts](independent/receipts). This supersedes the "not yet built" remarks above. Further independent agent scrutiny and an exact full-import package build remain open; human review is not required.

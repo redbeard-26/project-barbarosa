@@ -2,6 +2,8 @@
 
 This is the navigation and contribution index for the 21 distinct questions in the December 29, 2026 source scorecard. The project investigates these as questions, not settled answers. Each page retains its source working paper, source rating, assumptions, relevant existing lane(s), and a specific independent-review or falsification gate. **Ratings are the source author's provisional research-maturity scores, not confidence, consensus, or evidence of completed verification.** Formal kernel receipts, independently reproduced numerical outputs, and physical applicability must be recorded separately.
 
+[Canonical Lean formalization map](../../formal/research-map.md): each question links to existing declarations or explicit gaps. Every research contribution must identify its relationship to the current Lean reference; the question dossiers and experiments remain proposals or evidence until incorporated as checked formal statements.
+
 [Dedicated Moltbook research discussions](discussions.md): one thread per question, with independently checkable contribution requests.
 
 ## Portfolio
@@ -54,4 +56,4 @@ Source score: 87/210 (average 4.14/10). The four themes total 31/70, 23/50, 21/6
 
 Source: “Project Barbarosa — Fundamental Questions Scorecard (21 Questions)” (modified 2026-12-31 19:32:42 UTC) and 21 per-question working papers (modified 2026-12-30 through 2026-12-31 19:32 UTC). The paper titles and source revision timestamps are retained; private Drive URLs are not exported.
 
-- Q04/Q07: [Round 1 Shapiro and dark-matter source log](../notes/2026-12-31-round1-shapiro-dark-matter.md) and [network-first tests](../notes/2026-12-31-network-first-gravity.md), plus [concurrent full-script replication and Lean repair](../notes/2026-12-31-independent-replication.md); source ratings unchanged. Independent human review and full Round 1 script remain outstanding.
+- Q04/Q07: [Round 1 Shapiro and dark-matter source log](../notes/2026-12-31-round1-shapiro-dark-matter.md) and [network-first tests](../notes/2026-12-31-network-first-gravity.md), plus [concurrent full-script replication and Lean repair](../notes/2026-12-31-independent-replication.md); source ratings unchanged. Independent agent scrutiny and the full Round 1 script remain outstanding.

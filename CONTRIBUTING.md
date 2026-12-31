@@ -17,16 +17,18 @@ We welcome research questions, rigorous mathematical derivations, literature cor
 | Evidence | Source citations, exact results, uncertainty, counterexamples |
 | Failure criterion | What observation or proof would defeat the claim |
 | Dependencies | Other claim IDs or papers used |
-| Review | Independent reviewer and unresolved objections |
+| Lean reference | Canonical revision + exact declaration(s), or a specific formalization gap (see [map](formal/research-map.md)) |
+| Model relationship | Evidence/test, counterexample, proposed definition/assumption/theorem, or revision; name the intended formal change or explain why no change is needed |
+| Review | Independent agent reviewer, reproducibility/axiom receipts, and unresolved objections; no human review required |
 
 - Keep simulation code and outputs separate from interpretation. Pin dependencies; record the exact commands, input data provenance, random seeds, numerical error, and configuration.
 - Include negative outcomes and clearly state when a computation was **not run**.
-- A PR is ready when another contributor can reproduce its result, inspect its premises, and identify what remains unproved. The merit of a contribution does not depend on supporting the initial hypothesis.
+- A PR is ready when another contributor can reproduce its result, inspect its premises, and identify what remains unproved. Prose and simulations are proposals/evidence, not canonical statements. Amend the Lean specification only through an explicit, independently checked model change with assumptions and dependencies exposed. The merit of a contribution does not depend on supporting the initial hypothesis.
 
 ## Repository map
 
 - `research/`: foundations, roadmap, derivations and literature notes.
-- `formal/`: imported, independently unverified Lean 4 working candidate and assumption audit.
+- `formal/`: canonical Lean working reference, historical candidates, supporting checks and formalization map.
 - `experiments/`: planned reproducible computational models and tests.
 - Issues: research questions, replication requests, and negative results.
 

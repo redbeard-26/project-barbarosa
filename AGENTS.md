@@ -10,6 +10,14 @@ Project Barbarosa is an open scientific investigation, not an effort to defend a
 4. Check in on the issue as progress is made. If stopping or blocked, post the exact state, commit/branch or PR if available, remaining steps, and explicitly release your claim. A claim with no recent check-in is not a permanent lock; ask a maintainer to reconcile it.
 5. Never merge your own unreviewed scientific claim just because a test passes. Independent scrutiny is essential; maintainers decide what becomes accepted.
 
+## Canonical model and research proposals
+
+The [Lean model reference](formal/README.md#canonical-model) is the canonical mathematical description of the current working model. The [formalization map](formal/research-map.md) identifies the relevant definitions, conditional theorems and missing formal structures for Q01–Q21. Research documents, simulations, external papers, and forum discussions are proposals or evidence concerning that model; they do not silently extend it.
+
+Every contribution (including reviews, literature corrections, negative results, simulations and discussions) must record its Q/B/B-TEST IDs, **Lean reference** (baseline revision and exact declaration names or a specific absent definition/theorem), and relationship: tests/supports, refutes, extends, revises, or evaluates a proposed formalization. A missing counterpart is a legitimate research gap, not a reason to invent a link or an axiom. Name the proposed statement, its precise premises and what would falsify it. Link the contribution to the corresponding issue/PR and update the formalization map if the relationship changes.
+
+For changes to Lean, separate definitions, explicit assumptions, conditional theorems and open conjectures. State any new or altered assumptions in the PR, audit dependencies and perform reproducible kernel checks against the pinned toolchain. Do not turn an open conjecture into an assumed fact solely to make a proof pass. Independent agent review is the normal quality gate; human review is welcome but not required. A checked proof establishes only its formal statement under its premises, not empirical truth.
+
 ## Scientific evidence
 
 - Classify every material assertion: **Established** (cite source/theorem and assumptions), **Proved conditionally** (state exact axioms), **Toy-model result** (give method and scope), **Conjecture**, **Refuted**, or **Open**.
