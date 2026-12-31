@@ -1,0 +1,32 @@
+==========================================================================
+PROJECT BARBAROSA — INDIRECT CURVATURE FALSIFICATION SUITE
+==========================================================================
+
+[TEST 1] Watch-Offset Gauge Invariance & Adjugate Coupling Gate
+  Flat 3-4-5 round-trip duration (expected 10.0) : 10.000000
+  Dressed echo (eps_A=0.01, eps_B=0.10, bar=0.08): 11.621739
+  Max drift under +/-65,000 watch zero-point shift: 1.08e-11
+  Link-only delay under NAIVE identity scaling   : +0.000000  -> [FALSIFIED: blind to M]
+  Link-only delay under ADJUGATE trace-reversal  : +1.739130  -> [PASS: factor-of-2 active]
+  Inhomogeneous M : R_AC^2 + R_CB^2 = 28.5184 != R_AB^2 = 33.7662 (curved)
+  Uniform shell   : R_AC^2 + R_CB^2 = 29.1600 == R_AB^2 = 29.1600 (locally flat)
+
+[TEST 2] N=1600 All-to-All Positivity & Emergent 1/mu Scaling
+  Min eigenvalue of naive (I - G)               : -4.0600  -> [FALSIFIED: negative norms]
+  Min eigenvalue of degree-balanced L           : +0.6561  -> [PASS: strictly positive]
+  Multi-hop fit R^2 to bare Gaussian input      : 0.8185
+  Multi-hop fit R^2 to emergent 1/mu potential  : 0.9222  -> [PASS: 1/mu emerges]
+
+[TEST 3] Grazing Cluster b-Sweep (Alice-Bob mismatch = 6.40, bare echo = 12.80)
+  Impact b | Endpoint-Only Delay |  Chord-Sea Delay | Analytic ln-Shape
+  --------------------------------------------------------------------
+      3.20 |             0.00614 |          0.01671 |           0.88137
+      2.20 |             0.00850 |          0.02731 |           1.16928
+      1.50 |             0.01012 |          0.03601 |           1.50172
+      1.00 |             0.01103 |          0.04147 |           1.87986
+      0.65 |             0.01145 |          0.04425 |           2.29724
+      0.40 |             0.01162 |          0.04549 |           2.77647
+  --------------------------------------------------------------------
+  Grazing surge (b=0.40 vs b=3.20): Endpoint=1.89x | Chord-Sea=2.72x | GR=3.15x
+  Chord-Sea R^2 match to logarithmic Shapiro curve: 0.8479
+==========================================================================

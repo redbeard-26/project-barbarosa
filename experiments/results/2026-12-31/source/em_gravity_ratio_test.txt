@@ -1,0 +1,39 @@
+================================================================================
+PROJECT BARBAROSA — EM / GRAVITY LOOP-PHASE & RATIO FALSIFICATION SUITE
+================================================================================
+
+[TEST 1] 3-Node U(1) Phase Firewall & Directional/Charge Sign Table
+  Loop flux Phi_ABC = +pi/2 | Private phase gauge drift: 0.00e+00
+  Neutral  (q =  0), Outbound A -> B   | EM shift = +0.00000 | Grav drain = +0.09000
+  Neutral  (q =  0), Return   B -> A   | EM shift = +0.00000 | Grav drain = +0.09000
+  Positive (q = +1), Outbound A -> B   | EM shift = +0.09000 | Grav drain = +0.09000
+  Positive (q = +1), Return   B -> A   | EM shift = -0.09000 | Grav drain = +0.09000
+  Negative (q = -1), Outbound A -> B   | EM shift = -0.09000 | Grav drain = +0.09000
+  Negative (q = -1), Return   B -> A   | EM shift = +0.09000 | Grav drain = +0.09000
+
+[TEST 2] Coupling-Order Hierarchy (Weak-Link Scaling as g_step -> 0)
+  Step coupling g |    Rel EM Shift |      Grav Drain |  EM / Grav Ratio
+  --------------------------------------------------------------------
+          1.0e-01 |      2.0000e-01 |      1.0000e-02 |           20.00x
+          1.0e-02 |      2.0000e-02 |      1.0000e-04 |          200.00x
+          1.0e-03 |      2.0000e-03 |      1.0000e-06 |         2000.00x
+          1.0e-04 |      2.0000e-04 |      1.0000e-08 |        20000.00x
+
+[TEST 3A] Crowd-Stiffness Dilution at Fixed Horizon (R_H = 6.0, ell_0 = 1.35)
+  Dimensionless Background-to-Pair Load: (Cosmic Bg Potential) / (1-Particle Pair Potential)
+  Crowd N |  Grav Bg / Pair |  Mean EM Bg / Pair |  RMS |EM| / Pair | Bound-Dipole |EM|
+  -----------------------------------------------------------------------------------
+      300 |          110.5x |             -0.11x |             4.3x |             0.12x
+      600 |          186.2x |             +1.26x |             3.8x |             0.01x
+     1200 |          375.8x |             +3.17x |             7.9x |             0.15x
+     2400 |          788.6x |             +0.50x |            10.9x |             0.03x
+  -----------------------------------------------------------------------------------
+  Fixed-Horizon Exponent d(ln[Grav_Bg/Pair])/d(ln N): 0.952 (analytic N/R_H target = 1.000)
+
+[TEST 3B] Expanding Horizon at Constant Density (R_H ~ N^(1/3) -> target N / R_H ~ N^(2/3))
+  Crowd N =  300 (R_H = 4.20) | Grav Bg / Pair =    169.7x
+  Crowd N =  600 (R_H = 5.29) | Grav Bg / Pair =    253.0x
+  Crowd N = 1200 (R_H = 6.67) | Grav Bg / Pair =    332.7x
+  Crowd N = 2400 (R_H = 8.40) | Grav Bg / Pair =    401.0x
+  Constant-Density Exponent d(ln[Grav_Bg/Pair])/d(ln N): 0.412 (analytic N^(2/3) target = 0.667)
+================================================================================

@@ -1,0 +1,6 @@
+
+[TREES] Q15: parenthesization coherence under uniform Catalan sampling
+  m= 3: source merge sampler 0.760; uniform Catalan 0.764; 30-sample noise floor 0.183
+  m= 5: source merge sampler 0.545; uniform Catalan 0.537; 30-sample noise floor 0.183
+  m= 8: source merge sampler 0.356; uniform Catalan 0.303; 30-sample noise floor 0.183
+  m=12: source merge sampler 0.216; uniform Catalan 0.212; 30-sample noise floor 0.183

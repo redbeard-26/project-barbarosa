@@ -17,3 +17,7 @@ Record exact dependency commits and inspect every relevant `#print axioms` resul
 ## December 31 source revision
 
 [EmergentSpacetime.lean](source-revisions/2026-12-31/EmergentSpacetime.lean) extracts the complete code section from “Emergent Spacetime — Lean 4 Formalization (Axiom Firewall)”, modified 2026-12-31 18:42:25 UTC, normalizing document line endings and omitting Google Docs code-block markers. It adds Modules 7 and 8; preserved separately from the original pinned starter, not substituted into its build. Source claims zero sorry; no kernel build or axiom output verified here. [Audit](../research/notes/2026-12-31-quantum-foundations-benchmarks.md) identifies theorem statements, premises and experimental controls. A compatible pinned toolchain, independently checked dependencies, and actual kernel receipts are needed.
+
+## Independent build (December 31)
+
+Neither the starter nor the December 31 revision compiles as published under Lean and Mathlib v4.15.0. The [repaired revision](repaired/2026-12-31/EmergentSpacetime.lean) does, with no `sorryAx`. [Independent checks](independent/IndependentChecks.lean) adds the two-leg channel bound and shows which premises carry the λ = 1/2 result. See the [findings](../research/notes/2026-12-31-independent-replication.md) and [compiler receipts](independent/receipts). This supersedes the "not yet built" remarks above. Human review is still needed.

@@ -1,0 +1,9 @@
+
+[CROWD] Q14: does background/pair load keep growing as N^(2/3) at constant density?
+  source    load/pair [166.2, 236.7, 308.0, 395.6, 477.5] (s.e. [5.6, 1.5, 9.5, 13.9, 18.0])
+            local exponents [0.510, 0.380, 0.361, 0.271]; overall 0.379; target 0.667; saturation 0
+  massless  load/pair [136.7, 206.0, 282.9, 432.2, 632.1] (s.e. [4.0, 7.3, 13.8, 17.5, 19.1])
+            local exponents [0.592, 0.458, 0.612, 0.548]; overall 0.549; target 0.667; saturation 0
+  interior on-site mass left in the source operator at N=4800: 0.2437, so screening length sqrt(D/m) = 4.58
+  massless continuum prediction, extrapolation length 0.5: [148.7, 201.3, 282.9, 408.5, 602.0]; exponents [0.437, 0.491, 0.530, 0.559] -> 0.667
+  massless continuum prediction, extrapolation length 1.0: [171.3, 229.1, 316.6, 449.3, 651.8]; exponents [0.419, 0.467, 0.505, 0.537] -> 0.667

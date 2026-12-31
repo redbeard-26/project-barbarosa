@@ -1,0 +1,27 @@
+======================================================================================
+PROJECT BARBAROSA — UNIFIED RAYLEIGH (v16 Eq. 54) NETWORK VARIATIONAL SUITE
+======================================================================================
+
+[GATE 1 & 2] Branch-Free C_J Rayleigh Functional Across v16 Lepton Generations (N=1600)
+  Lepton Pair  | v16 Load z^2 |  Pi_0(Y_1) |  Pi_0(Y_J) | |U_EM / U_grav| (p=1) |   Drop vs e-e
+  -----------------------------------------------------------------------------------------
+  e-  / e-     |     0.001628 |    +239.26 |    +0.0085 |            8.987e+07x |          1.0x
+  mu- / mu-    |     0.336646 |    +239.26 |    +0.0085 |            2.102e+03x |      42754.0x
+  tau-/ tau-   |     5.661726 |    +239.26 |    +0.0085 |            7.432e+00x |   12092817.3x
+
+[GATE 3] Singlet Metric Exponent Test: Linear (p=1) vs Literal v16 Norm-Squared (p=2)
+  Crowd N |   Pi_0(Y_1) |  |Pi_0(Y_J)| |  M_grav / M_EM (p=1) |  M_grav / M_EM (p=2)
+  ----------------------------------------------------------------------------------
+      300 |       39.98 |      0.01735 |               40.28x |              1598.8x
+      600 |       93.36 |      0.02533 |               92.03x |              8710.9x
+     1200 |      171.86 |      0.03957 |              166.28x |             29489.4x
+     2400 |      370.17 |      0.02500 |              362.12x |            136943.1x
+  ----------------------------------------------------------------------------------
+  Measured N-scaling slopes: p=1 exponent = 1.036 (~N^1) | p=2 exponent = 2.102 (~N^2)
+
+[GATE 4] Premise P5 Z_2 Conjugation-Parity Check (Cross-Term c in 2x2 Channel Metric)
+  Cross-coupling c = 0.0000 | Induced |q_eff / mu_S| = 0.000e+00 -> PASS (exact charge neutrality)
+  Cross-coupling c = 0.0001 | Induced |q_eff / mu_S| = 5.255e-06 -> FALSIFIED (neutral mass induces fake A_0)
+  Cross-coupling c = 0.0100 | Induced |q_eff / mu_S| = 5.256e-04 -> FALSIFIED (neutral mass induces fake A_0)
+  Cross-coupling c = 0.1000 | Induced |q_eff / mu_S| = 5.308e-03 -> FALSIFIED (neutral mass induces fake A_0)
+======================================================================================

@@ -20,6 +20,7 @@ This directory contains candidate reproducible models, tests, parameters and out
 
 - [RCHO Dirac/Yukawa mass bridge audit](rcho_dirac_yukawa_mass_bridge_audit.py) (source modified 2026-12-31 19:30:36 UTC, 23,111 bytes).
 - [Dirac/Yukawa static audit and exact small checks](../research/notes/2026-12-31-dirac-yukawa-bridge-audit.md) (full matrix suite unrun; conditional mass and carrier arithmetic checked).
+- [Independent controls](independent_controls_2026_12_31.py) and [saved output](results/2026-12-31/) for all ten source scripts. [Findings](../research/notes/2026-12-31-independent-replication.md). This supersedes the "not independently executed" remarks above; physical applicability is still open.
 
 - [Network gravity tests](network_gravity/README.md) (B-TEST-004-10 to 004-14): light-delay refinement, clustering, link counts, settled networks and shared clock rates. See the [results and limits](../research/notes/2026-12-31-network-first-gravity.md).
 

@@ -1,0 +1,28 @@
+=== GATE 1: Relational Spinor-Singlet CHSH & Watch-Zero Invariance ===
+  Emergent radar separation mu_AB (watch offsets cancelled): 130.0000
+  Spinor-singlet |S_CHSH| : 2.82842712 (target 2*sqrt(2) = 2.82842712)
+  SU(2) frame-scramble drift: 4.44e-16
+  Max separable product-state |S_CHSH| (500 trials): 1.410669 <= 2.000000
+
+=== GATE 2: Axiom 3 Gram Positivity (Q >= 0) vs. Square-Bit PR Box ===
+  Classical boundary (S = 2.0000)   min_eig(Q): +0.292893 (PASS: interior Q > 0)
+  Tsirelson boundary (S = 2.8284)   min_eig(Q): -1.238692e-16 (PASS: rank-2 boundary)
+  Super-Tsirelson    (S = 2.9000)   min_eig(Q): -0.025305 (FALSIFIED: Q < 0)
+  PR Square-Bit Box  (S = 4.0000)   min_eig(Q): -0.414214 (FALSIFIED: 1 - sqrt(2))
+
+=== GATE 3: Marginal No-Signaling vs. Element-Wise Nonlinearity Trap ===
+  Linear projective no-signaling drift (100 Bob bases): 9.11e-16
+  Element-wise cubic sigma(psi) FTL signaling leak    : 0.032544 (FALSIFIED)
+  Quadratic density backreaction K[rho] signaling leak: 2.38e-16 (PASS)
+
+=== GATE 4: Emergent Lieb-Robinson Cone on L=8 Determinant Chain ===
+  End-to-end determinant distance mu_(0,7) = 10.50, early time t = 0.25
+  Gaussian determinant sea ||[O_0(t), O_7]|| : 1.179e-09 (exponentially suppressed)
+  Flat all-to-all control  ||[O_0(t), O_7]|| : 5.910e-01 (FALSIFIED: instant jump)
+
+=== GATE 5: 3-Node Active-Shadow Causality & Precursor Suppression ===
+  Broadband pulse (dw/Gamma_B = 5.00) shadow transmission : 7.1321e-01
+  Narrowband clock (dw/Gamma_B = 0.08) shadow transmission: 3.1698e-03 (>140x suppressed)
+  Gaussian bare-link precursor at mu_AC = 6*ell_0         : 1.523e-08
+
+ALL 5 QUANTUM FOUNDATIONS FALSIFICATION GATES PASSED.

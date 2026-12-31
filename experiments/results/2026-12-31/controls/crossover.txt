@@ -1,0 +1,13 @@
+
+[CROSSOVER] Q05: is the deceleration-to-acceleration crossover parameter-free?
+  |E_grav(a0)| = 52.3384: the source divides E by this number, but leaves the floor 0.10871 unscaled
+  source, |E(a0)| set to 1      : crosses at a = 2.694 on the tabulated range
+  unnormalized network energy   : decelerates throughout on the tabulated range
+  |E(a0)| set to 0.1            : accelerates throughout on the tabulated range
+  |E(a0)| set to 10             : decelerates throughout on the tabulated range
+  source trajectory ends at a = 4.409; table ends at 3.25; 22 of 60 samples lie outside it
+  last in-range sample: a = 3.246, a'' = +0.1308, q = -0.228 (source prints q = -0.524)
+  D1 exponent with assumed origin t0 = 0.500 a0/v0: 0.582
+  D1 exponent with assumed origin t0 = 0.667 a0/v0: 0.674
+  D1 exponent with assumed origin t0 = 1.000 a0/v0: 0.850
+  D1 exponent with the origin fitted: 0.641 (t0 = 0.606 a0/v0)

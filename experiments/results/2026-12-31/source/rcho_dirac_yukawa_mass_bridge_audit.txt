@@ -1,0 +1,42 @@
+============================================================================================
+PROJECT BARBAROSA — TIER 3 R x C x H x O DIRAC YUKAWA & MASS-RATIO BRIDGE AUDIT
+============================================================================================
+
+[GATE 1] Exhaustive 16x16 Symmetric Lorentz-Scalar Mass Bilinear Sieve (136 total modes)
+  Unbroken SU(3)_c x SU(2)_L x U(1)_Y invariant modes : 1 / 136
+  Localization of bare mode on sterile (nu_R^c nu_R^c): 100.00% (index 15: nu_R^c (Gr3))
+  Post-EWSB SU(3)_c x U(1)_EM x U(1)_{B-L} Dirac modes: 4 / 136 (u, d, e, nu_D)
+  Post-EWSB SU(3)_c x U(1)_EM total modes (Dirac+Maj) : 6 / 136 (4 Dirac + nu_L^2 + nu_R^c2)
+  Same-chirality leakage in Dirac mass modes          : 9.92e-16 (strictly Grade-even <-> Grade-odd)
+
+[GATE 2] Canonical Hurwitz Octonion Norm Bilinear B_O & Higgs Bidoublet Audit
+  B_O = Re_O(conj_O(w_a)*w_b) SU(3)_c invariance err  : 1.44e-15
+  B_O = Re_O(conj_O(w_a)*w_b) U(1)_{B-L} invar. err   : 5.66e-16
+  B_O same-parity (even-even / odd-odd) block norm    : 0.00e+00
+  B_O singular values across all 8 lepton/quark states: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  Canonical M_16 = Phi_H (x) B_O [SU(3)_c, U(1)_EM]   : 2.55e-13
+  H_32 trace norms: Tr_16(T_3L^2) = 2.0000, Tr_16(Y^2) = 3.3333, Tr_16(Q_EM^2) = 5.3333
+  Bare unified Weinberg angle sin^2(theta_W) = 3/8    : 0.375000 | Custodial rho = 1.000000
+
+[GATE 3] End-to-End Derivation of Mass-Paper Input I2 (Weak-Doublet Carrier Rule)
+  H_32 Grade-0 lepton doublet |Q_EM| = [0.0, 1.0] -> P_lep = [0.5, 0.5] -> |rho_e| = 1.41421356
+  H_32 Grade-2 quark  doublet |Q_EM| = [0.666667, 0.333333] -> P_qrk = [0.648148, 0.351852] -> (|rho_u|, |rho_d|) = (1.24211801, 1.68585446)
+  Max deviation from v16 exact ledger (sqrt(2), sqrt(54/35), sqrt(54/19)): 2.22e-16 -> [PASS: Input I2 derived]
+
+[GATE 4] Inter-Sector Bare Scale Falsification Test (M_f = m_{heavy} / |z_{heavy}|^{2 p_f})
+  Empirical bare scales at M_Z: M_e = 0.3084 GeV | M_d = 0.2808 GeV | M_u = 4.9342 GeV | M_nu = 1.134e-12 GeV
+  4A. Single real-H scalar (|v_u|=|v_d| => M_u=M_d): predicts m_t/m_b = 3.425 vs obs 60.18 -> [FALSIFIED]
+      Required C x H bidoublet VEV ratio tan(beta) = v_u/v_d = M_u(M_Z)/M_d(M_Z) = 17.57 (vs naive m_t/m_b = 60.18)
+  4B. Canonical B_O unit-norm prediction M_d = M_e inside H_d (zero B-L Yukawa parameter):
+      Closed-wave amplification ratio |z_d,0|^(2p_d)/|z_e,0|^(2p_e) = 1.7945 vs obs m_b(M_Z)/m_tau(M_Z) = 1.6339
+      Ratio M_d / M_e at mu = M_Z       : 0.9105 (within -8.95% at M_Z; crosses 1.0000 at mu_* ~ 29.1 GeV)
+      Ratio M_d / M_e at mu = 10^16 GeV : 0.4303 -> [FALSIFIES 10^16 GeV GUT matching for bare M_d = M_e]
+  4C. Up-Neutrino H_u unification (M_{nu,D} = M_u) + degenerate Majorana seesaw:
+      Dirac End(V) radial p_D = sqrt(3/2) -> seesaw 2*p_D = 2.449490 == sqrt(6) (2.449490) at M_R = 2.146e+13 GeV
+
+[GATE 5] 3-Generation Family Tensor Firewall Audit for Input I3 (C^3_family x H_32)
+  Unbroken bare Majorana modes across 3 families      : 6 (exact Sym^2(3*) = 6 for M_R^{ij} = M_R^{ji})
+  Post-EWSB Dirac family modes across (u, d, e, nu_D) : 36 (= 4 x 9: all four Y_f unrestricted in End(V) = 1 + 8)
+  Firewall Verdict on Input I3: Pure RCHO x C^3 does NOT force Y_u in Sym^2(V*) (dim 6) or M_nu in sl(V) (dim 8);
+  Input I3 strictly requires unified multiplet pairing (SU(5) 10_i 10_j 5_H / E_7 133) beyond Tier 3 RCHO.
+============================================================================================
