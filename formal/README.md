@@ -44,3 +44,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 6–7 proposals
 
 [Module 12](proposals/2027-01-01/Module12_RayleighHierarchyAndNeutrality.lean) and [Module 13](proposals/2027-01-01/Module13_ThreeGenerationCirculantAndLoopDet.lean) are imported source drafts (not kernel-verified or canonical). [Independent algebraic controls](../research/notes/2027-01-01-round6-round7-formalization.md) identify the weighted-neutrality and unique-family-count gaps and the determinant phase interface defect. See [research map](research-map.md).
+
+## Round 8–9 proposals
+
+[Module 14](proposals/2027-01-01/Module14_OctonionColorTrapping.lean) and [Module 15](proposals/2027-01-01/Module15_GravitationalLensingAndDarkMatterBounds.lean) archived unchanged as source proposals. The new drafts cover remaining question areas; source Round 9 filenames vary from the actual artifacts. [Audit and controls](../research/notes/2027-01-01-round8-round9-formalization.md). Neither has a kernel receipt; canonical reference remains Modules 1–8.

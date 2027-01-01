@@ -64,3 +64,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q08 B-TEST-002-12: [exact stronger negative control](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8273613748) extends `quadForm4`, `axiom3_positivity_tsirelson_bound` toward common m×2 Gram completion; pairwise CHSH bounds insufficient.
 
 [Evidence and limitations](../research/notes/2027-01-01-round6-round7-formalization.md). Canonical reference unchanged.
+
+## Round 8–9 proposed extensions and evaluations (2027-01-01 UTC)
+
+- Q15/Q16: `Barbarosa.Module14.oct_decomp`, `watch_zero_on_W`, `watch_filter_eq_twice_projC`, `meson_singlet_in_C`, `baryon_triple_in_C`, `color_frustration_witness`, `g2_su3_coset_dim_eq_dimW`. Canonical `Oct.projCJ`, `Oct.perpCJ`, `Oct.clock_origin_superselection`; actual real group representation, tensor composition and dynamics missing. B-TEST-006-16.
+- Q04/Q07: `Barbarosa.Module15.naive_identity_null_invariant`, `dress_null_det_formula`, `breathing_zero_iff_gamma_one`, `cassini_breathing_eq_gamma_err`, `linear_operator_zero_excess_delay`, `keplerian_velocity_strictly_drops`, `horizon_floor_worsens_screening`. Canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `positivity_boundary_pins_GR`; curvature/path readout and admissible response kernel gap. B-TEST-004-15.
+- Q20 B-TEST-006-17: evaluate `Module13.lam` for sensitivity; no canonical family/mass sector. Q11 B-TEST-002-13: [two-pass real O(2) null obstruction](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8275557957) anchored to `compass_rotation_preserves_pureLink_trace`, missing repeated-device/dimension premises.
+
+[Audits and explicit counterexamples](../research/notes/2027-01-01-round8-round9-formalization.md). Canonical unchanged.

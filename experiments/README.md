@@ -39,3 +39,10 @@ Record negative outcomes. Do not tune away counterexamples or infer physical agr
 - [`module13_lean_bridge_test.py`](module13_lean_bridge_test.py) — B-TEST-006-15, Q19/Q20/Q13; tests draft Module13 identities and ledger, source reports 500 trials and exact rational tests; both correct and incorrect phase conventions pass telescoping test.
 
 Full scripts not independently rerun this cycle. [Formal linkage and counterexamples](../research/notes/2027-01-01-round6-round7-formalization.md).
+
+## Round 8–9 bridge scripts
+
+- [`module14_lean_bridge_test.py`](module14_lean_bridge_test.py): B-TEST-006-16 Q15/Q16, source 500 trials; exact basis controls independently checked, script prints residuals without asserting most gates.
+- [`module15_lean_bridge_test.py`](module15_lean_bridge_test.py): B-TEST-004-15 Q04/Q07, source 500 trials; algebraic null and linear-response checks, not physical curvature or universal dark matter exclusion; some reported residuals not asserted.
+
+[Source status and independent controls](../research/notes/2027-01-01-round8-round9-formalization.md). Full Python suites not independently rerun.
