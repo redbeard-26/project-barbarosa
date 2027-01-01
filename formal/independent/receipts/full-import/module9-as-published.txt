@@ -1,0 +1,73 @@
+appended.lean:363:5: warning: unused variable `h_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Oct.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oct.clock_origin_superselection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unique_two_channel_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'higher_channel_triangle_jams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.round_trip_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.basis_free_null_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.clock_quotient_is_3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.emergent_3D_radar_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positivity_boundary_pins_GR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'local_hidden_variable_chsh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'axiom3_positivity_tsirelson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pr_box_violates_axiom3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'spinor_singlet_saturates_tsirelson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'entangled_marginal_no_signaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'projective_measurement_no_signaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lieb_robinson_cone_suppression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'compass_invariance_pins_born_exponent_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'compass_rotation_preserves_pureLink_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'conserved_single_quantum_antibunching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'watch_zero_decoherence_and_eraser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'born_maverick_chebyshev_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+appended.lean:814:49: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+appended.lean:814:49: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+appended.lean:849:72: error: unsolved goals
+u u_emit u_recv dT c1 c2 c3 R0 dT_emit dT_recv : ℝ
+hu : -1 < u ∧ u < 1
+hue : -1 < u_emit ∧ u_emit < 1
+hur : -1 < u_recv ∧ u_recv < 1
+hR0 : 0 < R0
+h_null : ((1 - u) * dT) ^ 2 = (1 + u) ^ 2 * (c1 ^ 2 + c2 ^ 2 + c3 ^ 2)
+h_emit : dT_emit = flrwScaleFactor u_emit * R0
+h_recv : dT_recv = flrwScaleFactor u_recv * R0
+h1mu : 0 < 1 - u
+h1pu : 0 < 1 + u
+h1mue : 0 < 1 - u_emit
+h1pue : 0 < 1 + u_emit
+h1mur : 0 < 1 - u_recv
+h1pur : 0 < 1 + u_recv
+ha_pos : 0 < flrwScaleFactor u
+hae_pos : 0 < flrwScaleFactor u_emit
+⊢ dT * (1 - u) = (1 - u) * dT
+appended.lean:854:2: error: unsolved goals
+case refine_2
+u u_emit u_recv dT c1 c2 c3 R0 dT_emit dT_recv : ℝ
+hu : -1 < u ∧ u < 1
+hue : -1 < u_emit ∧ u_emit < 1
+hur : -1 < u_recv ∧ u_recv < 1
+hR0 : 0 < R0
+h_null : ((1 - u) * dT) ^ 2 = (1 + u) ^ 2 * (c1 ^ 2 + c2 ^ 2 + c3 ^ 2)
+h_emit : dT_emit = flrwScaleFactor u_emit * R0
+h_recv : dT_recv = flrwScaleFactor u_recv * R0
+h1mu : 0 < 1 - u
+h1pu : 0 < 1 + u
+h1mue : 0 < 1 - u_emit
+h1pue : 0 < 1 + u_emit
+h1mur : 0 < 1 - u_recv
+h1pur : 0 < 1 + u_recv
+ha_pos : 0 < flrwScaleFactor u
+hae_pos : 0 < flrwScaleFactor u_emit
+⊢ flrwScaleFactor u_recv * R0 * flrwScaleFactor u_emit = flrwScaleFactor u_recv * (flrwScaleFactor u_emit * R0)
+'Module9.pureLink_phase_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.triangle_holonomy_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.lorentz_sign_rule_and_neutral_immunity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.uniform_vacuum_offset_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.adjugate_flrw_redshift_law' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m55.058s
+user	0m54.291s
+sys	0m0.827s

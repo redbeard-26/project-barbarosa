@@ -2,7 +2,7 @@
 
 The [current canonical mathematical reference](README.md#canonical-model) is the repaired December 31, 2026 Lean formulation. This is a working, conditional model; not a validated theory. The links below refer to its actual declarations, not claims that the associated questions have been solved. A gap is an invitation to formalize, test or refute a proposal, not permission to treat it as an axiom. Source assessments, numerical evidence, formal proof validity and physical validity are separate statuses.
 
-**Baseline:** [repaired formulation](repaired/2026-12-31/EmergentSpacetime.lean) at `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`. [Independent build report](../research/notes/2026-12-31-independent-replication.md) describes the narrowed-import check, 21 audited theorems, remaining full-import build gate and false original statement. [IndependentChecks.lean](independent/IndependentChecks.lean) contains related checks, not automatic additions to the canonical definition set.
+**Baseline:** [repaired formulation](repaired/2026-12-31/EmergentSpacetime.lean) at `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`. [Independent build report](../research/notes/2026-12-31-independent-replication.md) describes the narrowed-import check, 21 audited theorems, full-import build gate ([since passed](independent/receipts/full-import/README.md)) and false original statement. [IndependentChecks.lean](independent/IndependentChecks.lean) contains related checks, not automatic additions to the canonical definition set.
 
 | Question | Current Lean anchor (existing names) | Formalization proposal/gap |
 |---|---|---|
@@ -42,7 +42,7 @@ Update this map when declarations or dependencies change. Existing historical ma
 
 ## Proposed extensions pending verification (2027-01-01 UTC)
 
-- Q05: `Module9.adjugate_flrw_redshift_law` (conditional endpoint proportionality and null relation; not evolution).
+- Q05: `Module9.adjugate_flrw_redshift_law` (conditional endpoint proportionality and null relation; not evolution); the published proof fails, and a [repaired copy](repaired/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean) passes.
 - Q06: `Module9.uniform_vacuum_offset_cancels` (uniform Herm2 difference only).
 - Q13: `Module9.pureLink_phase_invariant`, `Module9.triangle_holonomy_gauge_invariant`, `Module9.lorentz_sign_rule_and_neutral_immunity` (lifted real phases; compact quotient and charge normalization open).
 - Q21: proposed rational B−L/anomaly charge-table lemma, not yet Lean code; depends on Q17/Q18 chiral representation and Q20 family/Yukawa proposals.
