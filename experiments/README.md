@@ -82,3 +82,10 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## Region metric check
 
 - [emergent_space](emergent_space/README.md): B-TEST-003-19. Recovers a known curved metric from noisy link delays and clock ticks, and shows the scales where the definition breaks down. [Note](../research/notes/2027-01-01-emergent-space-definition.md). Not independently reviewed.
+
+## Round 18–19 bridge scripts
+
+- [Module24 bridge](module24_lean_bridge_test.py), 3328 bytes, B-TEST-006-28: source reports 500 trials with supplied Jarlskog angles and closed triples. No derivation of CKM or baryon abundance.
+- [Module25 bridge](module25_lean_bridge_test.py), 2448 bytes, B-TEST-006-29: source reports 500 trials. On-shell rho check is definitional, no independent charged-mass derivation or RG solution.
+
+[Independent audit](../research/notes/2027-01-01-round18-round19-formalization.md); source scripts not rerun.

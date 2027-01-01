@@ -68,3 +68,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Emergent space and metric proposals
 
 [Emergent space](proposals/2027-01-01/emergent_space/README.md): two files that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`, [receipt](proposals/2027-01-01/emergent_space/receipts/check-output.txt). They define order, distance, topology, dimension at a scale and one best-fit metric per region from clocks and links alone. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-emergent-space-definition.md).
+
+## Round 16–19 proposals
+
+[Module22](proposals/2027-01-01/Module22_ThreeGenerationC3AndV16LedgerCore.lean), [Module23](proposals/2027-01-01/Module23_UnifiedColorFamilyAndKoideCore.lean), [Module24](proposals/2027-01-01/Module24_CKMTrineUnitarityAndJarlskogCore.lean) and [Module25](proposals/2027-01-01/Module25_ElectroweakSymmetryBreakingCore.lean) remain source drafts, not kernel checked. [Round16–17 audit](../research/notes/2027-01-01-round16-round17-formalization.md); [Round18–19 audit](../research/notes/2027-01-01-round18-round19-formalization.md). The new source draft coverage does not supersede the canonical model or its full-import receipt.

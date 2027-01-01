@@ -123,3 +123,10 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q04: `EmergentSpace.states_are_flat`, `curved_not_states` show that one canonical state per node is flat and that curvature needs more general link delays. `EchoMetric.exists_unique_metric`, `messy_bound`, `breaks_down_below_ten` define a metric per region with an error. Curvature from changes in the metric, and any response to mass, are missing.
 
 [Proposals](proposals/2027-01-01/emergent_space/README.md), [note](../research/notes/2027-01-01-emergent-space-definition.md), [check](../experiments/emergent_space/README.md). Canonical unchanged.
+
+## Round 18–19 proposed extensions and evaluations
+
+- Q19/Q20/Q21 B-TEST-006-28: `ProjectBarbarosa.Module24.trine_doubly_stochastic_8`, `trine_trace_eq_transmission`, `unitarity_triangle_area_invariant`, `jarlskog_flips_under_cp`; missing actual family unitary transport, coherent composition and CP kinetics. Symmetric doubly-stochastic does not imply unistochastic; the assigned table alone is not CKM.
+- Q17/Q18 B-TEST-006-29: `ProjectBarbarosa.Module25.ewNeutralMat`, `ew_neutral_det_zero_photon_massless`, `ew_rho_parameter_exact_one`, `bare_weinberg_angle_3_8_cross`, `weinberg_angle_running_drop_strict`; missing canonical scalar/charged gauge dynamics, kinetic normalization and RG law. Neutral rank-one block does not determine charged mass; on-shell diagnostic is definitional.
+
+[Audit and exact controls](../research/notes/2027-01-01-round18-round19-formalization.md). Canonical unchanged.
