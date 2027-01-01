@@ -97,3 +97,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## Twist carried by frame changes
 
 - [link_twist](link_twist/README.md): B-TEST-004-40 and 004-41. Solves twist = k x energy on random networks without a grid, and applies the rule to states that circle. [Note](../research/notes/2027-01-01-option-d-link-twist.md). Not independently reviewed.
+
+## Node orientations
+
+- [node_orientation](node_orientation/README.md): B-TEST-004-50 to 004-52. Tests whether comparing node orientations can give curvature around a mass. Negative result. [Note](../research/notes/2027-01-01-option-e-node-orientation.md). Not independently reviewed.

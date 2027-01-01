@@ -80,3 +80,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Twist carried by frame changes
 
 [One proposal file](proposals/2027-01-01/link_twist/README.md) that compiles against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-d-link-twist.md).
+
+## Node orientations
+
+[One proposal file](proposals/2027-01-01/node_orientation/README.md) that compiles against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. It evaluates links that compare node orientations, and the result is negative: such links make the origin of states special. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-e-node-orientation.md).
