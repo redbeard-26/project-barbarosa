@@ -7,5 +7,6 @@ Interpretation: [note](../../research/notes/2027-01-01-option-c-internal-dimensi
 | B-TEST-004-18 | `run_sphere.py SEED`, `run_mass.py SEED` | Compares node states only, own link delays, and extra internal dimensions. Results: [sphere](results/sphere_output.txt) (seed 0), [mass](results/mass_output.txt) (seeds 0 to 3) |
 | B-TEST-004-19 | `circling.py` | Echoes along a row of linked nodes whose states circle in one internal plane. [Results](results/circling.txt). A few minutes |
 | B-TEST-004-20 | `regions.py CASE SEED` | Curvature read from echoes: `circle` (one mass), `two` (two masses at right angles), `sheet` (equal pull). [Results](results/regions.txt) |
+| B-TEST-004-21 | `many_paths.py` | Adds every path from a star to a telescope, with no rule on which nodes link. [Results](results/many_paths.txt) |
 
 `curvature_options.py` holds the shared readout.

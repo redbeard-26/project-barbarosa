@@ -1,0 +1,11 @@
+nodes  2000, circle rate    50, strength  1.000: links per path  1000.0, circle turn per link    0.10, direct link alone 0.0000, all paths together 0.992, spread between paths 0.001, share of direct path 10^-601.5
+nodes  2000, circle rate    50, strength  0.100: links per path   182.6, circle turn per link    0.55, direct link alone 0.0000, all paths together 0.730, spread between paths 0.036, share of direct path 10^-82.7
+nodes  2000, circle rate    50, strength  0.010: links per path    20.8, circle turn per link    4.81, direct link alone 0.0000, all paths together 0.069, spread between paths 0.028, share of direct path 10^-8.6
+nodes  2000, circle rate    50, strength  0.001: links per path     3.0, circle turn per link   33.38, direct link alone 0.0000, all paths together 0.002, spread between paths 0.003, share of direct path 10^-0.9
+nodes  2000, circle rate    50, strength  0.000: links per path     1.2, circle turn per link   83.35, direct link alone 0.0000, all paths together 0.000, spread between paths 0.000, share of direct path 10^-0.1
+
+nodes     3, circle rate    50, strength  0.100: links per path     1.1, circle turn per link   91.67, direct link alone 0.0000, all paths together 0.000, spread between paths 0.000, share of direct path 10^-0.0
+nodes    10, circle rate    50, strength  0.100: links per path     1.7, circle turn per link   57.89, direct link alone 0.0000, all paths together 0.000, spread between paths 0.001, share of direct path 10^-0.3
+nodes   100, circle rate    50, strength  0.100: links per path     9.9, circle turn per link   10.09, direct link alone 0.0000, all paths together 0.022, spread between paths 0.015, share of direct path 10^-4.1
+nodes  1000, circle rate    50, strength  0.100: links per path    91.7, circle turn per link    1.09, direct link alone 0.0000, all paths together 0.454, spread between paths 0.052, share of direct path 10^-41.3
+nodes  3000, circle rate    50, strength  0.100: links per path   273.5, circle turn per link    0.37, direct link alone 0.0000, all paths together 0.850, spread between paths 0.022, share of direct path 10^-124.1

@@ -92,4 +92,4 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 
 ## States in internal dimensions
 
-- [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-20. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.
+- [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-21. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.
