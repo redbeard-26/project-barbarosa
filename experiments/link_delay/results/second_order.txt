@@ -1,0 +1,8 @@
+regular nodes in shell 300 seed 1: first-order imbalance 2e-07; c = 0.110 +- 0.055 (GR 0.5); error against GR y^2/2: 1.385; left over along relabelling 0.053
+regular nodes in shell 1209 seed 1: first-order imbalance 3e-07; c = 0.564 +- 0.187 (GR 0.5); error against GR y^2/2: 3.127; left over along relabelling 0.016
+regular nodes in shell 1197 seed 2: first-order imbalance 3e-07; c = 0.369 +- 0.030 (GR 0.5); error against GR y^2/2: 0.706; left over along relabelling 0.016
+regular nodes in shell 2913 seed 1: first-order imbalance 1e-07; c = 0.425 +- 0.005 (GR 0.5); error against GR y^2/2: 0.247; left over along relabelling 0.005
+even nodes in shell 374 seed 1: first-order imbalance 2e-06; c = -7.661 +- 5.675 (GR 0.5); error against GR y^2/2: 57.440; left over along relabelling 0.031
+even nodes in shell 1436 seed 1: first-order imbalance 3e-06; c = 0.293 +- 0.018 (GR 0.5); error against GR y^2/2: 0.783; left over along relabelling 0.017
+even nodes in shell 1423 seed 2: first-order imbalance 7e-06; c = 0.370 +- 0.054 (GR 0.5); error against GR y^2/2: 1.315; left over along relabelling 0.007
+even nodes in shell 2840 seed 1: first-order imbalance 2e-06; c = 0.370 +- 0.014 (GR 0.5); error against GR y^2/2: 0.543; left over along relabelling 0.006

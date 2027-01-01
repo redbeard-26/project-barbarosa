@@ -101,3 +101,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## Node orientations
 
 - [node_orientation](node_orientation/README.md): B-TEST-004-50 to 004-52. Tests whether comparing node orientations can give curvature around a mass. Negative result. [Note](../research/notes/2027-01-01-option-e-node-orientation.md). Not independently reviewed.
+
+## Link delays
+
+- [link_delay](link_delay/README.md): B-TEST-004-30 to 004-33. Each link has its own delay, set by general relativity's equation written for links. Tests clock slowing and curvature around a mass on even and clumped networks. [Note](../research/notes/2027-01-01-option-b-link-delays.md). Not independently reviewed.

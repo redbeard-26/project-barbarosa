@@ -150,3 +150,9 @@ Update this map when declarations or dependencies change. Existing historical ma
 [Proposal](proposals/2027-01-01/node_orientation/README.md), [note](../research/notes/2027-01-01-option-e-node-orientation.md), [tests](../experiments/node_orientation/README.md). Canonical unchanged.
 
 Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is strictly positive only when l≠0 and q≠±1. The theorem's stated equality is retained unchanged.
+
+## Link delays (proposal)
+
+- Q01/Q03/Q04, B-TEST-004-30 to 004-33: `LinkDelay.rates_iff_triangles`, `tetra_is_canonical`, `balanced_iff`, `rate_fixes_length`, `light_time_is_doubled`, `mass_is_twist`, `straight_line_rate_needs_no_mass`. Anchors `Herm2.sub`, `Herm2.clock_quotient_is_3D`, `EmergentSpace.ofStates_echo`. Given general relativity's equation written for links, clock slowing fixes the stretch of space, and simulations give GM/r on even and clumped networks. Missing: a reason for the rule, a reason for three dimensions, and the gap angles built from tetrahedra in Lean.
+
+[Proposal](proposals/2027-01-01/link_delay/README.md), [note](../research/notes/2027-01-01-option-b-link-delays.md), [tests](../experiments/link_delay/README.md). Canonical unchanged.

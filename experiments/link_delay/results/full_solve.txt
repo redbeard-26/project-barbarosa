@@ -1,0 +1,24 @@
+== CUT 1e-9
+even n=186 links=1131 seed=1
+  rule's second-order form on lengths: 100 up, 479 down, 300 flat; free links 879, free nodes 100 (3 x nodes = 300)
+    step 0: largest imbalance 5.0e-04
+    step 1: largest imbalance 1.4e-07
+    step 2: largest imbalance 1.8e-06
+    step 3: largest imbalance 3.7e-04
+    step 4: largest imbalance 1.9e-04
+  imbalance left 1.9e-04 6.5e-05; first order: size 1.014 of GR
+  second order of clock rate: -2.299 (GR 0.5), leftover 0.911
+  stretch of space / clock slowing (GR 1): 0.9946
+  scrambled start (2e-05 in lengths, 0.0002 in rates): imbalance left 1.3e-04; clock rates differ from first run by 9.6e-04 of the effect
+== CUT 1e-5
+even n=186 links=1131 seed=1
+  rule's second-order form on lengths: 100 up, 479 down, 300 flat; free links 879, free nodes 100 (3 x nodes = 300)
+    step 0: largest imbalance 5.0e-04
+    step 1: largest imbalance 2.0e-07
+    step 2: largest imbalance 9.1e-09
+    step 3: largest imbalance 9.1e-09
+    step 4: largest imbalance 9.1e-09
+  imbalance left 9.1e-09 9.1e-09; first order: size 1.014 of GR
+  second order of clock rate: -1.492 (GR 0.5), leftover 0.981
+  stretch of space / clock slowing (GR 1): 1.0000
+  scrambled start (2e-05 in lengths, 0.0002 in rates): imbalance left 9.1e-09; clock rates differ from first run by 1.8e-05 of the effect
