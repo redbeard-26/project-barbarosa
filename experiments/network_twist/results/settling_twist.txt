@@ -1,0 +1,15 @@
+1 Settling to least twist, 9 internal dimensions, 6 nodes
+   time     0.00: twist left 9.28e-02, size 4.546
+   time     0.40: twist left 1.34e-04, size 1.585
+   time     4.00: twist left 1.57e-08, size 1.475
+   time    40.00: twist left 5.34e-32, size 1.475
+2 Circulating closed twist, 9 internal dimensions. E = energy, J = total circulation
+   nodes 2 size 1.0: residual of balance 2.2e-16  E=2.2500 J=2.1213  E/J^(4/3)=0.8255
+   nodes 2 size 1.5: residual of balance 8.9e-16  E=11.3906 J=7.1595  E/J^(4/3)=0.8255
+   nodes 3 size 1.0: residual of balance 4.4e-16  E=9.0000 J=8.4853  E/J^(4/3)=0.5200
+   nodes 3 size 1.5: residual of balance 1.8e-15  E=45.5625 J=28.6378  E/J^(4/3)=0.5200
+   nodes 4 size 1.0: residual of balance 8.9e-16  E=22.5000 J=21.2132  E/J^(4/3)=0.3832
+   nodes 4 size 1.5: residual of balance 1.8e-15  E=113.9062 J=71.5946  E/J^(4/3)=0.3832
+   nudge 0: twist over 60 time units min 0.750 max 0.750; energy drift 4.0e-12
+   nudge 0.0001: twist over 60 time units min 0.750 max 0.750; energy drift 3.0e-10
+   nudge 0.01: twist over 60 time units min 0.742 max 0.754; energy drift 2.5e-08

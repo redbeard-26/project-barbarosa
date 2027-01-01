@@ -106,3 +106,12 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q14: Module22 `v16_c_parity_neutrality` conditional integer symmetry, not derivation of physical parity.
 
 [Audit and counterexamples](../research/notes/2027-01-01-round16-round17-formalization.md). Canonical unchanged; draft coverage of all questions is not kernel verification.
+
+## Network twist proposed extensions (B-TEST-003-17/18, B-TEST-004-16/17, B-TEST-006-27)
+
+- Q03/Q04: `Herm2.sub_loop_closes` shows canonical links leave no loop twist. `Link`, `Link.canonical_loop_closes`, `Link.twisted_not_canonical` propose links as their own objects with the canonical link as the untwisted case. Anchors `Herm2.sub`, `Herm2.basis_free_null_incidence`.
+- Q04: `MassTwist.any_masses_allow_no_twist`, `MassTwist.GroupRule`, `MassTwist.group_rule_is_energy`, `MassTwist.every_strength_allowed`. Current rules do not make mass produce twist. Under the grouping hypotheses, twist is a constant times energy, and the constant is not fixed. Anchor `positivity_boundary_pins_GR`; motion and tilting links missing.
+- Q01: `OctHerm2.det_visible`, anchored to `Oct.clock_origin_superselection` and `Herm2.clock_quotient_is_3D`. When averaging applies between groups is not stated.
+- Q12/Q20: `Herm2.det_add_pureLink`, `TwistJoin.uniform_twist_quantized`. No particle mass is predicted.
+
+[Proposals](proposals/2027-01-01/network_twist/README.md), [model note](../research/notes/2026-12-31-network-first-twist.md), [grid tests](../research/notes/2026-12-31-twist-gravity-grid.md), [nested groups](../research/notes/2026-12-31-nested-groups.md). Canonical unchanged.

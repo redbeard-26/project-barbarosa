@@ -1,0 +1,5 @@
+links only: dims 6 nodes 4: share of spread per direction [0.447 0.246 0.144 0.086 0.051 0.025] accept 0.92
+links only: dims 6 nodes 8: share of spread per direction [0.288 0.217 0.172 0.137 0.107 0.08 ] accept 0.91
+links only: dims 6 nodes 16: share of spread per direction [0.214 0.189 0.175 0.158 0.14  0.123] accept 0.33
+links only: dims 9 nodes 16: share of spread per direction [0.152 0.143 0.124 0.113 0.105 0.104 0.096 0.086 0.076] accept 0.18
+links only: dims 3 nodes 16: share of spread per direction [0.413 0.329 0.258] accept 0.91

@@ -1,0 +1,13 @@
+1 mass^2 of the whole: direct 1789.093312 | from 3 big groups 1789.093312 | from 9 groups 1789.093312 | from 27 parts 1789.093312
+2 parts with mass/energy = x treated as massless: relative error of group mass
+   x=0.3: 1.08e-02   error/x^2 = 0.120
+   x=0.1: 1.37e-03   error/x^2 = 0.137
+   x=0.03: 1.03e-04   error/x^2 = 0.115
+   x=0.01: 1.20e-05   error/x^2 = 0.120
+3 smallest (group mass)/(sum of part masses) in 20000 groups without link energy: 1.0038
+4 20348 groups of 1-5 RCHO parts: charge not fixed (mod 1) by colour type: 0; colour-neutral groups 6906, with fractional charge 0
+   ways three RCHO parts can carry each particle's labels (color type, weak parity, Y, Q): {'nu_L': 23, 'e_L': 23, 'u_L': 25, 'd_L': 25, 'u_R^c': 26, 'd_R^c': 30, 'e_R^c': 21, 'nu_R^c': 34}
+5 e: left half Q=-1, right half Q=-1; adding halves would give -2, weighting them gives -1; hypercharges -1/2 and -1 differ
+5 u: left half Q=2/3, right half Q=2/3; adding halves would give 4/3, weighting them gives 2/3; hypercharges 1/6 and 2/3 differ
+5 d: left half Q=-1/3, right half Q=-1/3; adding halves would give -2/3, weighting them gives -1/3; hypercharges 1/6 and -1/3 differ
+6 closed-wave amplitudes [2.37944, 0.58021, 0.04035] mass ratios mu/e 206.770 tau/mu 16.818
