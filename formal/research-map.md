@@ -134,6 +134,7 @@ Update this map when declarations or dependencies change. Existing historical ma
 ## States in internal dimensions (proposal)
 
 - Q01/Q02/Q04, B-TEST-004-18 to 004-21: `CurvedStates.near_links_allow_defect`, `InternalCircle.common_shift_keeps_distance`, `step_det`, `own_clock`, `radial_echo`, `sideways_echo`, `two_masses_need_more`, `LinkDuality.share_flash_iff`, `two_flashes_fix_node`. Anchors `Oct.clock_shift_decomposition`, `Oct.clock_origin_superselection`, `OctHerm2.det`. Given an internal circling speed v with a phase moving at the speed of light, one mass gives GR's clock rates and distances when v² = 2GM/r. Missing: why mass gives that v, why the phase moves that way, and a shared clock origin for linked nodes.
+- Q01/Q02/Q04/Q14, B-TEST-004-22 and 004-23: `PathPhase.half_turn_cancels`, `GapClues.flash_time_is_distance`, `copied_angle`, `flash_ignores_circling`, `moving_mass`, `there_and_back_positive`. Anchors `Herm2.det_pureLink`, `Herm2.sub`, `OctHerm2.det`. If a node copies the angle of a received flash, the phase moves at light speed. Missing: a canonical copying rule, and a reason for gravity's strength. [Note](../research/notes/2027-01-01-gap-clues.md).
 
 [Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.
 

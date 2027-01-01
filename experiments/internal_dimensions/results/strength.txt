@@ -1,0 +1,5 @@
+measured ratio 1.24e+36
+N = 1e80, as in the note             N = 1e+80  formula 1.12e+36  formula/measured 0.91
+all energy inside R, flat universe   N = 5.5e+79  formula 6.18e+35  formula/measured 0.50
+all matter (31%)                     N = 1.7e+79  formula 1.92e+35  formula/measured 0.15
+ordinary matter (4.9%)               N = 2.7e+78  formula 3.03e+34  formula/measured 0.02
