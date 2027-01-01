@@ -1,0 +1,11 @@
+N=64^3; share of total twist in centre cell 0.592, within 1 cell 1.146, within 2.5 cells 0.992; largest total twist in any cell beyond 4: 2.6e-04, against single-loop twist there 1.2e-03
+asymmetry of the twist matrix 2.3e-15
+r         [ 4.   5.   6.   7.5  9.  11. ]
+across*4 pi r^3 (GR 1)    [0.984 0.955 0.945 1.008 0.974 0.964]
+along *4 pi r^3 (GR -0.5) [-0.494 -0.483 -0.479 -0.514 -0.505 -0.514]
+along/across (GR -0.5)    [-0.5023 -0.5061 -0.5063 -0.5101 -0.5187 -0.533 ]
+falls as r^-2.996 (GR -3)
+direction spread at each r:  ['0.24', '0.19', '0.13', '0.13', '0.11', '0.07']
+two particles add up: max difference 2.1e-12
+control, twist about one axis only: across-loop curvature near the axis +1.87, near the equator +0.00 (relative to the first case)
+17s

@@ -1,0 +1,4 @@
+nodes 2, 2 twist directions using 4 dims: balance 0e+00 E/J^(4/3)=0.7500 nudge 0.01: twist range 0.93-1.00; spread at end per dim [ 0.516  0.483  0.     0.     0.     0.     0.    -0.    -0.   ]
+nodes 2, 3 twist directions using 6 dims: balance 2e-16 E/J^(4/3)=0.8255 nudge 0.01: twist range 0.98-1.00; spread at end per dim [ 0.342  0.334  0.324  0.     0.     0.     0.    -0.    -0.   ]
+nodes 3, 2 twist directions using 4 dims: balance 3e-16 E/J^(4/3)=0.4725 nudge 0.01: twist range 0.45-1.65; spread at end per dim [ 0.662  0.334  0.003  0.001  0.     0.     0.     0.    -0.   ]
+nodes 3, 3 twist directions using 6 dims: balance 4e-16 E/J^(4/3)=0.5200 nudge 0.01: twist range 0.94-1.10; spread at end per dim [ 0.79   0.112  0.093  0.004  0.     0.     0.     0.    -0.   ]

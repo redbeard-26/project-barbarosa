@@ -1,0 +1,19 @@
+particle: 12 links, largest single det 2.8e-18; det of the sum 1.0000, so mass 1.0000; P - m I 2.2e-16
+winding angle  0 deg: clock speed 0.000, spatial speed 1.000, squares add to 1.000
+winding angle 30 deg: clock speed 0.500, spatial speed 0.866, squares add to 1.000
+winding angle 60 deg: clock speed 0.866, spatial speed 0.500, squares add to 1.000
+winding angle 90 deg: clock speed 1.000, spatial speed 0.000, squares add to 1.000
+loops from matrix products: rotation total -2.004, tilt total 0.995 (per unit load)
+light rule fixes tilt : rotation total = 0.497 (GR 0.5); focusing left over in empty space 2.2% of the rotation part alone
+clock tilt x 4 pi r^2 / (GR value, total rotation/2): [0.968 0.962 1.005 0.985 0.982 0.982]  falls as r^-1.98 (GR -2, i.e. clock rate 1/r)
+   closure mismatch left beyond r=4: 10.8%
+   closure mismatch left beyond r=8: 5.7%
+   closure mismatch left beyond r=12: 4.1%
+closure: part of the link mismatch that no choice of displacements can absorb 10.8%; without letting displacements change 100%
+light bending / GR   at b = [4, 5, 6, 8, 10, 12, 16]
+   rotation + tilt  [1.039 1.036 1.032 1.026 1.022 1.019 1.016]
+   rotation only    [0.544 0.539 0.535 0.528 0.523 0.52  0.517]
+   tilt only        [0.499 0.499 0.499 0.499 0.499 0.499 0.499]
+   (GR in this periodic box / 4GM/b: [1.033 1.014 1.003 0.986 0.971 0.954 0.912] )
+   raw rotation, tilt at first b: (4.4081556726998866e-05-7.704615229934414e-06j) (4.099715633857978e-05-3.171483069249315e-21j)
+5s
