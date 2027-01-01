@@ -136,3 +136,9 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q01/Q02/Q04, B-TEST-004-18 to 004-21: `CurvedStates.near_links_allow_defect`, `InternalCircle.common_shift_keeps_distance`, `step_det`, `own_clock`, `radial_echo`, `sideways_echo`, `two_masses_need_more`, `LinkDuality.share_flash_iff`, `two_flashes_fix_node`. Anchors `Oct.clock_shift_decomposition`, `Oct.clock_origin_superselection`, `OctHerm2.det`. Given an internal circling speed v with a phase moving at the speed of light, one mass gives GR's clock rates and distances when v² = 2GM/r. Missing: why mass gives that v, why the phase moves that way, and a shared clock origin for linked nodes.
 
 [Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.
+
+## Node orientations (evaluated, not recommended)
+
+- Q01/Q03/Q04, B-TEST-004-50 to 004-52: `NodeOrientation.step`, `shift_free_iff`, `turn_keeps_clock`, `same_way_no_turn`, `circle_is_turn`, `tilt_runs_clock`. Anchors `Herm2.sub`, `Herm2.det`. Orientations put in by hand can hold GR's curved space around a mass, but only with the origin of states at the mass. Fixed orientations do not slow clocks at rest. Missing: any rule by which a mass gives the pattern, and node orientations that give the needed tilts.
+
+[Proposal](proposals/2027-01-01/node_orientation/README.md), [note](../research/notes/2027-01-01-option-e-node-orientation.md), [tests](../experiments/node_orientation/README.md). Canonical unchanged.

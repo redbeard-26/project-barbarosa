@@ -93,3 +93,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## States in internal dimensions
 
 - [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-22. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.
+
+## Node orientations
+
+- [node_orientation](node_orientation/README.md): B-TEST-004-50 to 004-52. Tests whether comparing node orientations can give curvature around a mass. Negative result. [Note](../research/notes/2027-01-01-option-e-node-orientation.md). Not independently reviewed.

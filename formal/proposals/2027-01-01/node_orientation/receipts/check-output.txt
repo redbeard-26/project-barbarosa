@@ -1,0 +1,15 @@
+Lean (version 4.15.0, commit 11651562caae, Release)
+== NodeOrientation.lean
+'NodeOrientation.step_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.shift_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.shift_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.shift_free_is_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.private_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.turn_keeps_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.same_way_no_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.no_extra_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.circle_is_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.circle_turns_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.pairing_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NodeOrientation.tilt_runs_clock' depends on axioms: [propext, Classical.choice, Quot.sound]

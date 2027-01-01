@@ -1,0 +1,2 @@
+side 0.3 | exact distances mean 0.914 range 0.83-1.04 | E direct mean 0.887 range 0.81-1.02 | E relayed mean 2.305 range 1.33-5.01 | exact relayed mean 2.334 range 1.33-5.01 | largest delay error, direct 0.0071
+side 0.6 | exact distances mean 0.953 range 0.88-1.05 | E direct mean 0.915 range 0.84-0.99 | E relayed mean 0.459 range 0.15-0.68 | exact relayed mean 0.466 range 0.15-0.68 | largest delay error, direct 0.0371
