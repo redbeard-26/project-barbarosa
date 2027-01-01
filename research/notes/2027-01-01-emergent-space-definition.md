@@ -56,7 +56,7 @@ Labels are the clock reading plus the numbers that best reproduce the echo dista
 | A 3D patch is the same thing as one canonical state per nearby node | `chart3_iff_states` |
 | Two spaces that fit the same network within ε agree within 4ε | `best_fit_unique` |
 | One canonical state per node gives zero midpoint defect everywhere | `states_are_flat` |
-| Some allowed networks are curved and match no choice of canonical states | `curved_not_states` |
+| Some allowed networks are curved and match no choice of canonical states with every pair linked | `curved_not_states` |
 | With varied enough statements, exactly one best-fit metric exists | `exists_unique_metric` |
 | If all statements agree with one metric, the fit returns it with no error | `exact_when_consistent` |
 | If each statement is off by at most ε, leftover and fit error are bounded by ε | `messy_bound` |
@@ -86,8 +86,8 @@ Link delays were generated from a 3-sphere of curvature 1 with independent rando
 
 ## Consequences and open points
 
-- **The canonical 2×2 state can serve as a local description.** One state per node for the whole network is flat. One state per node in each region can be curved, because neighboring regions need not agree.
-- **Curvature needs link delays that are not differences of node states.** This bears on the open decision to make a link its own object.
+- **The canonical 2×2 state can serve as a local description.** One state per node for the whole network is flat when every pair is linked. One state per node in each region can be curved, because neighboring regions need not agree.
+- **Correction.** An earlier version said that curvature needs link delays that are not differences of node states. That is shown only when every pair is linked. A unit square of states with only its four sides linked has the same echo distances as `ring4`, so its midpoint defect is also nonzero. Limiting which pairs are linked is therefore another route, and the decision to make a link its own object does not follow from this note.
 - **Conjecture:** the frame change between the best fits of overlapping regions reproduces the frame carried by `Link` in the [twist proposal](2026-12-31-network-first-twist.md). If so, twist between groups can be computed from delays. Not tested.
 - **Open:** a rule that selects networks with 3D regions; random links give [no finite dimension](2026-12-31-network-first-gravity.md). Full curvature built from changes in g. A spacetime version of the published smoothing theorem.
 
