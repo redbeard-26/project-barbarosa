@@ -10,7 +10,7 @@
 
 - **Live Repo Baseline:** `main` HEAD `42080e0f97cdc3a06cc62c3f6f34a60387a7bb31` (PR #17 merged option C internal dimensions; PR #39 merged Round 21 Module 28).
 - **External Drive `Physics` Uploads Evaluated (2027-01-01T19:46Z):**
-  - `Q21_BaryogenesisGap.lean` (`1X2AgQevqSfPL6Lm7REWwh24yKpm0CUsek9egn-KSK1Q`) and `q21_lean_bridge_test.py` (`1e2K-LUtsPNYiiT-bqBqMBxznZDHrDwLW`).
+  - `Q21_BaryogenesisGap.lean` and `q21_lean_bridge_test.py`.
   - **Disposition:** NOT duplicated or auto-merged — they overlap directly with open GitHub **PR #41** (`q21/progress-2027-01-01`: Sakharov gate, Harvey-Turner `28/79`, `8/23`, and CKM deficit bound). Left unmerged on PR #41 for user review.
 - **Zero overlap with open PRs:** #34–#38 (Q14, Q16, Q18–Q20), #40 (lensing size check), #41 (Q21), and #42–#44 (Options B, D, E).
 
@@ -36,3 +36,5 @@
 
 - Live Lean 4 kernel check for Module 29 at `https://live.lean-lang.org/`.
 - Deriving the exact Bekenstein-Hawking factor `1/4` (`S = A / (4 G hbar)`) from microscopic observer-channel counting in Axioms 1–3.
+
+**Subsequent independent audit:** [Round21–22 verification and controls](2027-01-01-round21-round22-independent-audit.md). Original kernel fails on the fraction equivalence; repaired standalone copy passes. Distinguish face-incidence counts from boundary site counts and conditional mass-area arithmetic from a physical theorem.

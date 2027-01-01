@@ -88,3 +88,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Link delays
 
 [One proposal file](proposals/2027-01-01/link_delay/README.md) that compiles against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-b-link-delays.md).
+
+## Round 21–22 independent verification
+
+[Module28 repaired](repaired/2027-01-01/Module28_ManifoldWindowBathtubAndWLSBoundsCore.lean), [Module29 repaired](repaired/2027-01-01/Module29_HorizonAreaLawAndLandauerCore.lean) and [three controls](independent/Round21Round22Controls.lean) pass Lean 4.15.0 with standard-only axiom reports. The originals failed and remain archived; both original Python bridges reran successfully. [Independent receipt and interpretation limits](../research/notes/2027-01-01-round21-round22-independent-audit.md). These are conditional outside-model artifacts; not promoted.

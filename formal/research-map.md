@@ -157,3 +157,11 @@ Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is str
 - Q01/Q03/Q04, B-TEST-004-30 to 004-33: `LinkDelay.rates_iff_triangles`, `tetra_is_canonical`, `balanced_iff`, `rate_fixes_length`, `light_time_is_doubled`, `mass_is_twist`, `straight_line_rate_needs_no_mass`. Anchors `Herm2.sub`, `Herm2.clock_quotient_is_3D`, `EmergentSpace.ofStates_echo`. Given general relativity's equation written for links, clock slowing fixes the stretch of space, and simulations give GM/r on even and clumped networks. Missing: a reason for the rule, a reason for three dimensions, and the gap angles built from tetrahedra in Lean.
 
 [Proposal](proposals/2027-01-01/link_delay/README.md), [note](../research/notes/2027-01-01-option-b-link-delays.md), [tests](../experiments/link_delay/README.md). Canonical unchanged.
+
+## Round 21–22 proposal checks
+
+- B-TEST-003-20 Q01/Q02/Q04: `Module28.bathtub_amgm_eq_iff`, `macro_rise_iff_curvature_beats_variance`, `saturation_freezes_variance_floor`; canonical `Herm2.clock_quotient_is_3D` and `Herm2.emergent_3D_radar_pythagorean`, proposed `EchoMetric.misfit`; machine-checked `Round21Round22Controls.amgm_equality_not_window_minimum` refutes equality-as-minimum inference.
+- B-TEST-006-31 Q07/Q08: `Module29.merger_area_allowed_iff`, `holographic_bulk_exceeds_boundary`; no canonical horizon/entropy/channel capacity model. `Round21Round22Controls.count_conventions_differ` and `area_inequality_allows_zero_denominator` expose missing counting and fraction premises. Not a dark-matter or entanglement solution.
+- Q21 [PR #41](https://github.com/redbeard-26/project-barbarosa/pull/41) source matched, held after actual pinned compiler errors. `harvey_turner_exact_ratio` conditional chemical-equilibrium proposal; no physical CP yield derived.
+
+[Verification and controls](../research/notes/2027-01-01-round21-round22-independent-audit.md). Canonical unchanged.

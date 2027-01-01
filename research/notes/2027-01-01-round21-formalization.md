@@ -10,7 +10,7 @@
 
 - **Live Repo Baseline:** `main` HEAD `a96e92d013a56b9097aab17cf892605ac426af8c` (PR #15 merged Round 20 + bathtub suite). Note: `formal/proposals/2027-01-01/Module27_UnifiedLinkDualityProposal.lean` already exists on `main`, so this round advances to **Module 28**.
 - **External Drive `Physics` Uploads Evaluated (NOT blindly imported):**
-  - `emergent_metric_scaling_sweep.py` (`151zA9AJaHJxZjYyafNKR4Mx4VeOCDI8J`) and `Project Barbarosa — Emergent Metric Scaling Sweep Results (2027-01-01)` (`1sz1zQSViv12Z7TkrFOLd3HP3xoPFNCXSxE8kHll0I7w`) — **ALREADY STAGED** on open **PR #16** (`experiments/scaling-sweep-2027-01-01`). Left untouched / unmerged on PR #16 for user review to avoid duplicating or auto-merging unreviewed work.
+  - `emergent_metric_scaling_sweep.py` and `Project Barbarosa — Emergent Metric Scaling Sweep Results (2027-01-01)` — **ALREADY STAGED** on open **PR #16** (`experiments/scaling-sweep-2027-01-01`). Left untouched / unmerged on PR #16 for user review to avoid duplicating or auto-merging unreviewed work.
   - All other recent Drive files are our own Round 20 updates.
 
 ## Module 28 Theorems (`ProjectBarbarosa.Module28`, Zero Mathlib)
@@ -38,3 +38,5 @@
 - Live Lean 4 kernel check for Module 28 (and unverified prior modules) at `https://live.lean-lang.org/`.
 - Growing GUE_2 cloud diameter with `N` (spatial-extent scaling) so large `ell` stays inside the quiet exterior without swallowing the defect cluster.
 - Diagnosing why WLS `g_00` overshoots `1.0` near the defect in Gate 4.
+
+**Subsequent independent audit:** [Round21–22 verification and controls](2027-01-01-round21-round22-independent-audit.md). Original kernel fails; repaired standalone copy passes. AM-GM equality is not generally the window minimum.
