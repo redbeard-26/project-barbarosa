@@ -59,3 +59,7 @@ Actual standalone kernel verification on Ubuntu 24.04 WSL x86_64 with official L
 - **#35:** C3 transitivity assumed; count formula is Dirac mixing, not generic Majorana PMNS or evidence of actual nonzero physical CP. Fin3 open-variable decide needs case splits.
 - **#37:** Signed positive-sum hypotheses valid. See existing real-exponent monotonicity review; empirical significance also needs provenance, covariance and scale consistency. Replace unavailable lemma and rerun.
 - **#41:** Equilibrium algebra conditional; Boolean Sakharov gate omits separate C condition. CKM dimensionless thermal proxy is not a baryon-yield bound, so do not claim physical falsification by 11.5 orders.
+
+## Follow-up during review
+
+[#46](https://github.com/redbeard-26/project-barbarosa/pull/46) was opened in response to the #43 review and merged after independent statement scrutiny. It corrects the tilt determinant wording and adds `NodeOrientation.tilt_clock_pos_iff` (l≠0, q≠±1 under q≠0) with a source compiler receipt for 14 theorems. Canonical model unchanged. Total maintainer-requested merges in this review: ten; the seventeen originally held question PRs remain pending repair.
