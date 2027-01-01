@@ -1,0 +1,25 @@
+constant curvature K=0.04: cos(2 tilt)=sin(.2 l)/(.2 l)
+  r 1.0 curvatures/K [0.9999 0.9999 0.9999]
+  r 2.0 curvatures/K [0.9999 0.9999 0.9999]
+  r 4.0 curvatures/K [1.     0.9999 0.9999]
+space around a mass, GM=.01: cos(2 tilt)=R(l)/l; units GM/R^3, GR = 2 -1 -1
+  r 3.0 read [ 1.994 -0.998 -0.998] tilt deg 2.46
+  r 5.0 read [ 1.997 -0.999 -0.999] tilt deg 2.31
+  r 8.0 read [ 1.999 -0.999 -0.999] tilt deg 2.07
+region-and-loop readout at weak curvature, K=.04, centre r=2.5
+  seed 0 echo turn/(K area) 1.056
+  seed 1 echo turn/(K area) 0.827
+  seed 2 echo turn/(K area) 1.115
+  seed 3 echo turn/(K area) 0.813
+  seed 4 echo turn/(K area) 0.919
+  seed 5 echo turn/(K area) 1.068
+  seed 6 echo turn/(K area) 0.644
+  seed 7 echo turn/(K area) 1.000
+  seed 8 echo turn/(K area) 0.723
+  seed 9 echo turn/(K area) 0.836
+tilt falling as r^-n, tilt .1 at r=1: curvatures at r=3 and 6, and the power with which they fall
+  n 0.5 r=3 [-2.06566481e-06  8.65626929e-07  8.65683185e-07] r=6 [-1.27728021e-08 -2.53592544e-08 -2.54371565e-08] power [7.34 5.09 5.09]
+  n 1.0 r=3 [-0.00049713  0.0004955   0.0004955 ] r=6 [-3.09156818e-05  3.08900586e-05  3.08900700e-05] power [4.01 4.   4.  ]
+  n 2.0 r=3 [-0.00016474  0.00033034  0.00033034] r=6 [-2.57214040e-06  5.14837579e-06  5.14837579e-06] power [6. 6. 6.]
+rule on the square: 1-cos(2 tilt)=c/r exactly, c=.02
+  r=3 [-3.73614394e-06  2.52622694e-06  2.52627194e-06]  GR size at GM=.01: 7.41e-04

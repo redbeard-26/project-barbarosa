@@ -1,0 +1,8 @@
+even 0 3012 | same way: tilt falls as r^-0.65, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.60, largest triangle twist near mass 1.6e-02
+even 1 3012 | same way: tilt falls as r^-0.80, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.60, largest triangle twist near mass 6.8e-02
+even 2 3012 | same way: tilt falls as r^-0.75, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.45, largest triangle twist near mass 9.7e-02
+even 3 3012 | same way: tilt falls as r^-1.05, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.80, largest triangle twist near mass 4.1e-02
+clumped 0 2800 | same way: tilt falls as r^-1.65, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-2.30, largest triangle twist near mass 9.9e-02
+clumped 1 2825 | same way: tilt falls as r^-1.30, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.95, largest triangle twist near mass 8.4e-02
+clumped 2 2834 | same way: tilt falls as r^-1.00, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.90, largest triangle twist near mass 4.4e-02
+clumped 3 2744 | same way: tilt falls as r^-0.95, largest triangle twist near mass 0.0e+00 | by direction: tilt falls as r^-1.75, largest triangle twist near mass 2.7e-02
