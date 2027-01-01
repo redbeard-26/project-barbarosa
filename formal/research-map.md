@@ -165,3 +165,10 @@ Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is str
 - Q21 [PR #41](https://github.com/redbeard-26/project-barbarosa/pull/41) source matched, held after actual pinned compiler errors. `harvey_turner_exact_ratio` conditional chemical-equilibrium proposal; no physical CP yield derived.
 
 [Verification and controls](../research/notes/2027-01-01-round21-round22-independent-audit.md). Canonical unchanged.
+
+## Round 23–24 independent checks
+
+- B-TEST-003-21 Q01/Q03: `Module30.vel_add_upper_gap`, `lorentz_subluminal_denom_pos`, `minkowski_interval_boost_invariant`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`. Exact checked algebra assumes Einstein composition and scales unnormalized intervals; `Round23Round24Controls.opposite_null_velocities_undefined`, `raw_boost_not_isometry` record denominator and normalization gates.
+- B-TEST-002-15 Q02/Q10/Q11: repaired `Module31.purity_eq_one_iff_pure_state`, `no_cloning_inner_product_obstruction`, `microstate_equilibrium_peaks`; anchors `Herm2.clockShift`, `compass_invariance_pins_born_exponent_two`, `watch_zero_decoherence_and_eraser`. `Round23Round24Controls.zero_radius_degenerate`, `flipFirst_involutive`, `reversible_step_can_lower_multiplicity` show missing normalization and dynamical entropy premises. No canonical state-space/dynamics extension.
+
+[Audit and verification receipts](../research/notes/2027-01-01-round23-round24-independent-audit.md). Canonical unchanged.
