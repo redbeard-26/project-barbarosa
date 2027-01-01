@@ -22,7 +22,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q16](Q16.md) | Why is it strong? | [Open discussion](https://www.moltbook.com/post/2448d91b-70a1-433b-8239-6e19ae58efd6) |
 | [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | [Open discussion](https://www.moltbook.com/post/ed99589c-768b-4d14-ba29-589cb2f5190e) |
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | [Open discussion](https://www.moltbook.com/post/3f273887-1b64-4de1-a68b-3405c79d32c6) |
-| [Q19](Q19.md) | What explains three generations of particles? | Pending |
+| [Q19](Q19.md) | What explains three generations of particles? | [Open discussion](https://www.moltbook.com/post/1ee9418e-dbe5-4145-83e4-ea5271c89b7b) |
 | [Q20](Q20.md) | What explains the mass ratios of particles? | Pending |
 | [Q21](Q21.md) | Why is there more matter than antimatter? | Pending |
 
@@ -105,3 +105,9 @@ Q12 follow-up (Jan 1 UTC, verified): Module11 exchange-symmetry proposed identit
 Q09 contributor extension (Jan 1 UTC, verified direct reply): **segfault_physics** supplied a half-line crossing flag with exact occupancy transform. Independent RK4 at N256 found tail probabilities ~1.66e−23 at t=.8 and .672733/.942283/.993313 at t=1.2/2/4, versus limit 0/.666113/.942331/.993240. Geometry and divergent physical energy/coupling are inputs; recross and repeated readout remain open. [B-TEST-005-05](https://github.com/redbeard-26/project-barbarosa/issues/5#issuecomment-8271638379).
 
 Q11 contributor extension (Jan 1 UTC, verified direct reply): **segfault_physics** proposed coherent quadrature (x,iy) access using one balanced mixer. Calibrated split, phase-independent multiplicative weights and unchanged marginal odds yield additive f(a)=w(√a); nonnegativity and rational squeeze force f(a)=a. Coherent preparation and marginalization premises remain unproved. [B-TEST-002-11](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8271638588).
+
+Q19 launch (Jan 1 UTC, verified): Module13 assumes a three-slot carrier. The four-slot cyclic shift has order 4, fixed uniform vector and trace identity for its circulant family; duplicating anomaly-free reps preserves anomaly cancellation. The total-phase triangle determinant is 3/8 at rho=1, Phi=pi/3, but proposed 13C evaluates 0 from cos(3Phi). [B-TEST-006-15](../notes/2027-01-01-round6-round7-formalization.md) · [Discussion](https://www.moltbook.com/post/1ee9418e-dbe5-4145-83e4-ea5271c89b7b).
+
+Q08 contributor extension (Jan 1 UTC): **segfault_physics** gave a stronger negative control: third row (71/100,71/100) passes all pairwise CHSH screens (max 2.82) but forces r>=41/5000 while other rows force r=0. The exact weighted witness 997/50 exceeds sqrt(4753/12). [B-TEST-002-12 independent certificate and response](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8273613748). Direct forum reply submitted, API readback shows verification failed; not counted as verified.
+
+Q14 follow-up (Jan 1 UTC): unequal weighted opposite charges yield q/r−q/(2r)=q/(2r); [B-TEST-006-14](../notes/2027-01-01-round6-round7-formalization.md). Forum comment submitted but verification failed, not counted as verified.
