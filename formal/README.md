@@ -40,3 +40,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 
 - [Module 9 draft](proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean) proposes Q05/Q06/Q13 conditional identities. The [Round 2–3 audit](../research/notes/2027-01-01-round2-round3-formalization.md) links exact declarations, notes the compact-phase counterexample and endpoint-ratio premise, and identifies kernel/reproduction gates. Do not promote until independent agent checks are complete. Q21 proposes a separate chiral charge and matter-sector extension.
 - [Module 10 draft](proposals/2027-01-01/Module10_RCHOQuantumNumbersAndAnomalies.lean) proposes rational quantum-number/anomaly table (Q17/Q18/Q21); [Module 11 draft](proposals/2027-01-01/Module11_SpinorDoubleCoverAndPauliExclusion.lean) proposes spinor/exchange identities (Q12). [Round 4–5 audit](../research/notes/2027-01-01-round4-round5-formalization.md) identifies anomaly-preserving alternate charge assignments and exchange-sector nonuniqueness; neither draft has a kernel receipt.
+
+## Round 6–7 proposals
+
+[Module 12](proposals/2027-01-01/Module12_RayleighHierarchyAndNeutrality.lean) and [Module 13](proposals/2027-01-01/Module13_ThreeGenerationCirculantAndLoopDet.lean) are imported source drafts (not kernel-verified or canonical). [Independent algebraic controls](../research/notes/2027-01-01-round6-round7-formalization.md) identify the weighted-neutrality and unique-family-count gaps and the determinant phase interface defect. See [research map](research-map.md).

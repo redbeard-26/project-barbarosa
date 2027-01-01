@@ -56,3 +56,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q09: B-TEST-005-05 proposed half-line crossing-flag detector channel; anchor `lieb_robinson_cone_suppression`, missing repeat readout/continuum dynamics. Q11: B-TEST-002-11 proposed nonnegative additive weight lemma from coherent quadrature; anchor `compass_invariance_pins_born_exponent_two`.
 
 [Evidence and limitations](../research/notes/2027-01-01-round4-round5-formalization.md). Current canonical Lean remains Modules 1–8.
+
+## Round 6–7 proposed extensions (2027-01-01 UTC)
+
+- Q14/Q16/Q20: `Module12.rayleigh_channel_stiffness_split`, `c_parity_enforces_matter_neutrality`, `em_grav_ratio_mass_scaling`, `positive_vs_dipole_background_bound`. Explicit weighted-pair cancellation gap, physical normalization and stiffness exponent open. Anchors `Oct.clockConjugate`, `positivity_boundary_pins_GR`.
+- Q19/Q20/Q13: `Module13.circulant_shift_order_three`, `v16_eigenvalue_trace_conservation`, `h3_det_phase_gauge_invariant`, `v16_algebraic_ledger_identities`. No canonical family carrier. Order-n shift/repeated anomaly-free rep controls; actual Hermitian determinant needs cos(total phase), not cos(3 total phase).
+- Q08 B-TEST-002-12: [exact stronger negative control](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8273613748) extends `quadForm4`, `axiom3_positivity_tsirelson_bound` toward common m×2 Gram completion; pairwise CHSH bounds insufficient.
+
+[Evidence and limitations](../research/notes/2027-01-01-round6-round7-formalization.md). Canonical reference unchanged.

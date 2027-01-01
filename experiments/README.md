@@ -32,3 +32,10 @@ Record negative outcomes. Do not tune away counterexamples or infer physical agr
 
 - [Module 10 bridge](module10_lean_bridge_test.py), source 2027-01-01T01:11:31.598Z, 2,936 bytes; [Module 11 bridge](module11_lean_bridge_test.py), source 2027-01-01T02:25:57.081Z, 4,873 bytes; unchanged source, static review only. [Round 4–5 audit](../research/notes/2027-01-01-round4-round5-formalization.md) includes independent integer controls.
 - B-TEST-005-05 (Q09): [half-line crossing-flag control](halfline_crossing_flag_control.js), run in JavaScript V8 with fixed RK4 step ≤ .04/N and no external dependencies; reproduce with `node experiments/halfline_crossing_flag_control.js` and compare [results](results/2027-01-01/halfline-crossing-flag.json). A conditional detector channel, not derived geometry.
+
+## Round 6–7 bridge scripts (source-reported)
+
+- [`module12_lean_bridge_test.py`](module12_lean_bridge_test.py) — B-TEST-006-14, Q14/Q16/Q20; tests draft Module12 algebra, source reports 500 randomized trials; does not derive response weights or p.
+- [`module13_lean_bridge_test.py`](module13_lean_bridge_test.py) — B-TEST-006-15, Q19/Q20/Q13; tests draft Module13 identities and ledger, source reports 500 trials and exact rational tests; both correct and incorrect phase conventions pass telescoping test.
+
+Full scripts not independently rerun this cycle. [Formal linkage and counterexamples](../research/notes/2027-01-01-round6-round7-formalization.md).
