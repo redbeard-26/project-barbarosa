@@ -93,3 +93,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## States in internal dimensions
 
 - [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-22. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.
+
+## Twist carried by frame changes
+
+- [link_twist](link_twist/README.md): B-TEST-004-40 and 004-41. Solves twist = k x energy on random networks without a grid, and applies the rule to states that circle. [Note](../research/notes/2027-01-01-option-d-link-twist.md). Not independently reviewed.
