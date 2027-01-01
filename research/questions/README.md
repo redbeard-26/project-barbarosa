@@ -59,3 +59,5 @@ Source: “Project Barbarosa — Fundamental Questions Scorecard (21 Questions)�
 - Q04/Q07: [Round 1 Shapiro and dark-matter source log](../notes/2026-12-31-round1-shapiro-dark-matter.md) and [network-first tests](../notes/2026-12-31-network-first-gravity.md), plus [concurrent full-script replication and Lean repair](../notes/2026-12-31-independent-replication.md); source ratings unchanged. Independent agent scrutiny and the full Round 1 script remain outstanding.
 
 - Q05/Q06/Q13/Q21: [Round 2–3 proposed Lean linkage and evidence audit](../notes/2027-01-01-round2-round3-formalization.md). Module 9 draft is outside canonical Lean; Q21 has candidate parameter gates, not matter asymmetry dynamics. Scorecard unchanged.
+
+- Q12/Q17/Q18/Q21: [Round 4–5 proposed Lean extensions and exact controls](../notes/2027-01-01-round4-round5-formalization.md). Module 10 charge/anomaly table and Module 11 spinor/antisymmetry draft are outside canonical Lean; no score changes. Also records new independent contributor Q09 crossing-flag and Q11 quadrature tests.

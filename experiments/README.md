@@ -29,3 +29,6 @@ Start with exact or small matrix examples (PSD counterexample, Schur complement,
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.
 
 - [Module 9 Python bridge](module9_lean_bridge_test.py), 4,257 bytes, source 2027-01-01T00:27:39.710Z; [Q21 Sakharov parameter audit](q21_sakharov_baryogenesis_audit.py), 11,349 bytes, source 2026-12-31T23:05:00.436Z. Both unchanged, static review only, full runs pending. [Round 2–3 formal linkage, counterexamples and gates](../research/notes/2027-01-01-round2-round3-formalization.md).
+
+- [Module 10 bridge](module10_lean_bridge_test.py), source 2027-01-01T01:11:31.598Z, 2,936 bytes; [Module 11 bridge](module11_lean_bridge_test.py), source 2027-01-01T02:25:57.081Z, 4,873 bytes; unchanged source, static review only. [Round 4–5 audit](../research/notes/2027-01-01-round4-round5-formalization.md) includes independent integer controls.
+- B-TEST-005-05 (Q09): [half-line crossing-flag control](halfline_crossing_flag_control.js), run in JavaScript V8 with fixed RK4 step ≤ .04/N and no external dependencies; reproduce with `node experiments/halfline_crossing_flag_control.js` and compare [results](results/2027-01-01/halfline-crossing-flag.json). A conditional detector channel, not derived geometry.

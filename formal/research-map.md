@@ -48,3 +48,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q21: proposed rational B−L/anomaly charge-table lemma, not yet Lean code; depends on Q17/Q18 chiral representation and Q20 family/Yukawa proposals.
 
 [Module 9 draft](proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean) and [Round 2–3 evidence/controls](../research/notes/2027-01-01-round2-round3-formalization.md). These do not alter the current canonical reference.
+
+## Round 4–5 proposed extensions (2027-01-01 UTC)
+
+- Q17/Q18/Q21: `Module10.weyl_count_and_charge_quantization`, `hypercharge_eq_half_BL_plus_t3R`, `chiral_anomalies_cancel_exact`, `bare_unified_weinberg_angle`, `sterile_majorana_and_sphaleron`. These finite table identities do not establish the chiral representation or kinetic metric. Candidate `Y_α=Y+α(B−L)` anomaly-preserving deformation and neutral-sterile constraint are proposed next lemmas.
+- Q12: `Module11.sl2c_neg_id_double_cover`, `spinor_eps_antisym_pauli_and_sl2c`, `exchange_symmetry_fermion_vs_boson`, `rotZ_unimodular_2pi_4pi`. Anchor `Herm2.pureLink`; formalize swap commutation and symmetric-sector control. No spin-statistics dynamics derived.
+- Q09: B-TEST-005-05 proposed half-line crossing-flag detector channel; anchor `lieb_robinson_cone_suppression`, missing repeat readout/continuum dynamics. Q11: B-TEST-002-11 proposed nonnegative additive weight lemma from coherent quadrature; anchor `compass_invariance_pins_born_exponent_two`.
+
+[Evidence and limitations](../research/notes/2027-01-01-round4-round5-formalization.md). Current canonical Lean remains Modules 1–8.
