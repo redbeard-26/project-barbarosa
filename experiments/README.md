@@ -46,3 +46,10 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [`module15_lean_bridge_test.py`](module15_lean_bridge_test.py): B-TEST-004-15 Q04/Q07, source 500 trials; algebraic null and linear-response checks, not physical curvature or universal dark matter exclusion; some reported residuals not asserted.
 
 [Source status and independent controls](../research/notes/2027-01-01-round8-round9-formalization.md). Full Python suites not independently rerun.
+
+## Round 10–11 bridge scripts
+
+- [Module 16 bridge](module16_lean_bridge_test.py): B-TEST-005-06, B-TEST-006-19, 500 source-reported trials; flags printed not all asserted; envelope and alternative grain functional need physical derivation.
+- [Module 17 bridge](module17_lean_bridge_test.py): B-TEST-003-14, 500 source-reported trials; conditional private-clock and distance fixtures; Docs extraction normalized LF/BOM.
+
+[Independent algebraic controls](../research/notes/2027-01-01-round10-round11-formalization.md). Full suites not independently rerun.

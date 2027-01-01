@@ -48,3 +48,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 8–9 proposals
 
 [Module 14](proposals/2027-01-01/Module14_OctonionColorTrapping.lean) and [Module 15](proposals/2027-01-01/Module15_GravitationalLensingAndDarkMatterBounds.lean) archived unchanged as source proposals. The new drafts cover remaining question areas; source Round 9 filenames vary from the actual artifacts. [Audit and controls](../research/notes/2027-01-01-round8-round9-formalization.md). Neither has a kernel receipt; canonical reference remains Modules 1–8.
+
+## Round 10–11 proposals
+
+[Module 16](proposals/2027-01-01/Module16_FiniteBandwidthAndRayleighScaling.lean) and [Module 17](proposals/2027-01-01/Module17_CausalArrowAndFlatPatchRadar.lean) are source proposals. [Audit](../research/notes/2027-01-01-round10-round11-formalization.md) records collective/per-source grain mismatch, private-clock shift counterexample, nonmetric triangle limitation. Neither kernel-verified; canonical unchanged.

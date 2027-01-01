@@ -72,3 +72,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q20 B-TEST-006-17: evaluate `Module13.lam` for sensitivity; no canonical family/mass sector. Q11 B-TEST-002-13: [two-pass real O(2) null obstruction](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8275557957) anchored to `compass_rotation_preserves_pureLink_trace`, missing repeated-device/dimension premises.
 
 [Audits and explicit counterexamples](../research/notes/2027-01-01-round8-round9-formalization.md). Canonical unchanged.
+
+## Round 10–11 proposed extensions
+
+- Q03/Q04/Q09 B-TEST-005-06: `Barbarosa.Module16.precursor_strictly_below_half`, `precursor_suppressed_by_ratio`, `wider_bandwidth_worsens_precursor`; anchors `lieb_robinson_cone_suppression`, `Herm2.basis_free_null_incidence`, missing causal dynamics. Q14/Q06 B-TEST-006-19: `rayleighTermP1`, `rayleighTermP2`, `p2_strictly_smaller_than_p1`, `p2_horizon_scaling_law`; distinguish collective background squared vs sum-of-squares.
+- Q01/Q02 B-TEST-003-14: `ProjectBarbarosa.Module17.CausalStep`, `strict_chain_increases_tau`, `no_closed_timelike_loop`, `shiftClock_interval_invariant`, `spatial_dim_eq_three`, `triangle_violation_forbids_flat_patch`; anchor `Herm2.clockShift`, `Herm2.round_trip_nonneg`, `Herm2.ClockEquiv`, `Herm2.clock_quotient_is_3D`; independent private shifts invalidate raw cross-observer order; metric violation is not curvature.
+- Q20 B-TEST-006-18: [cubic trace and continuous phase family](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8277481138), evaluate `Module13.lam`/`circulantDet`; no canonical family carrier.
+
+[Source and exact controls](../research/notes/2027-01-01-round10-round11-formalization.md). Canonical unchanged.
