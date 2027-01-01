@@ -34,7 +34,7 @@ C also fits premises already set for the model: internal and spatial dimensions 
 | Distance | Half the earliest round trip | `EmergentSpace.echo` |
 | Space | The three labels that best fit the echoes in a region | [emergent space](2027-01-01-emergent-space-definition.md) |
 
-"Near" means that two states are similar. It does not mean near in a space that already exists. If every pair were linked, echoes would see the flat block and not the curved space inside it. `CurvedStates.near_links_allow_defect` proves the basic point on four nodes: plain state differences give curved-type distances once only near pairs are linked.
+"Near" means that two states are similar. It does not mean near in a space that already exists. If every pair were linked, the space built from the echoes would be the flat block and not the curved space inside it. `CurvedStates.near_links_allow_defect` proves the basic point on four nodes: plain state differences give curved-type distances once only near pairs are linked.
 
 ## First version: a sheet that does not move
 
@@ -101,7 +101,7 @@ The circling speed was put in by hand. All readings use echoes and clocks only.
 | 1 | 0.700 |
 | 10 | 0.003 |
 
-Short links see curved space and long links see flat space. So "only near nodes linked" has a definite meaning here: the circle must turn by less than about a tenth of a radian along a link.
+Delays of short links add up to a curved space. Delays of long links fit a flat one. So "only near nodes linked" has a definite meaning here: the circle must turn by less than about a tenth of a radian along a link.
 
 **Curvature of a region from echoes**, in units of GM/r³, three sets of random nodes (B-TEST-004-20)
 
@@ -138,7 +138,7 @@ The rate ω is a new quantity, but no result depends on its value as long as 5 h
 ## Open problems
 
 - **Why v² = 2GM/r.** This is the main gap. An ordinary wave spreading from a source has an amplitude that falls as 1/r, so v² would fall as 1/r². That is wrong. The quantity that must spread evenly through the network is v² itself. A spreading rule on links with no loss gives roughly 1/r for evenly spread nodes. It fails so far for clumped nodes, and the rule in the merged [metric test](../../experiments/results/2027-01-01/emergent-metric-bathtub-results.md) loses strength at poorly linked nodes.
-- **Why only near nodes link.** This is assumed. A direct link between very different states misses the circling and behaves as in flat space. Its echo also arrives earlier than one relayed through near nodes, and distance is defined by the earliest echo, so even a few long links would hide the curvature. Light crossing a region with few particles is the hard case: it must be relayed by something, or a long link must pick up the circling in another way.
+- **Why only near nodes link.** This is assumed. A link comes before space, so a link is neither flat nor curved. It has one delay, set by the two states at its ends. Flat or curved describes the space that best fits many delays. If very different states link directly, their delays leave out almost all of the circling, and the space that best fits them is close to flat. These delays are also shorter than the relayed ones, and distance uses the earliest echo, so a few such links would hide the curvature. The hard case is light from a star that is delayed by the Sun. A direct link between star and telescope depends only on their two states, so nothing in it responds to the Sun. Either the light is relayed through other nodes, or the delay rule must involve more than the two ends.
 - **Why three labels.** Option C allows nine directions. Nothing here explains why nodes spread out along three and circle in the others.
 - **Full GR.** The one-mass case is exact. The two-mass case is tested only in weak fields. Moving masses, spinning masses and gravitational waves are not covered. The step above has a form known in GR as Kerr-Schild, for which the equations become linear in v² when there is a single suitable light direction ([source](https://ar5iv.arxiv.org/html/gr-qc/0203101)). That suggests a spreading rule on v² is the right kind of rule for one mass. It is not a proof for many.
 - **Direction of the phase.** Inward and outward phases give the same echoes. What picks one is open.
