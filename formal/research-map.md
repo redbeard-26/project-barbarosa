@@ -136,3 +136,9 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q01/Q02/Q04, B-TEST-004-18 to 004-21: `CurvedStates.near_links_allow_defect`, `InternalCircle.common_shift_keeps_distance`, `step_det`, `own_clock`, `radial_echo`, `sideways_echo`, `two_masses_need_more`, `LinkDuality.share_flash_iff`, `two_flashes_fix_node`. Anchors `Oct.clock_shift_decomposition`, `Oct.clock_origin_superselection`, `OctHerm2.det`. Given an internal circling speed v with a phase moving at the speed of light, one mass gives GR's clock rates and distances when v² = 2GM/r. Missing: why mass gives that v, why the phase moves that way, and a shared clock origin for linked nodes.
 
 [Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.
+
+## Link delays (proposal)
+
+- Q01/Q03/Q04, B-TEST-004-30 to 004-33: `LinkDelay.rates_iff_triangles`, `tetra_is_canonical`, `balanced_iff`, `rate_fixes_length`, `light_time_is_doubled`, `mass_is_twist`, `straight_line_rate_needs_no_mass`. Anchors `Herm2.sub`, `Herm2.clock_quotient_is_3D`, `EmergentSpace.ofStates_echo`. Given general relativity's equation written for links, clock slowing fixes the stretch of space, and simulations give GM/r on even and clumped networks. Missing: a reason for the rule, a reason for three dimensions, and the gap angles built from tetrahedra in Lean.
+
+[Proposal](proposals/2027-01-01/link_delay/README.md), [note](../research/notes/2027-01-01-option-b-link-delays.md), [tests](../experiments/link_delay/README.md). Canonical unchanged.

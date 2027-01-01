@@ -1,0 +1,3 @@
+warp 0.0: tetrahedra shared with nearest-neighbour pattern 1.00, turned inside out 0, largest starting gap 2.4e-13; size 1.001 of GR, scatter 2.6%
+warp 0.03: tetrahedra shared with nearest-neighbour pattern 0.86, turned inside out 0, largest starting gap 2.9e-13; size 1.001 of GR, scatter 2.6%
+warp 0.06: tetrahedra shared with nearest-neighbour pattern 0.75, turned inside out 0, largest starting gap 1.9e-13; size 1.001 of GR, scatter 2.6%

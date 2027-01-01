@@ -76,3 +76,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## States in internal dimensions
 
 [Four proposal files](proposals/2027-01-01/internal_dimensions/README.md) that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md).
+
+## Link delays
+
+[One proposal file](proposals/2027-01-01/link_delay/README.md) that compiles against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-b-link-delays.md).

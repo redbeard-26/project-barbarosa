@@ -1,0 +1,13 @@
+Lean (version 4.15.0, commit 11651562caae, Release)
+== LinkDelay.lean
+'LinkDelay.rates_iff_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.rates_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.tetra_is_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.straight_line_stretch_is_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.inverse_distance_stretch_is_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.balanced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.rate_fixes_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.light_time_is_doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.mass_is_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.rate_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDelay.straight_line_rate_needs_no_mass' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -93,3 +93,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## States in internal dimensions
 
 - [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-22. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.
+
+## Link delays
+
+- [link_delay](link_delay/README.md): B-TEST-004-30 to 004-33. Each link has its own delay, set by general relativity's equation written for links. Tests clock slowing and curvature around a mass on even and clumped networks. [Note](../research/notes/2027-01-01-option-b-link-delays.md). Not independently reviewed.
