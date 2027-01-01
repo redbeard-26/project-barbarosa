@@ -137,8 +137,16 @@ Update this map when declarations or dependencies change. Existing historical ma
 
 [Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.
 
+## Twist carried by frame changes (proposal)
+
+- Q01/Q03/Q04, B-TEST-004-40 and 004-41: `TwistGravity.rotation_hidden_from_echo`, `closed_triangle_no_twist`, `rule_for_every_clock`, `every_k_allowed`, `tilt_is_half_rotation`. Anchors `Herm2.sub`, `Herm2.pureLink`; extends the proposals `Link.carry` and `MassTwist.group_rule_is_energy`. Twist cannot sit on links between single nodes when triangles close, so it is placed between groups. Given twist = k x energy, masses at rest give weak-field GR in simulation. Missing: a reason for k > 0, a rule for which nodes form groups, the definition of leftover twist around a shared link, and the step from the rule to the link equation.
+
+[Proposal](proposals/2027-01-01/link_twist/README.md), [note](../research/notes/2027-01-01-option-d-link-twist.md), [tests](../experiments/link_twist/README.md). Canonical unchanged.
+
 ## Node orientations (evaluated, not recommended)
 
 - Q01/Q03/Q04, B-TEST-004-50 to 004-52: `NodeOrientation.step`, `shift_free_iff`, `turn_keeps_clock`, `same_way_no_turn`, `circle_is_turn`, `tilt_runs_clock`. Anchors `Herm2.sub`, `Herm2.det`. Orientations put in by hand can hold GR's curved space around a mass, but only with the origin of states at the mass. Fixed orientations do not slow clocks at rest. Missing: any rule by which a mass gives the pattern, and node orientations that give the needed tilts.
 
 [Proposal](proposals/2027-01-01/node_orientation/README.md), [note](../research/notes/2027-01-01-option-e-node-orientation.md), [tests](../experiments/node_orientation/README.md). Canonical unchanged.
+
+Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is strictly positive only when l≠0 and q≠±1. The theorem's stated equality is retained unchanged.

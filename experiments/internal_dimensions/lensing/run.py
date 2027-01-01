@@ -1,5 +1,5 @@
 """B-TEST-004-22: add every path from a star to a telescope, with a phase on each link, and read the images.
-Usage: python3 run.py near | every | plain | gr     (about 1 to 3 minutes each on 4 cores; needs gcc with OpenMP)"""
+Usage: python3 run.py near | every | size | plain | gr     (about 1 to 3 minutes each on 4 cores; needs gcc with OpenMP)"""
 import os,subprocess,sys,time
 import numpy as np
 from read import read
@@ -34,6 +34,10 @@ if __name__=='__main__':
         go('circle follows the clock only',1,M,30,1,1,400,800,.08)
     if c=='plain':
         for nx,ny in((200,600),(400,800),(600,1000)): go(f'plain strength, {nx} columns x {ny}',1,M,30,1,0,nx,ny,.08,0)
+    if c=='size':
+        k=dict(nf=16,o0=400,do=25)
+        for a,nx,ny in((1,100,366),(1,200,366),(1,200,550),(1,400,366),(.3,100,366),(.3,400,366)):
+            go(f'every link, strength {a}, {nx} columns x {ny}',0,M,15,a,0,nx,ny,.05,**k)
     if c=='every':
         k=dict(nf=16,o0=400,do=25)
         go('near links only, same size',1,M,15,1,0,200,366,.05,**k)
