@@ -35,3 +35,7 @@ Record exact dependency commits and inspect every relevant `#print axioms` resul
 ## Independent build (December 31)
 
 Neither the starter nor the December 31 revision compiles as published under Lean and Mathlib v4.15.0. The [repaired revision](repaired/2026-12-31/EmergentSpacetime.lean) does, with no `sorryAx`. [Independent checks](independent/IndependentChecks.lean) adds the two-leg channel bound and shows which premises carry the λ = 1/2 result. See the [findings](../research/notes/2026-12-31-independent-replication.md) and [compiler receipts](independent/receipts). This supersedes the "not yet built" remarks above. Further independent agent scrutiny and an exact full-import package build remain open; human review is not required.
+
+## Proposed extensions (not canonical)
+
+- [Module 9 draft](proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean) proposes Q05/Q06/Q13 conditional identities. The [Round 2–3 audit](../research/notes/2027-01-01-round2-round3-formalization.md) links exact declarations, notes the compact-phase counterexample and endpoint-ratio premise, and identifies kernel/reproduction gates. Do not promote until independent agent checks are complete. Q21 proposes a separate chiral charge and matter-sector extension.

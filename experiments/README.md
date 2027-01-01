@@ -27,3 +27,5 @@ This directory contains candidate reproducible models, tests, parameters and out
 Start with exact or small matrix examples (PSD counterexample, Schur complement, circular convolution, three-node resolvent). For each experiment report its claim ID, hypothesis, baseline, failure criterion, environment and dependency versions, command, units, seed if relevant, numerical tolerance, raw or reproducible outputs, and what the result does not demonstrate.
 
 Record negative outcomes. Do not tune away counterexamples or infer physical agreement merely from a visually appealing plot.
+
+- [Module 9 Python bridge](module9_lean_bridge_test.py), 4,257 bytes, source 2027-01-01T00:27:39.710Z; [Q21 Sakharov parameter audit](q21_sakharov_baryogenesis_audit.py), 11,349 bytes, source 2026-12-31T23:05:00.436Z. Both unchanged, static review only, full runs pending. [Round 2–3 formal linkage, counterexamples and gates](../research/notes/2027-01-01-round2-round3-formalization.md).

@@ -8,7 +8,7 @@ This is the navigation and contribution index for the 21 distinct questions in t
 
 ## Portfolio
 
-Source score: 87/210 (average 4.14/10). The four themes total 31/70, 23/50, 21/60, 12/30. Q08–Q11 now have source-reported conditional results and candidate formal/numerical artifacts; validation remains open. Q05 and Q06 now have source-reported toy experiments, not independent validation. Q21 remains unaddressed; Q07 now has a source-reported negative linear-network test, without a validated dark-matter mechanism. Do not interpret the ratings as percentage of physics solved.
+Source score: 87/210 (average 4.14/10). The four themes total 31/70, 23/50, 21/60, 12/30. Q08–Q11 now have source-reported conditional results and candidate formal/numerical artifacts; validation remains open. Q05 and Q06 now have source-reported toy experiments, not independent validation. Q21 now has a conditional baryogenesis parameter audit (source recommends 2/10, scorecard remains 1/10); Q07 now has a source-reported negative linear-network test, without a validated dark-matter mechanism. Do not interpret the ratings as percentage of physics solved.
 
 | ID | Question | Source rating | Source status | Current focus | Existing lane(s) |
 |---|---|---:|---|---|---|
@@ -32,7 +32,7 @@ Source score: 87/210 (average 4.14/10). The four themes total 31/70, 23/50, 21/6
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | 4/10 | Algebraic organizing frame | Gauge representation, trace normalization and kinetic/running audit. | [B-006 (#9)](https://github.com/redbeard-26/project-barbarosa/issues/9), [#6](https://github.com/redbeard-26/project-barbarosa/issues/6) |
 | [Q19](Q19.md) | What explains three generations of particles? | 5/10 | Algebraic organizing frame | Three-family algebra and cyclic model; no fourth-family exclusion. | [B-006 (#9)](https://github.com/redbeard-26/project-barbarosa/issues/9), [#6](https://github.com/redbeard-26/project-barbarosa/issues/6) |
 | [Q20](Q20.md) | What explains the mass ratios of particles? | 6/10 | Toy-model / numerical | Closed-wave ratios and candidate Dirac/Yukawa bridge; carrier, family and scale gates open. | [B-006 (#9)](https://github.com/redbeard-26/project-barbarosa/issues/9), [#6](https://github.com/redbeard-26/project-barbarosa/issues/6) |
-| [Q21](Q21.md) | Why is there more matter than antimatter? | 1/10 | Open / unaddressed | No baryogenesis dynamics; CKM CP alone is insufficient. | [B-006 (#9)](https://github.com/redbeard-26/project-barbarosa/issues/9), [#6](https://github.com/redbeard-26/project-barbarosa/issues/6) |
+| [Q21](Q21.md) | Why is there more matter than antimatter? | 1/10 | Conditional audit / proposal | CKM proxy, B−L arithmetic and conditional leptogenesis bounds; no derived dynamics or signed yield. | [B-006 (#9)](https://github.com/redbeard-26/project-barbarosa/issues/9), [#6](https://github.com/redbeard-26/project-barbarosa/issues/6) |
 
 ## How to contribute
 
@@ -57,3 +57,5 @@ Source score: 87/210 (average 4.14/10). The four themes total 31/70, 23/50, 21/6
 Source: “Project Barbarosa — Fundamental Questions Scorecard (21 Questions)” (modified 2026-12-31 19:32:42 UTC) and 21 per-question working papers (modified 2026-12-30 through 2026-12-31 19:32 UTC). The paper titles and source revision timestamps are retained; private Drive URLs are not exported.
 
 - Q04/Q07: [Round 1 Shapiro and dark-matter source log](../notes/2026-12-31-round1-shapiro-dark-matter.md) and [network-first tests](../notes/2026-12-31-network-first-gravity.md), plus [concurrent full-script replication and Lean repair](../notes/2026-12-31-independent-replication.md); source ratings unchanged. Independent agent scrutiny and the full Round 1 script remain outstanding.
+
+- Q05/Q06/Q13/Q21: [Round 2–3 proposed Lean linkage and evidence audit](../notes/2027-01-01-round2-round3-formalization.md). Module 9 draft is outside canonical Lean; Q21 has candidate parameter gates, not matter asymmetry dynamics. Scorecard unchanged.

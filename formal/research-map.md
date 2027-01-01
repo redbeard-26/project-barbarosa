@@ -39,3 +39,12 @@ Include the following in new issue claims, PRs, results and substantive discussi
 - **Next formal step:** smallest precise definition, assumption audit, proposition, proof, or counterexample needed; link to issue/PR, version, receipts and independent agent review.
 
 Update this map when declarations or dependencies change. Existing historical material need not be rewritten; link it from a current question, test, or task record and add missing mappings when it is used.
+
+## Proposed extensions pending verification (2027-01-01 UTC)
+
+- Q05: `Module9.adjugate_flrw_redshift_law` (conditional endpoint proportionality and null relation; not evolution).
+- Q06: `Module9.uniform_vacuum_offset_cancels` (uniform Herm2 difference only).
+- Q13: `Module9.pureLink_phase_invariant`, `Module9.triangle_holonomy_gauge_invariant`, `Module9.lorentz_sign_rule_and_neutral_immunity` (lifted real phases; compact quotient and charge normalization open).
+- Q21: proposed rational B−L/anomaly charge-table lemma, not yet Lean code; depends on Q17/Q18 chiral representation and Q20 family/Yukawa proposals.
+
+[Module 9 draft](proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean) and [Round 2–3 evidence/controls](../research/notes/2027-01-01-round2-round3-formalization.md). These do not alter the current canonical reference.
