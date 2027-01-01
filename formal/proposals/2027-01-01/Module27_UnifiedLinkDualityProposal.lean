@@ -3,7 +3,7 @@
 
 
 Status: DRAFT — Pure Lean 4 core (zero Mathlib imports, zero `sorry`, zero `admit`,
-zero custom `axiom`), pending live Lean 4 kernel check at https://live.lean-lang.org/.
+zero custom `axiom`), compiled under Lean 4.15.0. No independent review.
 
 
 Context & Canonical Respect:
