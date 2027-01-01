@@ -1,6 +1,7 @@
 Lean (version 4.15.0, commit 11651562caae, Release)
 == CurvedStates.lean
 'CurvedStates.near_links_allow_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedStates.closed_links_can_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CurvedStates.oct_block_one_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
 == InternalCircle.lean
 'InternalCircle.common_shift_keeps_distance' depends on axioms: [propext, Classical.choice, Quot.sound]

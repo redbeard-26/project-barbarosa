@@ -81,6 +81,14 @@ theorem near_links_allow_defect :
   rw [h]
   exact ⟨square_causal, curved_not_states.2⟩
 
+/-- Curvature does not need links that fail to close. Around every triangle of these four states the
+canonical links add to zero, and the distances are still curved. -/
+theorem closed_links_can_curve :
+    (∀ i j k : Fin 4, Herm2.add (Herm2.add (Herm2.sub (corner j) (corner i))
+      (Herm2.sub (corner k) (corner j))) (Herm2.sub (corner i) (corner k)) = ⟨0, 0, 0⟩) ∧
+      defect (echo square) 0 2 1 3 = -4 :=
+  ⟨fun i j k => by ext1 <;> simp [Herm2.add, Herm2.sub], near_links_allow_defect.2.1⟩
+
 /-- The octonion block is one clock number and nine space numbers. -/
 theorem oct_block_one_plus_nine (X : OctHerm2) :
     OctHerm2.det X = ((X.d00 + X.d11) / 2) ^ 2 -
@@ -90,4 +98,5 @@ theorem oct_block_one_plus_nine (X : OctHerm2) :
 end CurvedStates
 
 #print axioms CurvedStates.near_links_allow_defect
+#print axioms CurvedStates.closed_links_can_curve
 #print axioms CurvedStates.oct_block_one_plus_nine

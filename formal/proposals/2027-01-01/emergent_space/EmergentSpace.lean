@@ -317,7 +317,8 @@ theorem flat_defect_zero {k : ℕ} (x : N → Fin k → ℝ) (D : N → N → �
   refine sum_eq_zero fun c _ => ?_
   rw [e2 c]; ring
 
-/-- One canonical state per node gives a space with no curvature anywhere. -/
+/-- One canonical state per node gives a space with no curvature anywhere, when every pair is linked.
+With only some pairs linked this can fail: `CurvedStates.closed_links_can_curve`. -/
 theorem states_are_flat (X : N → Herm2) (a b m p : N)
     (h1 : echo (ofStates X) a m = echo (ofStates X) a b / 2)
     (h2 : echo (ofStates X) m b = echo (ofStates X) a b / 2) :

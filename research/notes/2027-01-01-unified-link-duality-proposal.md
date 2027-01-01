@@ -6,7 +6,7 @@
 
 - `scalar_clock_is_timelike` did not compile as first merged. A one-line change fixes it, and all 14 theorems now compile under Lean 4.15.0 ([receipt](../../formal/proposals/2027-01-01/internal_dimensions/receipts/check-output.txt)).
 - The first curvature witness had sides 3 and diagonals 4. Those distances fit in flat three-dimensional space (`LinkDuality.sides3_diagonals4_flat`). It is replaced by the distances of `EmergentSpace.ring4`, with a measure that is zero in flat space.
-- Links that close around a loop can still give curved-type distances when only some pairs are linked (`CurvedStates.near_links_allow_defect`). Statements below are corrected.
+- Links that close around a loop can still give curved-type distances when only some pairs are linked (`CurvedStates.closed_links_can_curve`). Statements below are corrected.
 - In the lattice test the potential's effect on clocks and delays is an input. The ratio is read from the potential, not from echoes, and the clock slope is 1 by construction.
 - A version without named nodes is in [LinkDuality.lean](../../formal/proposals/2027-01-01/internal_dimensions/LinkDuality.lean).
 

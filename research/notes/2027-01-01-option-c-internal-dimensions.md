@@ -179,4 +179,4 @@ Step 1 decides most, because it tests the assumption that carries the gravity.
 
 ## Correction to earlier text
 
-`EmergentSpace.curved_not_states` compares a network with states in which every pair is linked. Earlier text read it as showing that curvature needs link delays that are not differences of node states. That holds only when every pair is linked. The [emergent space note](2027-01-01-emergent-space-definition.md), its Lean comment, README and the research map are corrected with this note.
+`EmergentSpace.curved_not_states` compares a network with states in which every pair is linked. Earlier text read it as showing that curvature needs link delays that are not differences of node states. That holds only when every pair is linked. `CurvedStates.closed_links_can_curve` gives links that close around every loop and distances that are still curved. The [emergent space note](2027-01-01-emergent-space-definition.md), its Lean comment, README and the research map are corrected with this note.
