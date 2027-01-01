@@ -53,3 +53,10 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [Module 17 bridge](module17_lean_bridge_test.py): B-TEST-003-14, 500 source-reported trials; conditional private-clock and distance fixtures; Docs extraction normalized LF/BOM.
 
 [Independent algebraic controls](../research/notes/2027-01-01-round10-round11-formalization.md). Full suites not independently rerun.
+
+## Round 12–13 bridge scripts
+
+- [Module 18 bridge](module18_lean_bridge_test.py): B-TEST-002-14 Q08/Q10/Q11; source 500 trials and 16 assignments; checks partial core identities, not physical derivation.
+- [Module 19 bridge](module19_lean_bridge_test.py): B-TEST-003-15 Q05/Q06; source 500 exact trials; assumes scale and endpoint ratios. Docs extraction normalized BOM/LF; full scripts not independently rerun.
+
+[Audit and controls](../research/notes/2027-01-01-round12-round13-formalization.md).

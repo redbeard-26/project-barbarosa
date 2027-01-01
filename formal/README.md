@@ -52,3 +52,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 10–11 proposals
 
 [Module 16](proposals/2027-01-01/Module16_FiniteBandwidthAndRayleighScaling.lean) and [Module 17](proposals/2027-01-01/Module17_CausalArrowAndFlatPatchRadar.lean) are source proposals. [Audit](../research/notes/2027-01-01-round10-round11-formalization.md) records collective/per-source grain mismatch, private-clock shift counterexample, nonmetric triangle limitation. Neither kernel-verified; canonical unchanged.
+
+## Round 12–13 proposals
+
+[Module 18](proposals/2027-01-01/Module18_BellTsirelsonAndBornUniqueness.lean) and [Module 19](proposals/2027-01-01/Module19_CosmologicalRedshiftAndVacuumCancellation.lean) are proposed partial pure-core mirrors. [Audit](../research/notes/2027-01-01-round12-round13-formalization.md) records missing general Gram/measurement premises, finite-interval redshift counterexample and additional coupling assumptions. Canonical remains Modules 1–8; no new kernel verification.

@@ -82,3 +82,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 [Source and exact controls](../research/notes/2027-01-01-round10-round11-formalization.md). Canonical unchanged.
 
 - Q21 B-TEST-006-20: [CP-symmetric expectation null](../research/questions/Q21.md); proposed finite-state CP invariance and CP-odd charge theorem. `Module10.sterile_majorana_and_sphaleron` supplies conditional charge identities, not production; canonical baryogenesis dynamics absent.
+
+## Round 12–13 proposed extensions and evaluations
+
+- Q08/Q10/Q11 B-TEST-002-14: `ProjectBarbarosa.Module18.chsh_classical_bound_exhaustive`, `pr_box_obeys_no_signaling`, `born_exponent_unique_nat`, `conserved_single_quantum_antibunching`, `born_maverick_variance_ceiling`; canonical `axiom3_positivity_tsirelson_bound`, `compass_invariance_pins_born_exponent_two`, `born_maverick_chebyshev_ceiling`; partial mirror, not a replacement. General Gram, admissible weights, valid joint tables and independent sampling remain gaps.
+- Q05/Q06 B-TEST-003-15: `ProjectBarbarosa.Module19.flrw_lemaitre_redshift_cross`, `uniform_vacuum_offset_cancels`, `horizon_floor_double_radius_quarters_lambda`, `llr_zero_drift_balance`; `Herm2.clockShift`, `Herm2.sub`; path/dynamics/finite-interval readout and physical stress/gravity normalization absent.
+- Q20 B-TEST-006-21: [semialgebraic obstruction to exact phase selection](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8279500461), proposed Module13.lam; Q21 B-TEST-006-22: [finite washout-order recurrence](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8279500239), proposed Module10.sterile_majorana_and_sphaleron with missing kinetic evolution.
+
+[Exact controls](../research/notes/2027-01-01-round12-round13-formalization.md). Canonical unchanged.
