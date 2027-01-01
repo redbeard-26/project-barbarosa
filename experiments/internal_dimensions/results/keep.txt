@@ -1,0 +1,28 @@
+keeps everything, 100 columns (29s)
+   strength 1.00  time 2.102  direction -0.240
+   strength 0.52  time 2.196  direction +0.108
+keeps everything, 200 columns (67s)
+   strength 1.00  time 2.106  direction -0.248
+   strength 0.57  time 2.208  direction +0.116
+plain links, 100 columns (13s)
+   strength 1.00  time 2.102  direction -0.240
+   strength 0.51  time 2.196  direction +0.112
+plain links, 200 columns (27s)
+   strength 1.00  time 2.106  direction -0.248
+   strength 0.36  time 2.208  direction +0.112
+   strength 0.13  time 2.190  direction -0.080
+plain links, 400 columns (53s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.16  time 2.208  direction +0.116
+keeps everything, no mass, 200 columns (67s)
+   strength 1.00  time 2.022  direction -0.152
+keeps everything, half the mass, body .025, 200 columns (68s)
+   strength 1.00  time 2.066  direction -0.204
+   strength 0.44  time 2.136  direction +0.072
+keeps everything, 400 columns (129s)
+   strength 1.00  time 2.108  direction -0.252
+   strength 0.58  time 2.210  direction +0.120
+   strength 0.11  time 2.194  direction -0.088
+keeps everything, half the mass, body .05, 200 columns (58s)
+   strength 1.00  time 2.066  direction -0.204
+   strength 0.36  time 2.138  direction +0.068

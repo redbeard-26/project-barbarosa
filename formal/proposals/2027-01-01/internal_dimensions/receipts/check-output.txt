@@ -46,3 +46,9 @@ Lean (version 4.15.0, commit 11651562caae, Release)
 'PathPhase.single_path_hides_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PathPhase.half_turn_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PathPhase.matrices_never_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GapClues.lean
+'GapClues.flash_time_is_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClues.copied_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClues.flash_ignores_circling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClues.moving_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapClues.there_and_back_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
