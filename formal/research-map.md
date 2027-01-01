@@ -136,3 +136,9 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q01/Q02/Q04, B-TEST-004-18 to 004-21: `CurvedStates.near_links_allow_defect`, `InternalCircle.common_shift_keeps_distance`, `step_det`, `own_clock`, `radial_echo`, `sideways_echo`, `two_masses_need_more`, `LinkDuality.share_flash_iff`, `two_flashes_fix_node`. Anchors `Oct.clock_shift_decomposition`, `Oct.clock_origin_superselection`, `OctHerm2.det`. Given an internal circling speed v with a phase moving at the speed of light, one mass gives GR's clock rates and distances when v² = 2GM/r. Missing: why mass gives that v, why the phase moves that way, and a shared clock origin for linked nodes.
 
 [Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.
+
+## Twist carried by frame changes (proposal)
+
+- Q01/Q03/Q04, B-TEST-004-40 and 004-41: `TwistGravity.rotation_hidden_from_echo`, `closed_triangle_no_twist`, `rule_for_every_clock`, `every_k_allowed`, `tilt_is_half_rotation`. Anchors `Herm2.sub`, `Herm2.pureLink`; extends the proposals `Link.carry` and `MassTwist.group_rule_is_energy`. Twist cannot sit on links between single nodes when triangles close, so it is placed between groups. Given twist = k x energy, masses at rest give weak-field GR in simulation. Missing: a reason for k > 0, a rule for which nodes form groups, the definition of leftover twist around a shared link, and the step from the rule to the link equation.
+
+[Proposal](proposals/2027-01-01/link_twist/README.md), [note](../research/notes/2027-01-01-option-d-link-twist.md), [tests](../experiments/link_twist/README.md). Canonical unchanged.
