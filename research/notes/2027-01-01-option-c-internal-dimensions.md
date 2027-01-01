@@ -10,6 +10,27 @@
 - If the circling speed is v, and the phase of the circle moves from node to node at the speed of light, echoes and clocks around one mass match general relativity (GR) exactly when v² = 2GM/r.
 - Not derived: why a mass makes v² = 2GM/r, and why the phase moves at the speed of light.
 
+## One kind of link
+
+[Module 27](2027-01-01-unified-link-duality-proposal.md) proposes that everything is a link. A particle is a chain of links to itself, one for each tick of its clock. Light between particles is a link whose determinant is zero. Option C fits this, because one formula, `InternalCircle.step`, covers both:
+
+| Link | Parts of the step | Determinant |
+|---|---|---|
+| A particle's link to itself | Clock and internal circling only | (1 − v²) T², above zero while v is below the speed of light (`LinkDuality.tick_is_timelike`) |
+| Light between particles | Clock, circling and the difference in the canonical numbers | Zero (`InternalCircle.radial_echo`, `sideways_echo`) |
+
+When the circling reaches the speed of light, a particle's link to itself becomes a light link (`LinkDuality.tick_at_light_speed`).
+
+**Nodes and links as two descriptions of one thing.** Module 27 still names the particles that each link joins. [LinkDuality.lean](../../formal/proposals/2027-01-01/internal_dimensions/LinkDuality.lean) shows that the names are not needed. Here a node is one tick of one particle, with its canonical 2x2 matrix, and a flash is a pair of two-number columns.
+
+- **Two nodes fix one flash.** Two nodes share a flash exactly when the determinant of their difference is zero (`share_flash_iff`). If the nodes are different, there is only one such flash, up to a factor (`shared_flash_unique`).
+- **Two flashes fix one node.** Two different flashes that can meet belong to exactly one node (`two_flashes_fix_node`).
+- **Not every pair of flashes can meet.** There is a condition on the pair, `CanMeet`, and flashes of the same node always satisfy it (`node_flashes_can_meet`).
+
+So the model can start from flashes and a rule for which ones meet, and nodes follow. "Which nodes link" becomes "which flashes meet". The geometry is that of twistor theory.
+
+**Gap.** This is proved for the canonical matrix with complex entries, which has no internal numbers. Option C needs at least two more. Whether the same statements hold with them is open.
+
 ## Why this option
 
 [B-TEST-004-18](../../experiments/internal_dimensions/README.md) compared ways a network can hold curvature, reading everything from echoes.
@@ -150,7 +171,9 @@ The rate ω is a new quantity, but no result depends on its value as long as 5 h
 1. Run a spreading rule for v² on even and clumped networks, with v² feeding the circles, and read the curvature from echoes. Pass: v² within 5% of 1/r, and curvatures within 10% of 2 : -1 : -1. Fail: clumping keeps changing the power.
 2. Look for a reason for the phase rule. A candidate is that the internal part of every link must itself be light-like.
 3. State the shared clock origin as a Lean definition on linked groups, and check it against `Oct.clock_origin_superselection`.
-4. Connect the circling to the mass's own twist in [network-first twist](2026-12-31-network-first-twist.md).
+4. Extend `LinkDuality.two_flashes_fix_node` to a block with internal numbers. The quaternion block has enough for one circle.
+5. Write a rule for how a flash's phase changes along a path, so that paths can cancel, and test it on lensing.
+6. Connect the circling to the mass's own twist in [network-first twist](2026-12-31-network-first-twist.md).
 
 Step 1 decides most, because it tests the assumption that carries the gravity.
 

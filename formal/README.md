@@ -75,4 +75,4 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 
 ## States in internal dimensions
 
-[Two proposal files](proposals/2027-01-01/internal_dimensions/README.md) that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md).
+[Three proposal files](proposals/2027-01-01/internal_dimensions/README.md) that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md).

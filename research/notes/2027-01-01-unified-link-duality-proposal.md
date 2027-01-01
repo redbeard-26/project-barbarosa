@@ -1,6 +1,14 @@
 # Project Barbarosa — Unified Link Duality Proposal (2027-01-01)
 
-**Status:** `DRAFT` — Pure Lean 4 core proposal pending live Lean 4 kernel verification at [live.lean-lang.org](https://live.lean-lang.org/). No canonical files (`AxiomFirewall.lean`, `EmergentSpace.lean`, `LinkObject.lean`, Modules 9–26), PR #16, or Q01–Q21 PRs (#18–#26) are modified.
+**Status:** `DRAFT` — Pure Lean 4 core proposal compiled under Lean 4.15.0, no independent review. No canonical files (`AxiomFirewall.lean`, `EmergentSpace.lean`, `LinkObject.lean`, Modules 9–26), PR #16, or Q01–Q21 PRs (#18–#26) are modified.
+
+## Corrections (2027-01-01)
+
+- `scalar_clock_is_timelike` did not compile as first merged. A one-line change fixes it, and all 14 theorems now compile under Lean 4.15.0 ([receipt](../../formal/proposals/2027-01-01/internal_dimensions/receipts/check-output.txt)).
+- The first curvature witness had sides 3 and diagonals 4. Those distances fit in flat three-dimensional space (`LinkDuality.sides3_diagonals4_flat`). It is replaced by the distances of `EmergentSpace.ring4`, with a measure that is zero in flat space.
+- Links that close around a loop can still give curved-type distances when only some pairs are linked (`CurvedStates.near_links_allow_defect`). Statements below are corrected.
+- In the lattice test the potential's effect on clocks and delays is an input. The ratio is read from the potential, not from echoes, and the clock slope is 1 by construction.
+- A version without named nodes is in [LinkDuality.lean](../../formal/proposals/2027-01-01/internal_dimensions/LinkDuality.lean).
 
 ## Overview
 
@@ -15,7 +23,7 @@ Module 27 (`formal/proposals/2027-01-01/Module27_UnifiedLinkDualityProposal.lean
 2. **Part 27B — Worldline Concatenation (Module 17 / Q02):** Defines `WorldlineChain` and proves strict proper-time monotonicity (`worldline_chain_strict_mono`) and exclusion of closed timelike self-loops (`no_closed_timelike_self_loop`).
 3. **Part 27C — Echo Gauge Invariance vs. 3-Link Holonomy (Modules 9/20 / Q13):** Proves round-trip echoes cancel antisymmetric single-link `U(1)` phase (`echo_blind_to_single_link_phase`), open-link phase shifts under private vertex zero-points (`open_link_phase_shifts`), and closed 3-link triangle holonomy is gauge invariant (`triangle_holonomy_gauge_invariant`) with non-vanishing witness `triangleHolonomy 2 3 (-4) = 1`.
 4. **Part 27D — Node-Link Duality vs. Curvature Defect:** Proves that links formed as vertex state differences automatically satisfy zero `triangleDefect` (`state_differences_have_zero_defect`), exact closure uniquely determines the third link (`exact_closure_eliminates_third_link`), and global clock shifts cancel on link differences (`link_diff_shift_invariant`).
-5. **Part 27E — Unified Witness:** Exhibits a link-only graph witness (`unified_witness_clock_slowing_and_curvature`) simultaneously carrying distinct timelike self-link clock rates (`8 < 10`) and a non-zero `ring4EchoDefectExact 3 3 3 3 4 4 = -4`.
+5. **Part 27E — Unified Witness:** Exhibits a link-only graph witness (`unified_witness_clock_slowing_and_curvature`) simultaneously carrying distinct timelike self-link clock rates (`8 < 10`) and a non-zero `midpointDefect4 1 1 2 2 = -16`.
 
 **Axiom-Firewall audit:** Verified zero `sorry`, `admit`, or custom `axiom` declarations outside comments. Standard `#print axioms` checks are appended for kernel inspection.
 
@@ -23,7 +31,7 @@ Module 27 (`formal/proposals/2027-01-01/Module27_UnifiedLinkDualityProposal.lean
 
 Executed with `python3 experiments/unified_link_duality_test.py` (all assertions passed):
 
-- **Lean bridge randomized trials (`n = 500`, seed `2027010127`):** `500/500` passed across `timelike_scalar_ok`, `echo_blind_to_u1_ok`, `triangle_holonomy_gauge_ok`, `exact_closure_zero_defect_ok`, `watch_shift_invariant_ok`, and `worldline_strict_mono_ok`; `null_345_ok = true`, `witness_clock_slowing_ok = true`, `witness_ring4_defect = -4`.
+- **Lean bridge randomized trials (`n = 500`, seed `2027010127`):** `500/500` passed across `timelike_scalar_ok`, `echo_blind_to_u1_ok`, `triangle_holonomy_gauge_ok`, `exact_closure_zero_defect_ok`, `watch_shift_invariant_ok`, and `worldline_strict_mono_ok`; `null_345_ok = true`, `witness_clock_slowing_ok = true`, `witness_ring4_defect = -16`.
 - **Weak-field lattice network (`11^3 = 1331`, `mu2 = 0.002`, `eps = 0.05`):**
   - `phi_at_r_2_3_4`: `{2: 0.398467, 3: 0.383900, 4: 0.377847}`
   - `tidal_triple_normalized`: `[-2.198249, 1.000000, 1.000000]` (vs. continuum harmonic `(-2, +1, +1)`)
@@ -47,4 +55,4 @@ The Drive placeholder Doc `Project Barbarosa — Unified Link Duality Proposal (
 
 ## Honest Caveat
 
-The weak-field `across_over_along_ratio` (`-0.4549`) matches `-0.5` only qualitatively due to lattice discretization and screening (`mu2 = 0.002` on an `11^3` grid). Exact `Herm2` closure (`d12 + d23 + d31 = 0`) yields zero curvature defect; non-zero Option B curvature defect requires non-closed links. Live Lean 4 kernel verification of `Module27_UnifiedLinkDualityProposal.lean` remains pending.
+The weak-field `across_over_along_ratio` (`-0.4549`) matches `-0.5` only qualitatively due to lattice discretization and screening (`mu2 = 0.002` on an `11^3` grid). Exact `Herm2` closure (`d12 + d23 + d31 = 0`) leaves no twist around a loop. It does not by itself rule out curvature.

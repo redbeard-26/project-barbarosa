@@ -121,7 +121,8 @@ def test_lean_bridge(n_trials: int = 500) -> dict:
         and classify_herm2_int((10, 10, 0, 0)) == "timelike"
         and (8 + 8) < (10 + 10)
     )
-    witness_ring4_defect = (4 + 4) - (3 + 3 + 3 + 3)
+    # four times the midpoint defect of ring4: neighbours 1, opposite corners 2 (flat space gives 0)
+    witness_ring4_defect = 2 * 1**2 + 2 * 1**2 - 2**2 - 4 * 2**2
 
     return {
         "n_trials": n_trials,
@@ -143,7 +144,7 @@ def test_lean_bridge(n_trials: int = 500) -> dict:
             and shift_inv_ok == n_trials
             and worldline_mono_ok == n_trials
             and witness_clock_ok
-            and witness_ring4_defect == -4
+            and witness_ring4_defect == -16
         ),
     }
 
@@ -335,8 +336,9 @@ def solve_weak_field_unified_network() -> dict:
         "honest_note": (
             "The weak-field across/along ratio matches -0.5 qualitatively, with slight "
             "lattice-discretization/screening shift from mu2=0.002 on an 11^3 grid. "
-            "Exact Herm2 closure (d12 + d23 + d31 = 0) gives ZERO curvature defect; "
-            "non-zero Option B defect requires non-closed links."
+            "The ratio comes from second differences of the assumed potential, not from echoes, "
+            "and the clock slope is 1 by construction. Closed links (d12 + d23 + d31 = 0) leave no "
+            "twist around a loop, but can still give curved-type distances when only some pairs are linked."
         ),
     }
 

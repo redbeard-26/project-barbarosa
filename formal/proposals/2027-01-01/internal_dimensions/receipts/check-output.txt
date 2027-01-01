@@ -12,3 +12,30 @@ Lean (version 4.15.0, commit 11651562caae, Release)
 'InternalCircle.radial_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
 'InternalCircle.sideways_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
 'InternalCircle.two_masses_need_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+== LinkDuality.lean
+'LinkDuality.share_flash_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.shared_flash_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.node_flashes_can_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.two_flashes_fix_node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.tick_is_timelike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.tick_at_light_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LinkDuality.sides3_diagonals4_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+== Module27_UnifiedLinkDualityProposal.lean (corrected)
+'ProjectBarbarosa.Module27.scalar_clock_is_timelike' depends on axioms: [propext, Quot.sound]
+'ProjectBarbarosa.Module27.nullLink345_is_null' does not depend on any axioms
+'ProjectBarbarosa.Module27.phase_parity_antisymmetric_self_zero' depends on axioms: [propext, Quot.sound]
+'ProjectBarbarosa.Module27.clock_duration_symmetric_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectBarbarosa.Module27.worldline_chain_strict_mono' depends on axioms: [propext]
+'ProjectBarbarosa.Module27.no_closed_timelike_self_loop' depends on axioms: [propext]
+'ProjectBarbarosa.Module27.echo_blind_to_single_link_phase' depends on axioms: [propext, Quot.sound]
+'ProjectBarbarosa.Module27.open_link_phase_shifts' depends on axioms: [propext, Quot.sound]
+'ProjectBarbarosa.Module27.triangle_holonomy_gauge_invariant' depends on axioms: [propext, Quot.sound]
+'ProjectBarbarosa.Module27.triangle_holonomy_nonzero_witness' does not depend on any axioms
+'ProjectBarbarosa.Module27.state_differences_have_zero_defect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectBarbarosa.Module27.exact_closure_eliminates_third_link' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ProjectBarbarosa.Module27.link_diff_shift_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectBarbarosa.Module27.unified_witness_clock_slowing_and_curvature' does not depend on any axioms
