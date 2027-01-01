@@ -74,3 +74,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [Module 23 bridge](module23_lean_bridge_test.py), 3817 bytes; source reports 500 trials. Tests signed amplitudes, not mass-derived positive roots for general p and phase.
 
 [Independent controls](../research/notes/2027-01-01-round16-round17-formalization.md); source scripts not rerun, exact and numerical checks independently evaluated.
+
+## Network twist tests
+
+- [network_twist](network_twist/README.md): B-TEST-003-17/18, B-TEST-004-16/17, B-TEST-006-27. Toy tests of mass as twist on 2x2 matrix links, spread of internal dimensions, and nested groups. Notes: [network-first model](../research/notes/2026-12-31-network-first-twist.md), [grid comparison with GR](../research/notes/2026-12-31-twist-gravity-grid.md), [nested groups](../research/notes/2026-12-31-nested-groups.md). Not independently reviewed.

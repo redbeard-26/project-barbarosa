@@ -6,7 +6,7 @@
 - **Lean anchor:** [repaired formulation](../../formal/repaired/2026-12-31/EmergentSpacetime.lean) (unchanged by this work). Declarations are named in the text.
 - **Model status:** outside-model proposal and toy evidence. Nothing here amends the canonical model.
 - **Review:** AI-run. No independent agent or human has reviewed it.
-- **Proposed Lean:** [four files, 42 theorems](../../formal/proposals/2027-01-01/network_twist/README.md).
+- **Proposed Lean:** [four files, 43 theorems](../../formal/proposals/2027-01-01/network_twist/README.md).
 - **Scripts:** [experiments/network_twist](../../experiments/network_twist/README.md).
 
 **Main points**
@@ -67,6 +67,8 @@ Classically, any circulation is allowed, so any mass is. If circulation comes in
 - Letting halves cancel the links' jitter is supersymmetry. Its usual form predicts partner particles that have not been seen. Whether that applies here is open.
 
 # Match to the Lean
+
+The new statements compile under Lean 4.15.0 with no `sorry` and at most Lean's three standard axioms ([receipt](../../formal/proposals/2027-01-01/network_twist/receipts/check-output.txt)). They were checked with a subset of Mathlib, not a full package build.
 
 | Part of our model | Lean counterpart | Relationship | New statement |
 |---|---|---|---|

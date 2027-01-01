@@ -42,12 +42,12 @@ Spin: a spin-1/2 particle made of spin-1/2 parts that exist together needs an od
 - Charges of 1/3 and 2/3 appear only with color, at every level of grouping.
 - Spin comes from the left action and weak charge from the right action. The rule keeps them separate.
 
-**Requires a change to our earlier picture**
-- We described a massive particle as two light links added together. For the electron, each half already has charge -1, so adding would give -2. The halves must take turns. The mass algebra keeps the same form if P is the weighted average of the two halves.
+**Limits the simplest picture**
+- The simplest picture of a massive particle is two light links added together. For the electron, each half already has charge -1, so adding would give -2. The halves must take turns. The mass algebra keeps the same form if P is the weighted average of the two halves.
 - The halves have different hypercharge (-1/2 and -1). The link that flips them must carry the difference of 1/2. In the repo's construction this is the Higgs pairing. That is a property of the construction, not a premise adopted here.
 
 **Conflicts still open**
-- RCHO treats its 32 components as elementary. It has no rule for what is inside an electron, so parts below that level are an addition to RCHO. Reusing the same labels at every level is our proposal.
+- RCHO treats its 32 components as elementary. It has no rule for what is inside an electron, so parts below that level are an addition to RCHO. Reusing the same labels at every level is a proposal.
 - A group is only as light as its parts plus their mismatch, unless links contribute negative energy. In 20,000 random groups without link energy, none was lighter than its parts combined.
 - The repo's own caution applies: inner parts must be eliminated with their effect on the outside kept, not dropped. In its example, dropping gives 1/2 and eliminating gives 2/3.
 
@@ -55,6 +55,6 @@ Spin: a spin-1/2 particle made of spin-1/2 parts that exist together needs an od
 
 Proposed definition: a group's size is how far its links to outside particles differ from those of a single matrix. A group is small if outside particles cannot tell it from one matrix. This uses only relations. It has not been simulated.
 
-This replaces our earlier objection to looped light, which assumed a size in existing space. The measurement still constrains the model. Collisions show no electron structure up to a scale of 8.3 to 10.3 TeV (Particle Data Group, 95% confidence, eeee contact limits, https://pdg.lbl.gov/encoder_listings/sxxx005-sumtab.pdf). That is about 16 million times the electron's mass. If the electron has parts that exist together, their links must stay hidden to that energy while nearly all of their mismatch cancels.
+A size limit stated in existing space would presuppose that space. The measurement itself still constrains the model. Collisions show no electron structure up to a scale of 8.3 to 10.3 TeV (Particle Data Group, 95% confidence, eeee contact limits, https://pdg.lbl.gov/encoder_listings/sxxx005-sumtab.pdf). That is about 16 million times the electron's mass. If the electron has parts that exist together, their links must stay hidden to that energy while nearly all of their mismatch cancels.
 
 RCHO's mass model has a cancellation of this type: three contributions around a loop nearly cancel for the electron (0.040, compared with 2.379 for the tau). It reduces the mass by about 3,500, not 16 million. The left and right halves avoid the problem because they take turns and are not separate parts.

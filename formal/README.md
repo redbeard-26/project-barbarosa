@@ -60,3 +60,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 14–15 proposals
 
 [Module 20](proposals/2027-01-01/Module20_LoopHolonomyAndRCHOAnomaliesCore.lean) and [Module 21](proposals/2027-01-01/Module21_SphaleronBLAndSpinorDoubleCoverCore.lean) are source partial pure-core mirrors. [Audit](../research/notes/2027-01-01-round14-round15-formalization.md) records a stronger color center/representation-conjugacy control, CP basis issue and discrete spinor limitation. No kernel receipt; canonical unchanged.
+
+## Network twist proposals
+
+[Network twist](proposals/2027-01-01/network_twist/README.md): four files that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`, [receipt](proposals/2027-01-01/network_twist/receipts/check-output.txt). They propose links as their own objects, because canonical links (differences of node states) leave no twist around a loop. This is an open decision and the canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2026-12-31-network-first-twist.md).
