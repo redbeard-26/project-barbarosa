@@ -69,3 +69,24 @@ every link, strength 0.1 per column (38s)
    strength 1.00  time 2.020  direction -0.144
 every link, strength 0.01 per column (68s)
    strength 1.00  time 2.022  direction -0.148
+== size
+every link, strength 1, 100 columns x 366 (7s)
+   strength 1.00  time 2.100  direction -0.236
+every link, strength 1, 200 columns x 366 (11s)
+   strength 1.00  time 2.104  direction -0.244
+   strength 0.29  time 2.204  direction +0.112
+every link, strength 1, 200 columns x 550 (31s)
+   strength 1.00  time 2.104  direction -0.244
+   strength 0.29  time 2.204  direction +0.112
+every link, strength 1, 400 columns x 366 (26s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.66  time 2.208  direction +0.120
+   strength 0.11  time 2.234  direction +0.056
+every link, strength 0.3, 100 columns x 366 (12s)
+   strength 1.00  time 2.014  direction -0.144
+   strength 0.65  time 2.042  direction -0.152
+   strength 0.64  time 2.094  direction -0.224
+   strength 0.18  time 2.232  direction -0.144
+every link, strength 0.3, 400 columns x 366 (75s)
+   strength 1.00  time 2.104  direction -0.240
+   strength 0.18  time 2.202  direction +0.112
