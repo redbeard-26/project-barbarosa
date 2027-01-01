@@ -64,3 +64,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Network twist proposals
 
 [Network twist](proposals/2027-01-01/network_twist/README.md): four files that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`, [receipt](proposals/2027-01-01/network_twist/receipts/check-output.txt). They propose links as their own objects, because canonical links (differences of node states) leave no twist around a loop. This is an open decision and the canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2026-12-31-network-first-twist.md).
+
+## Emergent space and metric proposals
+
+[Emergent space](proposals/2027-01-01/emergent_space/README.md): two files that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`, [receipt](proposals/2027-01-01/emergent_space/receipts/check-output.txt). They define order, distance, topology, dimension at a scale and one best-fit metric per region from clocks and links alone. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-emergent-space-definition.md).
