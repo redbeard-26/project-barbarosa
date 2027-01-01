@@ -1,0 +1,18 @@
+constant curvature 1; loops are triangles; each row: mean leftover turn / (curvature x area) over 8 loops
+side 0.3: area*K 0.0394; nodes per region 239; A 0.0000 (sd 0.0000); B 0.9347 (sd 0.0229); C 0.9337 (sd 0.0202)
+side 0.6: area*K 0.1633; nodes per region 226; A 0.0000 (sd 0.0000); B 0.9801 (sd 0.0176); C 0.9888 (sd 0.0175)
+side 0.9: area*K 0.3906; nodes per region 222; A 0.0000 (sd 0.0000); B 0.9807 (sd 0.0159); C 0.9868 (sd 0.0135)
+link error, side 0.6
+error 0.0003 of region size: A 0.000 (sd 0.000); B 0.996 (sd 0.014); C 1.000 (sd 0.015)
+error 0.0033 of region size: A 0.004 (sd 0.001); B 0.999 (sd 0.016); C 1.010 (sd 0.016)
+error 0.0100 of region size: A 0.012 (sd 0.005); B 0.969 (sd 0.013); C 0.980 (sd 0.024)
+error 0.0333 of region size: A 0.042 (sd 0.014); B 0.996 (sd 0.031); C 0.975 (sd 0.015)
+error 0.1000 of region size: A 0.107 (sd 0.080); B 0.978 (sd 0.090); C 1.030 (sd 0.055)
+B delays: one state per node with 3 numbers, rms relative miss 4.8e-02
+B delays: one state per node with 4 numbers, rms relative miss 5.8e-02
+B delays: one state per node with 6 numbers, rms relative miss 6.1e-02
+B delays: one state per node with 9 numbers, rms relative miss 6.5e-02
+C delays, every pair linked directly: one state per node with 3 numbers, rms relative miss 4.1e-02
+C delays, every pair linked directly: one state per node with 4 numbers, rms relative miss 4.5e-16
+C delays, every pair linked directly: one state per node with 6 numbers, rms relative miss 5.7e-15
+C delays, every pair linked directly: one state per node with 9 numbers, rms relative miss 1.5e-14

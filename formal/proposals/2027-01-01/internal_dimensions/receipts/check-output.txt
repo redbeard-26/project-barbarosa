@@ -1,0 +1,14 @@
+Lean (version 4.15.0, commit 11651562caae, Release)
+== CurvedStates.lean
+'CurvedStates.near_links_allow_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvedStates.oct_block_one_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+== InternalCircle.lean
+'InternalCircle.common_shift_keeps_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.average_keeps_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.private_origins_lose_closeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.clock_runs_a_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.step_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.own_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.radial_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.sideways_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InternalCircle.two_masses_need_more' depends on axioms: [propext, Classical.choice, Quot.sound]

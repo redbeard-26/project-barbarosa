@@ -349,7 +349,9 @@ theorem ring4_echo (i j : Fin 4) : echo ring4 i j = ring4.delay i j := by
   rw [echo, e, e]
   fin_cases i <;> fin_cases j <;> simp [ring4]
 
-/-- Curvature needs link delays that are not differences of node states: this network satisfies all
+/-- This is narrower than "curvature needs more than node states", because `ofStates` links every
+pair. With only some pairs linked, differences of states can give the same distances.
+This network satisfies all
 the conditions on a network, and no choice of canonical states gives its distances. -/
 theorem curved_not_states :
     Causal ring4 ∧ defect (echo ring4) 0 2 1 3 = -4 ∧

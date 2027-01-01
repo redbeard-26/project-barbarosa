@@ -72,3 +72,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 16–19 proposals
 
 [Module22](proposals/2027-01-01/Module22_ThreeGenerationC3AndV16LedgerCore.lean), [Module23](proposals/2027-01-01/Module23_UnifiedColorFamilyAndKoideCore.lean), [Module24](proposals/2027-01-01/Module24_CKMTrineUnitarityAndJarlskogCore.lean) and [Module25](proposals/2027-01-01/Module25_ElectroweakSymmetryBreakingCore.lean) remain source drafts, not kernel checked. [Round16–17 audit](../research/notes/2027-01-01-round16-round17-formalization.md); [Round18–19 audit](../research/notes/2027-01-01-round18-round19-formalization.md). The new source draft coverage does not supersede the canonical model or its full-import receipt.
+
+## States in internal dimensions
+
+[Two proposal files](proposals/2027-01-01/internal_dimensions/README.md) that compile against the canonical formulation under Lean 4.15.0 with a subset of Mathlib, no `sorry`. Canonical definitions are unchanged. No independent review yet. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md).

@@ -13,7 +13,7 @@ The counts include supporting lemmas.
 
 **Choice in the definition:** the weights in `EchoMetric.misfit`. The theorems hold for any positive weights.
 
-**Open decision:** `EmergentSpace.curved_not_states` shows that curvature needs link delays that are not differences of one state per node. This bears on the [network twist](../network_twist/README.md) proposal to make a link its own object. Nothing is adopted here.
+**Open decision:** `EmergentSpace.curved_not_states` shows that some curved networks match no choice of one state per node with every pair linked. It does not cover networks in which only some pairs are linked: a unit square of states with only its four sides linked has the same echo distances as `ring4`. So this theorem alone does not show that curvature needs more general links. It bears on the [network twist](../network_twist/README.md) proposal to make a link its own object. Nothing is adopted here.
 
 ## Check
 

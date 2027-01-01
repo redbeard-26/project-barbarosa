@@ -1,0 +1,22 @@
+1. One mass, GM=0.01, row of linked nodes from r=1 to r=2. Extra half echo, far clock, over the plain distance
+   GR (exact): 0.01407
+   links      2, rate w   2000, w x link length 1000.000: 0.00000, ratio to GR 0.000
+   links     20, rate w   2000, w x link length  100.000: 0.00000, ratio to GR 0.000
+   links    200, rate w   2000, w x link length   10.000: 0.00004, ratio to GR 0.003
+   links   2000, rate w   2000, w x link length    1.000: 0.00984, ratio to GR 0.700
+   links  20000, rate w   2000, w x link length    0.100: 0.01402, ratio to GR 0.997
+   links   2000, rate w    200, w x link length    0.100: 0.01402, ratio to GR 0.997
+   links   2000, rate w     20, w x link length    0.010: 0.01407, ratio to GR 1.000
+   links   2000, rate w      5, w x link length    0.003: 0.01410, ratio to GR 1.003
+2. Sideways: nodes on a circle of r=1, one short link at a time. GR: far-clock time = length / sqrt(1-2GM/r)
+   extra 0.01015, GR 0.01015
+3. Clock rate at r=1: own ticks per far tick
+   0.989949, GR 0.989949
+4. Many particles at the same place, each adding its own circle to the same internal plane (GM=0.0005 each)
+    1 particles: random phases 0.99 (sd 0.01) x one mass, equal phases 1.00 x
+    4 particles: random phases 3.75 (sd 2.83) x one mass, equal phases 16.13 x
+   16 particles: random phases 19.02 (sd 17.91) x one mass, equal phases 312.67 x
+5. Four particles at the same place with slightly different circling rates (sd 10%), echo averaged over 40 start times
+   set 0: average 3.96 x one mass, single echoes vary by 0.10
+   set 1: average 3.63 x one mass, single echoes vary by 1.06
+   set 2: average 3.95 x one mass, single echoes vary by 0.13
