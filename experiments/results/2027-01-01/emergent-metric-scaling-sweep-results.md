@@ -1,7 +1,7 @@
 # Project Barbarosa — Emergent Metric Scaling Sweep Results (2027-01-01)
 
 **Script:** `experiments/emergent_metric_scaling_sweep.py`  
-**Baseline Patched Suite:** `experiments/emergent_metric_bathtub_test.py` (Drive ID `11-7SmraNdAa7scMuI3XT4IGsCXHsAjvK`)  
+**Baseline Patched Suite:** `experiments/emergent_metric_bathtub_test.py`  
 **Patches Preserved:**
 1. Observer-locality fix: `n_hat = -bloch_direction_batch(d_in_ev)`
 2. Grassmannian projector fix: `(N, M, M)` contraction `np.einsum("ima,ina->imn", u_cur, u_cur.conj())`
@@ -83,13 +83,15 @@ All 11 baseline runs have `ell_min = 5.80` (`right_rise = +0.0000`, `U = False`)
 
 ---
 
-## 5. Canonical Lean 4 & Axiom Firewall Mapping
+## 5. Canonical Lean / proposal linkage and Axiom Firewall Mapping
 
-| Canonical Module | Questions | What Is Algebraically Proved | What This Numerical Sweep Shows / Leaves Open |
+| Canonical anchor or proposal | Questions | What Is Algebraically Proved | What This Numerical Sweep Shows / Leaves Open |
 |---|---|---|---|
 | **Module 1** (`Oct.clock_origin_superselection`) | Q01, Q02 | 4-wire `H_2(C)` clock-origin superselection and shift invariance | **Consistent:** Gate 2 watch-zero shift drift is `1.81e-12` (`N=220`) and `6.38e-13` (`N=350`) under `±50,000` offsets. |
-| **Module 6** (`positivity_boundary_pins_GR`) | Q04 | PPN `gamma = 1` boundary pinned by positivity condition | **OPEN / NOT CONFIRMED numerically:** Gate 4 `g_00` and `-1/3 Tr(g_ab)` perturbations do not yet converge to Einstein's `+1.0` ratio; `g_00` frequently overshoots `1.0` near the defect. |
-| **Module 15A** (`adjugate_trace_reversal_breaks_null`, `dress_null_det_formula`) | Q04 | Naive conformal scaling preserves null cone; adjugate trace-reversal dressing `Δ_eff = Δ - ε adj(Δ)` breaks null invariance and creates delay | **Partially consistent:** Boosting `max_eps` from `0.21 -> 0.45 -> 0.65` turns flat `Xi(ell)` curves into genuine U-shapes with `right_rise` up to `+0.0741`, confirming weak dressing masked the macro curvature rise. |
-| **Module 17** (`spatial_dim_eq_three`, `two_way_radar_shift_invariant`, `triangle_violation_forbids_flat_patch`) | Q01, Q02 | 3D flat-patch dimension `4 - 1 = 3`, shift-invariant radar intervals, and curvature obstruction when triangle inequality fails | **Consistent:** Condensed `C^12` patches maintain `99.69%–99.88%` Rank-(1,3) Gram capture across `N = 220..700` (vs. `84.47%–92.08%` Haar soup), while strong defect dressing induces non-flatness (`Xi` rise). |
+| **Module 6** (`positivity_boundary_pins_GR`) | Q04 | Positivity implies λ ≤ 1/2; γ = 1 requires the separate no-scalar-trace premise | **OPEN / NOT CONFIRMED numerically:** Gate 4 `g_00` and `-1/3 Tr(g_ab)` perturbations do not yet converge to Einstein's `+1.0` ratio; `g_00` frequently overshoots `1.0` near the defect. |
+| **Proposed Module 15A** (`naive_identity_null_invariant`, `dress_null_det_formula`) | Q04 | Conditional determinant identities for conformal and adjugate dressing; do not establish propagation dynamics | **Partially consistent:** Boosting `max_eps` from `0.21 -> 0.45 -> 0.65` turns flat `Xi(ell)` curves into genuine U-shapes with `right_rise` up to `+0.0741`, consistent with a larger imposed defect contribution in this finite cloud, not a derivation of curvature. |
+| **Proposed Module 17** (`spatial_dim_eq_three`, `two_way_radar_shift_invariant`, `triangle_violation_forbids_flat_patch`) | Q01, Q02 | Conditional dimension arithmetic and radar-shift identities; triangle violation is an obstruction to any metric, not an identification of curvature | **Consistent:** Condensed `C^12` patches maintain `99.69%–99.88%` Rank-(1,3) Gram capture across `N = 220..700` (vs. `84.47%–92.08%` Haar soup), while stronger imposed dressing changes the fit residual (`Xi` rise); this does not identify physical curvature. |
 
 **Next Recommended Experiment:** Grow the `GUE_2` box/cloud diameter with `N` (instead of packing higher density into a fixed `scale = 2.15` ball) so `ell = 4.4–5.8` stays strictly inside the quiet exterior without swallowing the defect cluster, and diagnose why WLS `g_00` overshoots `1.0` near the defect (potential chart-centering / clutter-bias sign check).
+
+Independent review: these are source-run results under the stated numerical model. No full independent rerun is claimed. The canonical Lean reference is `formal/repaired/2026-12-31/EmergentSpacetime.lean` (baseline `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`); Modules 15/17 remain unverified proposals. The shared clock and dimensional inputs are not derived by the sweep.
