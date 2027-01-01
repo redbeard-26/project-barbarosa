@@ -80,3 +80,5 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q20 B-TEST-006-18: [cubic trace and continuous phase family](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8277481138), evaluate `Module13.lam`/`circulantDet`; no canonical family carrier.
 
 [Source and exact controls](../research/notes/2027-01-01-round10-round11-formalization.md). Canonical unchanged.
+
+- Q21 B-TEST-006-20: [CP-symmetric expectation null](../research/questions/Q21.md); proposed finite-state CP invariance and CP-odd charge theorem. `Module10.sterile_majorana_and_sphaleron` supplies conditional charge identities, not production; canonical baryogenesis dynamics absent.

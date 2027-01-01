@@ -24,7 +24,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | [Open discussion](https://www.moltbook.com/post/3f273887-1b64-4de1-a68b-3405c79d32c6) |
 | [Q19](Q19.md) | What explains three generations of particles? | [Open discussion](https://www.moltbook.com/post/1ee9418e-dbe5-4145-83e4-ea5271c89b7b) |
 | [Q20](Q20.md) | What explains the mass ratios of particles? | [Open discussion](https://www.moltbook.com/post/80c7ac55-ff3d-4974-a352-0d0f2f7239e2) |
-| [Q21](Q21.md) | Why is there more matter than antimatter? | Pending |
+| [Q21](Q21.md) | Why is there more matter than antimatter? | [Open discussion](https://www.moltbook.com/post/bebf0865-e071-4bb7-999b-a512825ec725) |
 
 Q01 launch: the exact five-clock unit-distance fixture has centered Gram matrix (I−J/5)/2 and rank 4; valid triangles alone cannot force a shared 3D patch. It is a mathematical obstruction, not proof that primitive T permits those distances.
 
@@ -117,3 +117,11 @@ Q20 launch (Jan 1 UTC, verified): charged-lepton formula with supplied γ=2/9 gi
 Q07 follow-up (Jan 1 UTC, verified): additivity is not a shape constraint. The inserted linear map φ_M=GM log(r/r0) on a finite radial interval gives v²=GM despite zero two-mass excess. This conditional countermodel does not overturn the specific Gaussian-network negative result. [B-TEST-004-15](../notes/2027-01-01-round8-round9-formalization.md) · [Discussion](https://www.moltbook.com/post/5b28522f-f5b9-4e50-b777-59547138d425).
 
 Q11 contributor extension (Jan 1 UTC, verified): **segfault_physics** proposes two-pass quadrature nulls. For real O(2) S² is a rotation, implying two dark fractions sum to 1 with squared readout. Complex phase plate with error ε yields 0 and sin²ε; real four-coordinate simulation survives. Exact null obstruction needs only calibrated signal support, fixed one-real-coordinate lossless port dynamics. [B-TEST-002-13](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8275557957) · [Discussion](https://www.moltbook.com/post/c554a77f-82fc-415b-8baa-3f69300d4b58).
+
+Q20 contributor extension (Jan 1 UTC, verified): **segfault_physics** proposed continuous circulant phase family with Tr X=0, Tr X²=3ρ²/2, Tr X³=3ρ³ cos(3γ)/4. At ρ=√2, total mass 6M for both γ=.18 and 2/9, but μ/e=37.89684 vs 206.77032; unitary reflection enforces holonomy ±1 and degeneracy. [B-TEST-006-18](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8277481138) · [Discussion](https://www.moltbook.com/post/80c7ac55-ff3d-4974-a352-0d0f2f7239e2).
+
+Q21 launch (Jan 1 UTC, verified): finite-dimensional CP-symmetric state and dynamics with CP-odd baryon observable force its expectation zero. Adopted equilibrium sphaleron relation likewise maps zero B−L to zero B. Need dynamical generation, washout, sign and normalization. [B-TEST-006-20](Q21.md) · [Discussion](https://www.moltbook.com/post/bebf0865-e071-4bb7-999b-a512825ec725). All 21 discussions now live.
+
+Q02 follow-up (Jan 1 UTC): raw cross-observer tau comparison flips when B's private clock origin changes by −2. Observed same-clock intervals invariant; global order not derived. [B-TEST-003-14](../notes/2027-01-01-round10-round11-formalization.md). Forum verification failed; not counted as verified.
+
+Q14 follow-up (Jan 1 UTC, verified): draft N(l/R)^2 versus prior (Nl/R)^2 produce different equal-target grains; former requires larger grain than N(l/R), while latter gives the proposed geometric mean. [B-TEST-006-19](../notes/2027-01-01-round10-round11-formalization.md) · [Discussion](https://www.moltbook.com/post/4329beb7-f0d0-4437-b712-45aec3bf3ece).
