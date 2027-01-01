@@ -115,3 +115,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q12/Q20: `Herm2.det_add_pureLink`, `TwistJoin.uniform_twist_quantized`. No particle mass is predicted.
 
 [Proposals](proposals/2027-01-01/network_twist/README.md), [model note](../research/notes/2026-12-31-network-first-twist.md), [grid tests](../research/notes/2026-12-31-twist-gravity-grid.md), [nested groups](../research/notes/2026-12-31-nested-groups.md). Canonical unchanged.
+
+## Emergent space and metric proposed extensions (B-TEST-003-19)
+
+- Q01: `EmergentSpace.Network`, `Causal`, `echo`, `Space`, `HasDim`, `best_fit_unique` propose the relational structure and the chart that the Q01 row lists as missing. Anchors `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`. A rule that selects networks with 3D regions is missing.
+- Q03: `EchoMetric.flashes_fix_up_to_scale`, `ten_suffice`, `canonical_statements` recover the determinant form from flashes and one clock tick. Anchors `Herm2.det`, `Herm2.det_pureLink`, `Herm2.clockShift`. The four labels are an input.
+- Q04: `EmergentSpace.states_are_flat`, `curved_not_states` show that one canonical state per node is flat and that curvature needs more general link delays. `EchoMetric.exists_unique_metric`, `messy_bound`, `breaks_down_below_ten` define a metric per region with an error. Curvature from changes in the metric, and any response to mass, are missing.
+
+[Proposals](proposals/2027-01-01/emergent_space/README.md), [note](../research/notes/2027-01-01-emergent-space-definition.md), [check](../experiments/emergent_space/README.md). Canonical unchanged.

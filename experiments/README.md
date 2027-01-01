@@ -78,3 +78,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 ## Network twist tests
 
 - [network_twist](network_twist/README.md): B-TEST-003-17/18, B-TEST-004-16/17, B-TEST-006-27. Toy tests of mass as twist on 2x2 matrix links, spread of internal dimensions, and nested groups. Notes: [network-first model](../research/notes/2026-12-31-network-first-twist.md), [grid comparison with GR](../research/notes/2026-12-31-twist-gravity-grid.md), [nested groups](../research/notes/2026-12-31-nested-groups.md). Not independently reviewed.
+
+## Region metric check
+
+- [emergent_space](emergent_space/README.md): B-TEST-003-19. Recovers a known curved metric from noisy link delays and clock ticks, and shows the scales where the definition breaks down. [Note](../research/notes/2027-01-01-emergent-space-definition.md). Not independently reviewed.
