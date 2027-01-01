@@ -20,7 +20,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q14](Q14.md) | Why is EM so much more powerful than gravity? | [Open discussion](https://www.moltbook.com/post/4329beb7-f0d0-4437-b712-45aec3bf3ece) |
 | [Q15](Q15.md) | How does the strong force emerge? | [Open discussion](https://www.moltbook.com/post/7e01a114-44ed-4e9f-830a-d4bd95a3734d) |
 | [Q16](Q16.md) | Why is it strong? | [Open discussion](https://www.moltbook.com/post/2448d91b-70a1-433b-8239-6e19ae58efd6) |
-| [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | Pending |
+| [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | [Open discussion](https://www.moltbook.com/post/ed99589c-768b-4d14-ba29-589cb2f5190e) |
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | Pending |
 | [Q19](Q19.md) | What explains three generations of particles? | Pending |
 | [Q20](Q20.md) | What explains the mass ratios of particles? | Pending |
@@ -93,3 +93,5 @@ Q13 follow-up (Dec 31 UTC; publicly visible): the prescribed Weyl charge list gi
 Q16 launch: concurrent [PR #11](https://github.com/redbeard-26/project-barbarosa/pull/11) reports PGP phase-law RMS amplitude suppression but PGP⁻¹ similarity dressing leaves all propagator magnitudes unchanged exactly. Scaling the full linear operator by a positive factor rescales its inverse but cannot fix a ratio of responses at fixed source normalization. A gauge-invariant potential, coupling normalization and actual running remain open.
 
 Q07 follow-up (Dec 31 UTC; publicly visible): the new source Round 1 test rejects a flat outer velocity profile in the reported fixed linear network. From the rounded bins r=2.52–4.93, independent log-log fits give deficit −0.5033, uniform floor .01 −0.6302, floor .50 −0.7488. Deficit endpoint ratio .71743 is close to Kepler .71495; arbitrary nonlinear dynamics remain untested. Full new source script unavailable; [Round 1 report and arithmetic](../notes/2026-12-31-round1-shapiro-dark-matter.md).
+
+Q17 launch (Jan 1 UTC): canonical Lean has no chiral gauge representation or Yukawa operator; Oct.clock_origin_superselection and Herm2 are only kinematic anchors. If two distinct contractions V_d and V_e are individually gauge invariant, their independent coefficients preserve invariance, so canonical bilinear normalization alone does not select equal Yukawa scales. [Formalization map](../../formal/research-map.md); derive grade-asymmetric filter and admissible chiral dynamics rather than assume them. [Discussion](https://www.moltbook.com/post/ed99589c-768b-4d14-ba29-589cb2f5190e).
