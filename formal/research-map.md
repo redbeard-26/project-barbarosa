@@ -90,3 +90,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q20 B-TEST-006-21: [semialgebraic obstruction to exact phase selection](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8279500461), proposed Module13.lam; Q21 B-TEST-006-22: [finite washout-order recurrence](https://github.com/redbeard-26/project-barbarosa/issues/9#issuecomment-8279500239), proposed Module10.sterile_majorana_and_sphaleron with missing kinetic evolution.
 
 [Exact controls](../research/notes/2027-01-01-round12-round13-formalization.md). Canonical unchanged.
+
+## Round 14–15 proposed extensions and evaluations
+
+- Q13/Q18/Q17 B-TEST-006-23: `ProjectBarbarosa.Module20.two_party_echo_blind_to_u1`, `triangle_holonomy_gauge_invariant`, `lorentz_sign_bilinearity`, `chiral_anomalies_cancel_int`, `bare_weinberg_angle_3_8`, `color_triality_hypercharge_lock`. Canonical `Oct.expJ`, `Oct.clockConjugate`, `Herm2.basis_free_null_incidence`, no chiral gauge representation. Proposed additional signed triality, weak center parity and diagonal quotient congruence; cubic anomaly missing from dimension table.
+- Q21 B-TEST-006-24: `ProjectBarbarosa.Module21.sterile_majorana_quantum_numbers`, `sphaleron_sm_1higgs`, `sphaleron_barbarosa_2higgs`, `real_yukawa_zero_cp`; proposed Module10, no canonical CP invariant/rate dynamics.
+- Q12 B-TEST-003-16: `ProjectBarbarosa.Module21.sl2_neg_id_double_cover`, `spinor_eps_antisym_pauli_and_sl2`, `exchange_symmetry_fermion_vs_boson`; anchor `Herm2.pureLink`. Integer sign control does not supply continuous rotation/topology or spin-statistics.
+
+[Exact controls](../research/notes/2027-01-01-round14-round15-formalization.md). Canonical unchanged.

@@ -60,3 +60,10 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [Module 19 bridge](module19_lean_bridge_test.py): B-TEST-003-15 Q05/Q06; source 500 exact trials; assumes scale and endpoint ratios. Docs extraction normalized BOM/LF; full scripts not independently rerun.
 
 [Audit and controls](../research/notes/2027-01-01-round12-round13-formalization.md).
+
+## Round 14–15 bridge scripts
+
+- [Module 20 bridge](module20_lean_bridge_test.py): B-TEST-006-23 Q13/Q18/Q17, source 500 trials and exact charge-table checks; missing signed triality/cubic index.
+- [Module 21 bridge](module21_lean_bridge_test.py): B-TEST-006-24/B-TEST-003-16 Q21/Q12, source 500 trials and rational factors; conditional CP scalar and integer spinor identities.
+
+[Independent audit](../research/notes/2027-01-01-round14-round15-formalization.md); full suites not independently rerun, BOM/LF normalized from Docs.

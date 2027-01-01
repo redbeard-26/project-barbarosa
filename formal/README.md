@@ -56,3 +56,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 12–13 proposals
 
 [Module 18](proposals/2027-01-01/Module18_BellTsirelsonAndBornUniqueness.lean) and [Module 19](proposals/2027-01-01/Module19_CosmologicalRedshiftAndVacuumCancellation.lean) are proposed partial pure-core mirrors. [Audit](../research/notes/2027-01-01-round12-round13-formalization.md) records missing general Gram/measurement premises, finite-interval redshift counterexample and additional coupling assumptions. Canonical remains Modules 1–8; no new kernel verification.
+
+## Round 14–15 proposals
+
+[Module 20](proposals/2027-01-01/Module20_LoopHolonomyAndRCHOAnomaliesCore.lean) and [Module 21](proposals/2027-01-01/Module21_SphaleronBLAndSpinorDoubleCoverCore.lean) are source partial pure-core mirrors. [Audit](../research/notes/2027-01-01-round14-round15-formalization.md) records a stronger color center/representation-conjugacy control, CP basis issue and discrete spinor limitation. No kernel receipt; canonical unchanged.
