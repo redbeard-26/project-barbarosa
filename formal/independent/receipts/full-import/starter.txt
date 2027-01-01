@@ -1,0 +1,28 @@
+formal/starter/EmergentSpacetime/AxiomFirewall.lean:257:11: error: application type mismatch
+  And.intro rfl
+argument
+  rfl
+has type
+  ?m.51256 = ?m.51256 : Prop
+but is expected to have type
+  True : Prop
+formal/starter/EmergentSpacetime/AxiomFirewall.lean:257:16: error: application type mismatch
+  And.intro rfl
+argument
+  rfl
+has type
+  ?m.51611 = ?m.51611 : Prop
+but is expected to have type
+  True : Prop
+formal/starter/EmergentSpacetime/AxiomFirewall.lean:321:5: warning: unused variable `h_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Oct.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oct.clock_origin_superselection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unique_two_channel_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'higher_channel_triangle_jams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.round_trip_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.basis_free_null_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.clock_quotient_is_3D' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'Herm2.emergent_3D_radar_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positivity_boundary_pins_GR' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 1

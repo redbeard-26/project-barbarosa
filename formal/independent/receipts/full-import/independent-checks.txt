@@ -1,0 +1,8 @@
+'nat_channel_sieve_is_false' depends on axioms: [propext]
+'positivity_iff_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gamma_one_without_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positivity_allows_gamma_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'closed_loop_channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pure_echo_channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'k_legs_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
