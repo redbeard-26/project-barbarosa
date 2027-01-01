@@ -1,0 +1,7 @@
+sheet seed 0: curvature in planes yz 1.989, xy -4.471, xz -4.168, total -6.650 (expected 2 -4 -4 from the sheet formula; GR 2 -1 -1)
+circle seed 0: curvature in planes yz 2.028, xy -1.051, xz -1.003, total -0.026 (expected 2 -1 -1)
+two seed 0: curvature in planes yz 0.983, xy -2.064, xz 1.008, total -0.073 (expected 1 -2 1)
+circle seed 1: curvature in planes yz 1.985, xy -1.023, xz -1.034, total -0.072 (expected 2 -1 -1)
+circle seed 2: curvature in planes yz 2.040, xy -1.020, xz -0.977, total 0.043 (expected 2 -1 -1)
+two seed 1: curvature in planes yz 0.972, xy -2.086, xz 0.971, total -0.142 (expected 1 -2 1)
+two seed 2: curvature in planes yz 1.000, xy -2.058, xz 1.009, total -0.050 (expected 1 -2 1)

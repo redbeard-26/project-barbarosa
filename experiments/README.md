@@ -89,3 +89,7 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [Module25 bridge](module25_lean_bridge_test.py), 2448 bytes, B-TEST-006-29: source reports 500 trials. On-shell rho check is definitional, no independent charged-mass derivation or RG solution.
 
 [Independent audit](../research/notes/2027-01-01-round18-round19-formalization.md); source scripts not rerun.
+
+## States in internal dimensions
+
+- [internal_dimensions](internal_dimensions/README.md): B-TEST-004-18 to 004-22. Compares ways a network can hold curvature, and tests nodes whose states circle in internal dimensions. [Note](../research/notes/2027-01-01-option-c-internal-dimensions.md). Not independently reviewed.

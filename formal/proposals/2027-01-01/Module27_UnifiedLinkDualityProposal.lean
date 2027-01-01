@@ -3,7 +3,7 @@
 
 
 Status: DRAFT — Pure Lean 4 core (zero Mathlib imports, zero `sorry`, zero `admit`,
-zero custom `axiom`), pending live Lean 4 kernel check at https://live.lean-lang.org/.
+zero custom `axiom`), compiled under Lean 4.15.0. No independent review.
 
 
 Context & Canonical Respect:
@@ -23,13 +23,12 @@ What This Module Formalizes:
   monotonicity and no closed timelike loops (connecting to Module 17 / Q02).
 - Part 27C: Single-link `U(1)` echo invisibility vs. gauge-invariant non-vanishing
   3-link triangle holonomy (connecting to Modules 9/20 / Q13).
-- Part 27D: Exact triangle closure vs. loop defect: proves that exact `Herm2Int`
-  link closure forces the links to be differences of vertex potentials
-  (node-link duality isomorphism on flat patches), whereas non-zero link-loop
-  defect breaks flat embedding (connecting to `EmergentSpace.curved_not_states`).
-- Part 27E: Exact integer witness of a unified link-only graph simultaneously
-  carrying clock slowing (distinct timelike self-link rates) and non-zero spatial
-  curvature defect (connecting to Q01 / Q04).
+- Part 27D: Exact triangle closure: links that are differences of vertex states close
+  around a triangle, and closure fixes the third link from the other two. Closed links
+  do not force flat space: if only some pairs are linked, they can still give curved-type
+  distances (`CurvedStates.near_links_allow_defect`).
+- Part 27E: Exact integer example listing two distinct timelike self-link rates and a
+  non-zero midpoint defect (connecting to Q01 / Q04).
 -/
 
 
@@ -130,7 +129,8 @@ theorem scalar_clock_is_timelike (dtau : Int) (h : dtau > 0) :
     have hmul : dtau * dtau > 0 := Int.mul_pos h h
     omega
   have htr : dtau + dtau > 0 := by omega
-  simp [hdet, htr]
+  have h1 : 0 < dtau * dtau := Int.mul_pos h h
+  simp [h1, htr]
 
 
 /-- Exact 3-4-5 null cross-link witness: [[8, 4], [4, 2]] has det = 0, trace = 10. -/
@@ -285,33 +285,30 @@ theorem link_diff_shift_invariant (hA hB : Herm2Int) (delta : Int) :
 -- ---------------------------------------------------------------------------
 
 
-/-- Four-point Option B echo curvature defect (matching `ring4` structure):
-    (d02 + d13) - (d01 + d12 + d23 + d30) or symmetric pair-sum defect
-    (d02 + d13) - (d01 + d23). -/
-def ring4PairDefect (d01 d12 d23 d30 d02 d13 : Int) : Int :=
-  (d02 + d13) - (d01 + d23 + d12 + d30) / 2
+/-- Four times the midpoint defect of `EmergentSpace.defect`, so that it stays in the integers.
+    `m` is halfway between `a` and `b`. In flat space of any dimension this is zero for every
+    fourth point `p`. -/
+def midpointDefect4 (dpa dpb dab dpm : Int) : Int :=
+  2 * (dpa * dpa) + 2 * (dpb * dpb) - dab * dab - 4 * (dpm * dpm)
 
 
-/-- Unified link-only graph witness carrying:
-    1) Two distinct timelike self-links (clock slowing: rate_inner = 8 < rate_outer = 10)
-    2) Non-zero spatial curvature defect on a 4-point ring (`ring4`: perimeter 2 each,
-       diagonals 2 each -> echo defect = (2 + 2) - (2 + 2 + 2 + 2)/2 = 0 in flat diamond,
-       or perimeter 2, 2, 2, 2 with diagonals 1, 1 -> defect = -2 < 0).
-    3) Exact `ring4` witness matching `EmergentSpace.curved_not_states`:
-       d01 = d12 = d23 = d30 = 2, d02 = d13 = 4 gives (d02 + d13) - (d01 + d23 + d12 + d30) = 0,
-       while `d01 = d12 = d23 = d30 = 3, d02 = d13 = 4` gives `(4+4) - (3+3+3+3) = -4`. -/
-def ring4EchoDefectExact (d01 d12 d23 d30 d02 d13 : Int) : Int :=
-  (d02 + d13) - (d01 + d12 + d23 + d30)
+/-- Distances of `EmergentSpace.ring4`: neighbours 1, opposite corners 2. Node 1 is halfway
+    between 0 and 2, and so is node 3, yet they are 2 apart. The defect is -16, four times the -4 of
+    `EmergentSpace.curved_not_states`. The clock rates and the distances are listed side by side;
+    no rule here connects them.
 
 
+    This replaces an earlier witness with sides 3 and diagonals 4. Those distances fit in flat
+    three-dimensional space (`LinkDuality.sides3_diagonals4_flat`), and its measure, diagonals minus
+    perimeter, is not zero for a flat square. -/
 theorem unified_witness_clock_slowing_and_curvature :
     let clockInner := Herm2Int.scalar 8
     let clockOuter := Herm2Int.scalar 10
-    let defect := ring4EchoDefectExact 3 3 3 3 4 4
+    let defect := midpointDefect4 1 1 2 2
     classifyHerm2 clockInner = CausalClass.timelike ∧
     classifyHerm2 clockOuter = CausalClass.timelike ∧
     clockInner.trace < clockOuter.trace ∧
-    defect = -4 ∧
+    defect = -16 ∧
     defect ≠ 0 := by
   decide
 

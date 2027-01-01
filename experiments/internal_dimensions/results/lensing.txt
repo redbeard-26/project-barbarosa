@@ -1,0 +1,71 @@
+== gr
+GM 0.01125: time 2.1102  direction -0.2519  relative strength 1.00
+GM 0.01125: time 2.2125  direction +0.1210  relative strength 0.56
+GM 0.005625: time 2.0677  direction -0.2077  relative strength 1.00
+GM 0.005625: time 2.1400  direction +0.0702  relative strength 0.48
+== near
+mass, 200 columns x 600 (5s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.84  time 2.208  direction +0.116
+mass, 400 columns x 800 (16s)
+   strength 1.00  time 2.108  direction -0.252
+   strength 0.90  time 2.210  direction +0.120
+   strength 0.18  time 2.160  direction -0.088
+   strength 0.10  time 2.144  direction -0.176
+   strength 0.10  time 2.178  direction -0.276
+mass, 600 columns x 1000 (34s)
+   strength 1.00  time 2.110  direction -0.252
+   strength 0.99  time 2.208  direction +0.124
+   strength 0.34  time 2.160  direction -0.088
+   strength 0.20  time 2.238  direction +0.040
+   strength 0.18  time 2.136  direction -0.204
+no mass (15s)
+   strength 1.00  time 2.022  direction -0.148
+   strength 0.16  time 2.026  direction -0.076
+half the mass (9s)
+   strength 1.00  time 2.066  direction -0.208
+   strength 0.65  time 2.140  direction +0.064
+   strength 0.12  time 2.110  direction -0.088
+circle turns too much per link (w=600), plain strength (7s)
+   strength 1.00  time 2.030  direction -0.148
+circle follows the clock only (7s)
+   strength 1.00  time 2.080  direction -0.212
+   strength 0.15  time 2.104  direction -0.100
+   strength 0.13  time 2.160  direction +0.092
+   strength 0.11  time 2.104  direction -0.188
+   strength 0.10  time 2.204  direction -0.172
+== plain
+plain strength, 200 columns x 600 (2s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.42  time 2.208  direction +0.112
+plain strength, 400 columns x 800 (7s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.20  time 2.210  direction +0.116
+   strength 0.16  time 2.160  direction -0.088
+plain strength, 600 columns x 1000 (16s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.19  time 2.164  direction -0.076
+   strength 0.12  time 2.128  direction -0.248
+   strength 0.11  time 2.088  direction -0.248
+== every
+near links only, same size (0s)
+   strength 1.00  time 2.108  direction -0.252
+   strength 0.66  time 2.208  direction +0.120
+   strength 0.15  time 2.200  direction -0.080
+every link, strength 1, no mass (9s)
+   strength 1.00  time 2.022  direction -0.152
+   strength 0.10  time 2.032  direction -0.008
+every link, strength 3 per column (5s)
+   strength 1.00  time 2.108  direction -0.248
+   strength 0.59  time 2.208  direction +0.120
+every link, strength 1 per column (9s)
+   strength 1.00  time 2.104  direction -0.244
+   strength 0.29  time 2.204  direction +0.112
+every link, strength 0.5 per column (15s)
+   strength 1.00  time 2.102  direction -0.240
+every link, strength 0.3 per column (21s)
+   strength 1.00  time 2.100  direction -0.232
+every link, strength 0.1 per column (38s)
+   strength 1.00  time 2.020  direction -0.144
+every link, strength 0.01 per column (68s)
+   strength 1.00  time 2.022  direction -0.148

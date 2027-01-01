@@ -120,7 +120,7 @@ Update this map when declarations or dependencies change. Existing historical ma
 
 - Q01: `EmergentSpace.Network`, `Causal`, `echo`, `Space`, `HasDim`, `best_fit_unique` propose the relational structure and the chart that the Q01 row lists as missing. Anchors `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`. A rule that selects networks with 3D regions is missing.
 - Q03: `EchoMetric.flashes_fix_up_to_scale`, `ten_suffice`, `canonical_statements` recover the determinant form from flashes and one clock tick. Anchors `Herm2.det`, `Herm2.det_pureLink`, `Herm2.clockShift`. The four labels are an input.
-- Q04: `EmergentSpace.states_are_flat`, `curved_not_states` show that one canonical state per node is flat and that curvature needs more general link delays. `EchoMetric.exists_unique_metric`, `messy_bound`, `breaks_down_below_ten` define a metric per region with an error. Curvature from changes in the metric, and any response to mass, are missing.
+- Q04: `EmergentSpace.states_are_flat`, `curved_not_states` show that one canonical state per node is flat when every pair is linked, and that some curved networks match no such states. Networks with only some pairs linked are not covered. `EchoMetric.exists_unique_metric`, `messy_bound`, `breaks_down_below_ten` define a metric per region with an error. Curvature from changes in the metric, and any response to mass, are missing.
 
 [Proposals](proposals/2027-01-01/emergent_space/README.md), [note](../research/notes/2027-01-01-emergent-space-definition.md), [check](../experiments/emergent_space/README.md). Canonical unchanged.
 
@@ -130,3 +130,9 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q17/Q18 B-TEST-006-29: `ProjectBarbarosa.Module25.ewNeutralMat`, `ew_neutral_det_zero_photon_massless`, `ew_rho_parameter_exact_one`, `bare_weinberg_angle_3_8_cross`, `weinberg_angle_running_drop_strict`; missing canonical scalar/charged gauge dynamics, kinetic normalization and RG law. Neutral rank-one block does not determine charged mass; on-shell diagnostic is definitional.
 
 [Audit and exact controls](../research/notes/2027-01-01-round18-round19-formalization.md). Canonical unchanged.
+
+## States in internal dimensions (proposal)
+
+- Q01/Q02/Q04, B-TEST-004-18 to 004-21: `CurvedStates.near_links_allow_defect`, `InternalCircle.common_shift_keeps_distance`, `step_det`, `own_clock`, `radial_echo`, `sideways_echo`, `two_masses_need_more`, `LinkDuality.share_flash_iff`, `two_flashes_fix_node`. Anchors `Oct.clock_shift_decomposition`, `Oct.clock_origin_superselection`, `OctHerm2.det`. Given an internal circling speed v with a phase moving at the speed of light, one mass gives GR's clock rates and distances when v² = 2GM/r. Missing: why mass gives that v, why the phase moves that way, and a shared clock origin for linked nodes.
+
+[Proposals](proposals/2027-01-01/internal_dimensions/README.md), [note](../research/notes/2027-01-01-option-c-internal-dimensions.md), [tests](../experiments/internal_dimensions/README.md). Canonical unchanged.

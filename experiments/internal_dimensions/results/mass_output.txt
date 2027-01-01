@@ -1,0 +1,36 @@
+== seed 0
+control, known curvature +1: 1.007
+mass at distance 1; curvature of space from leftover turn, in units of GM/r^3. GR: across 2, along -1, -1, total 0
+A node states: across 0.000, along 0.000 0.000, total 0.000, along/across 0.000
+B link delays, one long link per pair: across 2.078, along -1.049 -1.018, total 0.011, along/across -0.497
+B link delays, many short links: across 2.062, along -1.043 -1.006, total 0.013, along/across -0.497
+C four-number states, direct: across 2.041, along -1.070 -0.994, total -0.023, along/across -0.506
+clock rates from echo differences, region 0.1: slope 1.010 (GR 1); second changes along -2.029, across 1.018 1.014 (GR -2, 1, 1), total 0.004
+clock rates from echo differences, region 0.2: slope 0.997 (GR 1); second changes along -1.995, across 0.997 0.995 (GR -2, 1, 1), total -0.004
+== seed 1
+control, known curvature +1: 1.005
+mass at distance 1; curvature of space from leftover turn, in units of GM/r^3. GR: across 2, along -1, -1, total 0
+A node states: across 0.000, along -0.000 -0.000, total -0.000, along/across 0.000
+B link delays, one long link per pair: across 1.984, along -1.042 -1.010, total -0.068, along/across -0.517
+B link delays, many short links: across 1.990, along -1.016 -1.028, total -0.053, along/across -0.513
+C four-number states, direct: across 1.988, along -0.999 -1.024, total -0.035, along/across -0.509
+clock rates from echo differences, region 0.1: slope 0.983 (GR 1); second changes along -1.951, across 0.975 0.976 (GR -2, 1, 1), total -0.000
+clock rates from echo differences, region 0.2: slope 0.999 (GR 1); second changes along -1.997, across 0.997 0.992 (GR -2, 1, 1), total -0.007
+== seed 2
+control, known curvature +1: 1.015
+mass at distance 1; curvature of space from leftover turn, in units of GM/r^3. GR: across 2, along -1, -1, total 0
+A node states: across -0.000, along -0.000 0.000, total -0.000, along/across 0.000
+B link delays, one long link per pair: across 2.070, along -1.017 -0.991, total 0.062, along/across -0.485
+B link delays, many short links: across 2.041, along -1.035 -1.006, total -0.001, along/across -0.500
+C four-number states, direct: across 2.004, along -1.031 -0.999, total -0.026, along/across -0.506
+clock rates from echo differences, region 0.1: slope 0.992 (GR 1); second changes along -1.974, across 0.989 0.990 (GR -2, 1, 1), total 0.005
+clock rates from echo differences, region 0.2: slope 0.999 (GR 1); second changes along -1.991, across 0.997 0.999 (GR -2, 1, 1), total 0.005
+== seed 3
+control, known curvature +1: 0.964
+mass at distance 1; curvature of space from leftover turn, in units of GM/r^3. GR: across 2, along -1, -1, total 0
+A node states: across -0.000, along 0.000 -0.000, total -0.000, along/across 0.000
+B link delays, one long link per pair: across 1.934, along -1.032 -1.028, total -0.126, along/across -0.533
+B link delays, many short links: across 1.945, along -1.050 -1.009, total -0.114, along/across -0.529
+C four-number states, direct: across 1.949, along -1.038 -0.989, total -0.078, along/across -0.520
+clock rates from echo differences, region 0.1: slope 0.992 (GR 1); second changes along -1.976, across 0.988 0.989 (GR -2, 1, 1), total 0.001
+clock rates from echo differences, region 0.2: slope 1.003 (GR 1); second changes along -2.007, across 1.000 1.007 (GR -2, 1, 1), total 0.001
