@@ -13,7 +13,7 @@ This file evaluates a change to the link of the [canonical formulation](../../..
 | `turn_keeps_clock` | A turn without tilt leaves the clock part of a link alone |
 | `same_way_no_turn` | Nodes tilted the same way, by any amounts, have no turn between them |
 | `circle_is_turn`, `circle_turns_close` | Option C's circling is a turn of the internal part, and its turns cancel around a triangle |
-| `pairing_reciprocal`, `tilt_runs_clock` | Comparing by the pairing of halves allows tilts, and a tilt along the state runs a clock |
+| `pairing_reciprocal`, `tilt_runs_clock`, `tilt_clock_pos_iff` | Comparing by the pairing of halves allows tilts. A tilt along the state runs a clock exactly when the state is not zero and the tilt is not trivial |
 
 `shift_change` is a helper for the shift theorems.
 

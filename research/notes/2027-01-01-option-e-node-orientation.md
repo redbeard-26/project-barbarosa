@@ -77,7 +77,7 @@ With turns acting on the three canonical numbers, the turn around a loop of node
 
 - A turn never changes the clock part of a link (`turn_keeps_clock`). With orientations that do not change in time, a node at rest keeps full clock speed. In GR terms, slow objects would not fall, and light would bend by half the right amount.
 - **Orientations that turn as the clock runs** do slow clocks, because the state is carried around a circle. If the states point away from the mass in every direction, this slowing must vanish in at least one direction, because a sphere has no everywhere-nonzero direction field along its surface. One mass could not slow clocks equally all around.
-- **Orientations that tilt**, as in a change of speed, work better. The tilt alone runs the clock of a node at rest (`tilt_runs_clock`): a state of size l tilting at rate N/l gives clock speed N. This needs orientations compared through the pairing of halves, `ψ0 φ1 − ψ1 φ0`, and not the usual overlap. The turns in the two directions are then exact inverses after scaling (`pairing_reciprocal`).
+- **Orientations that tilt**, as in a change of speed, work better. The tilt alone runs the clock of a node at rest, provided its state is not zero and there is a tilt (`tilt_runs_clock`, `tilt_clock_pos_iff`): a state of size l tilting at rate N/l gives clock speed N. This needs orientations compared through the pairing of halves, `ψ0 φ1 − ψ1 φ0`, and not the usual overlap. The turns in the two directions are then exact inverses after scaling (`pairing_reciprocal`).
 - With tilts, clock speed and the stretching of space are two separate patterns. Nothing in E ties them together. Option C ties them with one number, v.
 
 Not shown: an explicit set of node orientations that gives the tilts around a mass.
@@ -143,7 +143,7 @@ So orientation is useful in two ways inside C: as the phase of the circling, and
 
 `Herm2.sub` would be replaced by `NodeOrientation.step`, and each node would gain an orientation. Changing a node's private axes stays harmless (`private_axes`). Shifting all states would no longer be harmless. I do not recommend this change.
 
-`NodeOrientation.lean` has 13 theorems. It compiles with no `sorry` and only the three standard axioms. It builds on [LinkObject.lean](../../formal/proposals/2027-01-01/network_twist/LinkObject.lean) and the canonical file.
+`NodeOrientation.lean` has 14 theorems. It compiles with no `sorry` and only the three standard axioms. It builds on [LinkObject.lean](../../formal/proposals/2027-01-01/network_twist/LinkObject.lean) and the canonical file.
 
 ## Limits
 
