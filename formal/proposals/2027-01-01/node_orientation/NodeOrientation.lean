@@ -110,7 +110,7 @@ theorem pairing_reciprocal (M : M2) : (eps * -Mᵀ) * (eps * M) = M.det • (1 :
       Matrix.vecHead, Matrix.vecTail] <;> ring
 
 /-- A node at rest whose orientation tilts along its own state between two ticks: its link to itself
-has positive determinant, so the tilt alone runs its clock. -/
+has this determinant, which is never negative. `tilt_clock_pos_iff` says when it is above zero. -/
 theorem tilt_runs_clock (l q : ℝ) (hq : q ≠ 0) :
     (step !![(q : ℂ), 0; 0, (q : ℂ)⁻¹] !![(l : ℂ), 0; 0, -(l : ℂ)] !![(l : ℂ), 0; 0, -(l : ℂ)]).det =
       ((l * (q⁻¹ - q) : ℝ) : ℂ) ^ 2 := by
@@ -118,6 +118,17 @@ theorem tilt_runs_clock (l q : ℝ) (hq : q ≠ 0) :
   simp [step, Link.carry, Matrix.det_fin_two, Matrix.mul_apply, Fin.sum_univ_two,
     conjTranspose_apply, Matrix.vecMul, dotProduct, Matrix.vecHead, Matrix.vecTail]
   field_simp; ring
+
+/-- The tilt runs the clock exactly when the state is not zero and there is a tilt. At `q = 1` and
+`q = -1` the block is carried unchanged. -/
+theorem tilt_clock_pos_iff (l q : ℝ) (hq : q ≠ 0) :
+    0 < (l * (q⁻¹ - q)) ^ 2 ↔ l ≠ 0 ∧ q ≠ 1 ∧ q ≠ -1 := by
+  have h : q⁻¹ - q = 0 ↔ q = 1 ∨ q = -1 := by
+    rw [← mul_self_eq_one_iff, sub_eq_zero]
+    constructor
+    · intro e; nth_rewrite 1 [← e]; exact inv_mul_cancel₀ hq
+    · intro e; exact inv_eq_of_mul_eq_one_right e
+  rw [sq_pos_iff, mul_ne_zero_iff, ne_eq (q⁻¹ - q), h, not_or]
 
 end NodeOrientation
 
@@ -134,3 +145,4 @@ end NodeOrientation
 #print axioms NodeOrientation.circle_turns_close
 #print axioms NodeOrientation.pairing_reciprocal
 #print axioms NodeOrientation.tilt_runs_clock
+#print axioms NodeOrientation.tilt_clock_pos_iff
