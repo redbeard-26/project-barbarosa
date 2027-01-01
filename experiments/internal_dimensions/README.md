@@ -8,5 +8,6 @@ Interpretation: [note](../../research/notes/2027-01-01-option-c-internal-dimensi
 | B-TEST-004-19 | `circling.py` | Echoes along a row of linked nodes whose states circle in one internal plane. [Results](results/circling.txt). A few minutes |
 | B-TEST-004-20 | `regions.py CASE SEED` | Curvature read from echoes: `circle` (one mass), `two` (two masses at right angles), `sheet` (equal pull). [Results](results/regions.txt) |
 | B-TEST-004-21 | `many_paths.py` | Adds every path from a star to a telescope, with no rule on which nodes link. [Results](results/many_paths.txt) |
+| B-TEST-004-22 | `lensing/run.py near`, `every`, `plain` or `gr` | Adds every path from a star past a mass, with a phase on each link, and reads the images. Needs gcc. [Results](results/lensing.txt), one to three minutes each |
 
 `curvature_options.py` holds the shared readout.

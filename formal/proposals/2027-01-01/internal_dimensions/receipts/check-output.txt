@@ -40,3 +40,9 @@ Lean (version 4.15.0, commit 11651562caae, Release)
  Quot.sound]
 'ProjectBarbarosa.Module27.link_diff_shift_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectBarbarosa.Module27.unified_witness_clock_slowing_and_curvature' does not depend on any axioms
+
+== PathPhase.lean
+'PathPhase.turn_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathPhase.single_path_hides_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathPhase.half_turn_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathPhase.matrices_never_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
