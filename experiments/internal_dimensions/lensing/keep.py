@@ -1,5 +1,6 @@
-"""B-TEST-004-23: lensing with links that lose nothing. Each step from one column to the next is replaced by the
-closest step that keeps the total squared size of the flashes (U U* = 1). Delays are the same as in B-TEST-004-22."""
+"""B-TEST-004-23: lensing with thresholded singular-value normalization.
+Each inter-column matrix replaces singular values > 0.5 with 1, retaining the smaller values.
+This is not generally unitary; edge attenuation and body masking remain. Delays match B-TEST-004-22."""
 import sys,time,numpy as np
 from scipy.special import hankel1
 from multiprocessing import Pool

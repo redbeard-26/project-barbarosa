@@ -189,7 +189,7 @@ So the rule "only near nodes link" can be replaced by "every path counts", if re
 
 **What did not work.**
 
-- Brightness (since fixed by links that lose nothing, see [gap clues](2027-01-01-gap-clues.md)). GR gives the second image 0.56 of the first one's strength. The test gives 0.84 to 0.99 with a link strength set by how the delay changes sideways, and the value grows with the number of columns. With a plain link strength, the second image fades as columns are added and is missing at 600. So the images' times and directions hold at all three resolutions with a link strength that loses no light, and their brightness does not.
+- Brightness (substantially improved with thresholded singular-value normalization, see [gap clues](2027-01-01-gap-clues.md)). GR gives the second image 0.56 of the first one's strength. The test gives 0.84 to 0.99 with a link strength set by how the delay changes sideways, and the value grows with the number of columns. With a plain link strength, the second image fades as columns are added and is missing at 600. So the images' times and directions hold at all three resolutions with a link strength that loses no light, and their brightness does not.
 - Extra signals. Weak signals of 0.1 to 0.34 of the main one appear near the edge of the opaque body. One of 0.16 is there without the mass too, which is above the 0.1 mark set before the run. Their number and strength change with the body's radius. With a body of radius 0.025 they are as strong as the images.
 - Relays that only turn the phase, which would add no new strength to choose. The first version of the program gave no clean signal for these, with or without the mass.
 
