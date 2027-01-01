@@ -43,3 +43,7 @@ With the assumed charge family and common trace normalization, Tr(T3²)=(N+1)/2 
 ## Q20 additional formal step (B-TEST-006-25 extension)
 
 [PR #37](https://github.com/redbeard-26/project-barbarosa/pull/37) properly requires positive signed sum for its strict absolute-value comparison and includes integer rounded examples. To extend the p=2 stretching witness to real exponents, let x_i=|z_i|>0 and Z(p)=Σx_i^p. Then Q(p)=Z(2p)/Z(p)^2, and d log Q/dp=2(μ(2p)-μ(p)), with μ(t)=Σx_i^t log x_i/Z(t). Its derivative is the weighted variance of log x_i, positive for a nonconstant positive triple. Thus Q(p) increases strictly for p>0 when amplitudes differ; it is constant 1/3 for equal magnitudes. Zero entries may be omitted for p>0. This proves conditional monotonicity, not selection of p=sqrt(5) or a physical mass model. Proposed real-valued Lean proof using exponent/log and variance, separate from integer pure-core draft.
+
+## Afternoon independent review update
+
+The 26 open PRs at review kickoff were individually evaluated; nine merged as checked proposals or evidence, and seventeen held after actual Lean compiler errors. [Full status, exact revisions and diagnostics](2027-01-01-parallel-pr-review.md). The four question drafts Q06/Q13/Q14/Q16 passed pinned Lean 4.15.0 and independent Python bridge reruns. Q21 joined the pending question queue as [PR #41](https://github.com/redbeard-26/project-barbarosa/pull/41); its standalone kernel check failed. No canonical promotion.
