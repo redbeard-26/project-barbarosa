@@ -172,7 +172,20 @@ Without the mass there is one image, in the straight direction. With half the ma
 | 0.5 or 0.3 | one, bent 12 to 19% less than GR |
 | 0.1 or 0.01 | one, straight from the star, as if the mass were not there |
 
-So the rule "only near nodes link" can be replaced by "every path counts", if relaying is at least about as strong as passing by. Long links do not have to be forbidden. This trades one assumption for another, because nothing yet fixes the relay strength.
+This table is for 200 columns. The limit on strength depends on the number of columns:
+
+| Strength, columns | First image: time, direction | Second image: time, direction |
+|---|---|---|
+| 1, 100 columns | 2.100, -0.236 | not found |
+| 1, 200 columns | 2.104, -0.244 | 2.204, +0.112 |
+| 1, 400 columns | 2.108, -0.248 | 2.208, +0.120 |
+| 0.3, 200 columns | 2.100, -0.232 | not found |
+| 0.3, 400 columns | 2.104, -0.240 | 2.202, +0.112 |
+| GR | 2.110, -0.252 | 2.212, +0.121 |
+
+The results move toward GR as columns are added, and weaker relays work with more columns. More nodes within each column (550 instead of 366) change nothing. At 0.3 and 100 columns there is no clean result. These numbers are not yet shown to be converged, and very weak relays (0.1 or less) have not been run with more than 200 columns.
+
+So the rule "only near nodes link" can be replaced by "every path counts", if relays are strong enough for the number of nodes. Long links do not have to be forbidden. This trades one assumption for another, because nothing yet fixes the relay strength.
 
 **What did not work.**
 
@@ -180,7 +193,7 @@ So the rule "only near nodes link" can be replaced by "every path counts", if re
 - Extra signals. Weak signals of 0.1 to 0.34 of the main one appear near the edge of the opaque body. One of 0.16 is there without the mass too, which is above the 0.1 mark set before the run. Their number and strength change with the body's radius. With a body of radius 0.025 they are as strong as the images.
 - Relays that only turn the phase, which would add no new strength to choose. The first version of the program gave no clean signal for these, with or without the mass.
 
-**Limits.** The slowing near the mass is put in, so this does not explain why mass has that effect. It shows that the slowing is enough and that bending need not be added. That a sum over paths gives lensing is known physics ([review](https://arxiv.org/pdf/1606.00458)). New here is that the model's own delays give it. Paths only go forward, nodes are arranged in columns by label, and there are two label directions, not three. The every-link runs were done at one resolution only.
+**Limits.** The slowing near the mass is put in, so this does not explain why mass has that effect. It shows that the slowing is enough and that bending need not be added. That a sum over paths gives lensing is known physics ([review](https://arxiv.org/pdf/1606.00458)). New here is that the model's own delays give it. Paths only go forward, nodes are arranged in columns by label, and there are two label directions, not three. The every-link runs cover 100 to 400 columns and are still changing with size.
 
 ## What has to be assumed
 
@@ -188,7 +201,7 @@ So the rule "only near nodes link" can be replaced by "every path counts", if re
 2. Linked nodes share a clock origin, up to the phase.
 3. The phase moves at the speed of light.
 4. v² = 2GM/r around a mass.
-5. Links are short compared with the distance over which the circle turns, or every link counts and relaying is strong.
+5. Links are short compared with the distance over which the circle turns, or every link counts and relays are strong enough for the number of nodes.
 6. Circles from different masses do not stay in step.
 
 The rate ω is a new quantity, but no result depends on its value as long as 5 holds.
@@ -197,7 +210,7 @@ The rate ω is a new quantity, but no result depends on its value as long as 5 h
 
 - **Why v² = 2GM/r.** This is the main gap. An ordinary wave spreading from a source has an amplitude that falls as 1/r, so v² would fall as 1/r². That is wrong. The quantity that must spread evenly through the network is v² itself. A spreading rule on links with no loss gives roughly 1/r for evenly spread nodes. It fails so far for clumped nodes, and the rule in the merged [metric test](../../experiments/results/2027-01-01/emergent-metric-bathtub-results.md) loses strength at poorly linked nodes.
 - **Why only near nodes link.** This is assumed in the definition above. The lensing test shows that it can be replaced by strong relays. A link comes before space, so a link is neither flat nor curved. It has one delay, set by the two states at its ends. Flat or curved describes the space that best fits many delays. If very different states link directly, their delays leave out almost all of the circling, and the space that best fits them is close to flat. These delays are also shorter than the relayed ones, and distance uses the earliest echo, so a few such links would hide the curvature. The hard case is light from a star that is delayed by the Sun. A direct link between star and telescope depends only on their two states, so nothing in it responds to the Sun. Either the light is relayed through other nodes, or the delay rule must involve more than the two ends.
-- **How strong a relay is.** With every path added, lensing appears only if relaying is about as strong as passing by or stronger (see the lensing test). An earlier test with one row of nodes and no cancellation (B-TEST-004-21) found the same trend: 99% of the GR-size delay at strength 1, 7% at 0.01. Nothing in the canonical Lean fixes this strength. The brightness of images depends on the same missing rule. Distance would have to be defined by the total arrival and not by the earliest echo, which changes `EmergentSpace.echo`.
+- **How strong a relay is.** With every path added, lensing appears only if relays are strong enough, and the strength needed falls as nodes are added (see the lensing test). An earlier test with one row of nodes and no cancellation (B-TEST-004-21) found the same trend: 99% of the GR-size delay at strength 1, 7% at 0.01. Nothing in the canonical Lean fixes this strength. The brightness of images depends on the same missing rule. Distance would have to be defined by the total arrival and not by the earliest echo, which changes `EmergentSpace.echo`.
 - **Why three labels.** Option C allows nine directions. Nothing here explains why nodes spread out along three and circle in the others.
 - **Full GR.** The one-mass case is exact. The two-mass case is tested only in weak fields. Moving masses, spinning masses and gravitational waves are not covered. The step above has a form known in GR as Kerr-Schild, for which the equations become linear in v² when there is a single suitable light direction ([source](https://ar5iv.arxiv.org/html/gr-qc/0203101)). That suggests a spreading rule on v² is the right kind of rule for one mass. It is not a proof for many.
 - **Direction of the phase.** Inward and outward phases give the same echoes. What picks one is open.
