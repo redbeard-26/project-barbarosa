@@ -67,3 +67,10 @@ Full scripts not independently rerun this cycle. [Formal linkage and counterexam
 - [Module 21 bridge](module21_lean_bridge_test.py): B-TEST-006-24/B-TEST-003-16 Q21/Q12, source 500 trials and rational factors; conditional CP scalar and integer spinor identities.
 
 [Independent audit](../research/notes/2027-01-01-round14-round15-formalization.md); full suites not independently rerun, BOM/LF normalized from Docs.
+
+## Round 16–17 bridge scripts
+
+- [Module 22 bridge](module22_lean_bridge_test.py), 4959 bytes; B-TEST-006-25/26, Q19/Q20/Q14; source reports 500 trials and rational arithmetic plus fixed-phase mass check.
+- [Module 23 bridge](module23_lean_bridge_test.py), 3817 bytes; source reports 500 trials. Tests signed amplitudes, not mass-derived positive roots for general p and phase.
+
+[Independent controls](../research/notes/2027-01-01-round16-round17-formalization.md); source scripts not rerun, exact and numerical checks independently evaluated.

@@ -98,3 +98,11 @@ Update this map when declarations or dependencies change. Existing historical ma
 - Q12 B-TEST-003-16: `ProjectBarbarosa.Module21.sl2_neg_id_double_cover`, `spinor_eps_antisym_pauli_and_sl2`, `exchange_symmetry_fermion_vs_boson`; anchor `Herm2.pureLink`. Integer sign control does not supply continuous rotation/topology or spin-statistics.
 
 [Exact controls](../research/notes/2027-01-01-round14-round15-formalization.md). Canonical unchanged.
+
+## Round 16–17 proposed extensions and evaluations
+
+- Q19/Q15 B-TEST-006-26: `ProjectBarbarosa.Module22.circulant_shift_order_three`, `ProjectBarbarosa.Module23.ColorFamilyState`, `color_family_commute`, `composite_actions_order_three`; missing simultaneous continuous gauge/family representations in canonical Lean. Discrete C3 invariance is not SU(3) invariance.
+- Q20 B-TEST-006-25: `ProjectBarbarosa.Module23.koide_denom_sum_six`, `koide_numer_sum_sq`, `generalizedKoideQ`, `v16_koide_Q_strict_ordering` and Module22 exact ledger. Signed amplitude identity is valid conditionally, not a universal physical positive-root mass sum rule. Missing canonical mass operator, absolute value/powers and phase selection.
+- Q14: Module22 `v16_c_parity_neutrality` conditional integer symmetry, not derivation of physical parity.
+
+[Audit and counterexamples](../research/notes/2027-01-01-round16-round17-formalization.md). Canonical unchanged; draft coverage of all questions is not kernel verification.
