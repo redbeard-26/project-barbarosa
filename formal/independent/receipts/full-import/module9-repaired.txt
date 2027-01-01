@@ -1,0 +1,32 @@
+fixed.lean:363:5: warning: unused variable `h_pos`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'Oct.normSq_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Oct.clock_origin_superselection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'unique_two_channel_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'higher_channel_triangle_jams' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.round_trip_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.basis_free_null_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.clock_quotient_is_3D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Herm2.emergent_3D_radar_pythagorean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'positivity_boundary_pins_GR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'local_hidden_variable_chsh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'axiom3_positivity_tsirelson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pr_box_violates_axiom3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'spinor_singlet_saturates_tsirelson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'entangled_marginal_no_signaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'projective_measurement_no_signaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lieb_robinson_cone_suppression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'compass_invariance_pins_born_exponent_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'compass_rotation_preserves_pureLink_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'conserved_single_quantum_antibunching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'watch_zero_decoherence_and_eraser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'born_maverick_chebyshev_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+fixed.lean:814:49: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+fixed.lean:814:49: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'Module9.pureLink_phase_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.triangle_holonomy_gauge_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.lorentz_sign_rule_and_neutral_immunity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.uniform_vacuum_offset_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Module9.adjugate_flrw_redshift_law' depends on axioms: [propext, Classical.choice, Quot.sound]

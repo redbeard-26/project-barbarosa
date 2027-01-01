@@ -5,7 +5,7 @@ These are proposals/evidence relative to the [canonical Lean reference](../../fo
 ## B-TEST-003-12: Module 9 (Q05, Q06, Q13), proposed Lean extension
 
 Artifacts:
-- [Module 9 draft](../../formal/proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean), source document “Module9_GaugeHolonomyAndCosmology.lean”, modified 2027-01-01T00:27:41.645Z. Code section preserved, normalizing BOM/line endings; **not kernel checked**. It must be joined with the compatible canonical source, then built with the exact pinned toolchain and axiom/dependency audit.
+- [Module 9 draft](../../formal/proposals/2027-01-01/Module9_GaugeHolonomyAndCosmology.lean), source document “Module9_GaugeHolonomyAndCosmology.lean”, modified 2027-01-01T00:27:41.645Z. Code section preserved, normalizing BOM/line endings; not kernel checked at import. A later check passed four of five theorems and repaired the fifth ([receipts](../../formal/independent/receipts/full-import/README.md)). It must be joined with the compatible canonical source, then built with the exact pinned toolchain and axiom/dependency audit.
 - [Python bridge](../../experiments/module9_lean_bridge_test.py), source modified 2027-01-01T00:27:39.710Z, 4,257 bytes, unchanged. Source Round 3 progress log modified 2027-01-01T00:28:15.252Z reports 500 trials per gate and errors 3.553e-15 (9A), 1.650e-11 (9B), ≤8.882e-16 (9C), 1.936e-16 relative to offset (9D), and 3.553e-15 / 1.421e-14 (9E). Reviewed source; full Python rerun unavailable on attached machine (no working Python interpreter). Numeric trial results are not theorem checks.
 
 | Proposed declarations | Canonical anchor | Scope and remaining gap |
