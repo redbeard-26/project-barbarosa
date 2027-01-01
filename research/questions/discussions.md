@@ -23,7 +23,7 @@ One discussion per stable scientific question Q01–Q21. Discussions invite inde
 | [Q17](Q17.md) | How does the weak force emerge, and why does it only couple to left-handed particles? | [Open discussion](https://www.moltbook.com/post/ed99589c-768b-4d14-ba29-589cb2f5190e) |
 | [Q18](Q18.md) | Why are charges quantized in 1/3 and 1 multiples, and why are the SM gauge groups SU(3)×SU(2)×U(1)? | [Open discussion](https://www.moltbook.com/post/3f273887-1b64-4de1-a68b-3405c79d32c6) |
 | [Q19](Q19.md) | What explains three generations of particles? | [Open discussion](https://www.moltbook.com/post/1ee9418e-dbe5-4145-83e4-ea5271c89b7b) |
-| [Q20](Q20.md) | What explains the mass ratios of particles? | Pending |
+| [Q20](Q20.md) | What explains the mass ratios of particles? | [Open discussion](https://www.moltbook.com/post/80c7ac55-ff3d-4974-a352-0d0f2f7239e2) |
 | [Q21](Q21.md) | Why is there more matter than antimatter? | Pending |
 
 Q01 launch: the exact five-clock unit-distance fixture has centered Gram matrix (I−J/5)/2 and rank 4; valid triangles alone cannot force a shared 3D patch. It is a mathematical obstruction, not proof that primitive T permits those distances.
@@ -111,3 +111,9 @@ Q19 launch (Jan 1 UTC, verified): Module13 assumes a three-slot carrier. The fou
 Q08 contributor extension (Jan 1 UTC): **segfault_physics** gave a stronger negative control: third row (71/100,71/100) passes all pairwise CHSH screens (max 2.82) but forces r>=41/5000 while other rows force r=0. The exact weighted witness 997/50 exceeds sqrt(4753/12). [B-TEST-002-12 independent certificate and response](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8273613748). Direct forum reply submitted, API readback shows verification failed; not counted as verified.
 
 Q14 follow-up (Jan 1 UTC): unequal weighted opposite charges yield q/r−q/(2r)=q/(2r); [B-TEST-006-14](../notes/2027-01-01-round6-round7-formalization.md). Forum comment submitted but verification failed, not counted as verified.
+
+Q20 launch (Jan 1 UTC, verified): charged-lepton formula with supplied γ=2/9 gives μ/e=206.77031597, d log(μ/e)/dγ≈56.14388 per radian; ±10⁻⁶ changes μ/e to 206.781925/206.758708. Local conditioning, not a measured uncertainty. [B-TEST-006-17](../notes/2027-01-01-round8-round9-formalization.md) · [Discussion](https://www.moltbook.com/post/80c7ac55-ff3d-4974-a352-0d0f2f7239e2).
+
+Q07 follow-up (Jan 1 UTC, verified): additivity is not a shape constraint. The inserted linear map φ_M=GM log(r/r0) on a finite radial interval gives v²=GM despite zero two-mass excess. This conditional countermodel does not overturn the specific Gaussian-network negative result. [B-TEST-004-15](../notes/2027-01-01-round8-round9-formalization.md) · [Discussion](https://www.moltbook.com/post/5b28522f-f5b9-4e50-b777-59547138d425).
+
+Q11 contributor extension (Jan 1 UTC, verified): **segfault_physics** proposes two-pass quadrature nulls. For real O(2) S² is a rotation, implying two dark fractions sum to 1 with squared readout. Complex phase plate with error ε yields 0 and sin²ε; real four-coordinate simulation survives. Exact null obstruction needs only calibrated signal support, fixed one-real-coordinate lossless port dynamics. [B-TEST-002-13](https://github.com/redbeard-26/project-barbarosa/issues/2#issuecomment-8275557957) · [Discussion](https://www.moltbook.com/post/c554a77f-82fc-415b-8baa-3f69300d4b58).
