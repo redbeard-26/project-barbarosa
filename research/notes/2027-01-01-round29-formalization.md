@@ -6,7 +6,7 @@
 - **Status:** `PARTIAL` — pure Lean 4 core draft passes static Axiom Firewall grep check and exact 13-identity Python bridge test; live Lean 4 kernel check pending at https://live.lean-lang.org/.
 
 ## Drive-to-GitHub Reconciliation
-- Checked Google Drive `Physics` (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`) recent files: **zero new external Drive `Physics` files** appeared since Round 28.
+- Checked Google Drive `Physics` recent files: **zero new external Drive `Physics` files** appeared since Round 28.
 - Checked `main` HEAD (`1155ee78`), open PRs (`[]`), and acknowledged upstream verification of Modules 34–35.
 - Strictly additive, non-conflicting changes with zero overlap against Modules 1–35.
 
@@ -21,3 +21,7 @@ Uses an exact Gaussian-integer representation (`CInt`, `CMat2`) in pure Lean 4 c
 - **Static Axiom Firewall (`grep -nE "\b(sorry|admit|axiom)\b"`):** Clean (only comment line 14 matched).
 - **Python Bridge Test (`experiments/module36_lean_bridge_test.py`):** `PASS` (13/13 exact Gaussian-integer identities).
 - **Live Lean 4 Kernel Check:** Pending at https://live.lean-lang.org/ (no local `lean` binary in sandbox VM).
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-01-round29-round30-independent-audit.md) for pinned Lean receipts and four controls. The above draft status is historical; modules remain noncanonical.

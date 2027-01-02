@@ -190,3 +190,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-002-18 Q11/Q12/Q13/Q18: repaired `Module35.lagrange_identity_2d`, `cauchy_schwarz_2d`, `wintner_wielandt_2x2_nogo`; canonical `compass_invariance_pins_born_exponent_two`, `Herm2.pureLink`, `Oct.expJ`. `Round27Round28Controls.truncated_commutator` shows finite state-restricted vs universal commutator; physical operators/variances and gauge dynamics still missing.
 
 [Audit and receipts](../research/notes/2027-01-01-round27-round28-independent-audit.md). Canonical unchanged.
+
+## Round 29–30 independent checks
+
+- B-TEST-003-22 Q11/Q12: `Module36.pauli_comm_xy`, `pauli_casimir_spin_half`; canonical `Herm2.pureLink`, `compass_rotation_preserves_pureLink_trace`, `compass_invariance_pins_born_exponent_two`. `Round29Round30Controls.doubled_spin_generators_change_square_sum` separates normalization from anticommutation; full real Lie algebra, operational exchange and spin selection missing.
+- B-TEST-003-23 Q03/Q12/Q17/Q18: repaired `Module37.gamma0_sq`, `gamma_anticomm_01`, `gamma5_anticomm_all`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `Oct.clock_shift_decomposition`, `Oct.expJ`. Exact controls `imaginary_spatial_generators_square_positive`, `euclidean_generators_still_anticommute`, `parity_conjugation_flips_chirality` show physical real structure, adjoint and chiral interaction premises needed.
+
+[Audit and receipts](../research/notes/2027-01-01-round29-round30-independent-audit.md). Canonical unchanged.

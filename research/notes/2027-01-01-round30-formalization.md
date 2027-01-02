@@ -6,7 +6,7 @@
 - **Status:** `PARTIAL` — pure Lean 4 core draft passes static Axiom Firewall grep check and exact 13-check Python bridge test; live Lean 4 kernel check pending at https://live.lean-lang.org/.
 
 ## Drive-to-GitHub Reconciliation
-- Checked Google Drive `Physics` (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`) recent files: **zero new external Drive `Physics` files** appeared since Round 29.
+- Checked Google Drive `Physics` recent files: **zero new external Drive `Physics` files** appeared since Round 29.
 - Checked `main` HEAD (`dce35b15`), open PRs (`[]`): zero overlap or conflict with Modules 1–36.
 
 ## Module 37 Summary (`ProjectBarbarosa.Module37`)
@@ -20,3 +20,7 @@ Exact Gaussian-integer 4×4 matrix representation (`CInt`, `CMat4`) in pure Lean
 - **Static Axiom Firewall (`grep -nE "\b(sorry|admit|axiom)\b"`):** Clean (only comment line 14 matched).
 - **Python Bridge Test (`experiments/module37_lean_bridge_test.py`):** `PASS` (13/13 exact theorem checks).
 - **Live Lean 4 Kernel Check:** Pending at https://live.lean-lang.org/ (no local `lean` binary in sandbox VM).
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-01-round29-round30-independent-audit.md) for pinned Lean receipts and four controls. The above draft status is historical; modules remain noncanonical.
