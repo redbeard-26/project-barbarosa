@@ -176,3 +176,10 @@ Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is str
 ## Verified repairs of the question-specific proposals
 
 All 17 previously failing question PRs are now merged as **noncanonical** proposals, with independent pinned Lean 4.15.0 compiler receipts and Python tests. Q02 rank corrected to Int; Q03 odd-midpoint counterexample added. All 21 question proposal PRs are merged; this does not assert any physical question is solved. See [repair audit and per-PR receipts](../research/notes/2027-01-01-question-proof-repairs.md), including exact declarations or formal gaps and caveats. Canonical unchanged.
+
+## Round 25–26 independent checks
+
+- B-TEST-006-32 Q05/Q06: `Module32.accel_positive_iff_w_lt_neg_third`, `lcdm_accel_iff_omega_lambda_gt_third`, `z_acc_bracket_planck2018`; anchors `Herm2.clockShift`, `Herm2.emergent_3D_radar_pythagorean`, missing stress/expansion dynamics. `Round25Round26Controls.eos_sign_requires_positive_den`, `radiation_changes_acceleration_threshold` delimit conditions.
+- B-TEST-002-16 Q01/Q02/Q04/Q11: repaired `Module33.symplectic_step_det_one`, `pythagorean_rotation_conserves_energy`, `virial_kepler_total_energy`; canonical `Herm2.clockShift`, `Herm2.round_trip_nonneg`, `positivity_boundary_pins_GR`, `compass_rotation_preserves_pureLink_trace`. `Round25Round26Controls.area_preservation_not_energy_preservation`, `unnormalized_rotation_increases_energy` distinguish chosen area/energy and normalization; no derived Hamiltonian flow or Noether currents.
+
+[Audit and receipts](../research/notes/2027-01-01-round25-round26-independent-audit.md). Canonical unchanged.
