@@ -80,30 +80,14 @@ def perihelionDen (q : Int) : Int :=
 
 private theorem sq_sub_expand (a b : Int) :
     (a - b) * (a - b) = a * a - 2 * a * b + b * b := by
-  have h1 : (a - b) * (a - b) = a * a - a * b - (b * a - b * b) := by
-    rw [Int.sub_mul, Int.mul_sub, Int.mul_sub]
-  rw [h1]
-  have hcomm : b * a = a * b := Int.mul_comm b a
-  rw [hcomm]
-  have h2 : 2 * a * b = a * b + a * b := by
-    rw [Int.mul_assoc]
-    have : (2 : Int) * (a * b) = (1 + 1) * (a * b) := rfl
-    rw [this, Int.add_mul, Int.one_mul]
-  rw [h2]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 private theorem sq_add_expand (a b : Int) :
     (a + b) * (a + b) = a * a + 2 * a * b + b * b := by
-  have h1 : (a + b) * (a + b) = a * a + a * b + (b * a + b * b) := by
-    rw [Int.add_mul, Int.mul_add, Int.mul_add]
-  rw [h1]
-  have hcomm : b * a = a * b := Int.mul_comm b a
-  rw [hcomm]
-  have h2 : 2 * a * b = a * b + a * b := by
-    rw [Int.mul_assoc]
-    have : (2 : Int) * (a * b) = (1 + 1) * (a * b) := rfl
-    rw [this, Int.add_mul, Int.one_mul]
-  rw [h2]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-! ## 3. Exact PPN β extraction for linear adjugate dressing -/
@@ -112,25 +96,26 @@ private theorem sq_add_expand (a b : Int) :
 theorem g00_lin_exact_expansion (num den : Int) :
     g00LinNum num den = den * den - 2 * num * den + num * num := by
   unfold g00LinNum
-  rw [sq_sub_expand den num]
-  have hcomm : 2 * den * num = 2 * num * den := by
-    rw [Int.mul_assoc, Int.mul_assoc, Int.mul_comm den num]
-  rw [hcomm]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
+  omega
 
 /-- Linear adjugate matches PPN g_00 = 1 - 2u + 2βu² identically iff β = 1/2
     (cleared denominator betaDen = 2, betaNum = 1). -/
 theorem g00_lin_pins_beta_half (num den : Int) :
     g00PpnNum num den 1 2 = 2 * g00LinNum num den := by
-  unfold g00PpnNum
-  rw [g00_lin_exact_expansion num den]
+  unfold g00LinNum g00PpnNum
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-- Exact discrepancy between GR's O(u²) PPN ansatz (β = 1) and linear adjugate:
     (1 - 2u + 2u²) - (1 - u)² = u²  (strictly positive for every nonzero mass num ≠ 0). -/
 theorem g00_gr_minus_lin_eq_u_sq (num den : Int) :
     g00PpnNum num den 1 1 - g00LinNum num den = num * num := by
-  unfold g00PpnNum
-  rw [g00_lin_exact_expansion num den]
+  unfold g00LinNum g00PpnNum
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-- Concrete falsification witness: at u = 1/4 (num = 1, den = 4),
@@ -148,54 +133,8 @@ theorem g00_iso_matches_gr_to_u2 (num den : Int) :
     g00IsoNum num den * (den * den) - g00PpnNum num den 1 1 * g00IsoDen num den =
       -2 * num * num * num * (3 * den + num) := by
   unfold g00IsoNum g00IsoDen g00PpnNum
-  -- Verify in cleared polynomial form by explicit distributivity
-  have lhs_eq :
-      ((2 * den - num) * (2 * den - num)) * (den * den) -
-      (1 * (den * den - 2 * num * den) + 2 * 1 * num * num) *
-      ((2 * den + num) * (2 * den + num)) =
-      (4 * (den * den * den * den) - 4 * (den * den * den * num) +
-        den * den * num * num) -
-      (4 * (den * den * den * den) - 4 * (den * den * den * num) +
-        den * den * num * num +
-        6 * (den * num * num * num) + 2 * (num * num * num * num)) := by
-    have hA : (2 * den - num) * (2 * den - num) =
-        4 * (den * den) - 4 * (den * num) + num * num := by
-      rw [sq_sub_expand (2 * den) num]
-      have s1 : 2 * den * (2 * den) = 4 * (den * den) := by
-        rw [Int.mul_assoc, Int.mul_left_comm den 2 den, ← Int.mul_assoc]
-        rfl
-      have s2 : 2 * (2 * den) * num = 4 * (den * num) := by
-        rw [← Int.mul_assoc, Int.mul_assoc]
-      rw [s1, s2]
-    have hB : (2 * den + num) * (2 * den + num) =
-        4 * (den * den) + 4 * (den * num) + num * num := by
-      rw [sq_add_expand (2 * den) num]
-      have s1 : 2 * den * (2 * den) = 4 * (den * den) := by
-        rw [Int.mul_assoc, Int.mul_left_comm den 2 den, ← Int.mul_assoc]
-        rfl
-      have s2 : 2 * (2 * den) * num = 4 * (den * num) := by
-        rw [← Int.mul_assoc, Int.mul_assoc]
-      rw [s1, s2]
-    rw [hA, hB]
-    have hL : (4 * (den * den) - 4 * (den * num) + num * num) * (den * den) =
-        4 * (den * den * den * den) - 4 * (den * den * den * num) +
-        den * den * num * num := by
-      simp only [Int.add_mul, Int.sub_mul, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
-    have hR : (1 * (den * den - 2 * num * den) + 2 * 1 * num * num) *
-        (4 * (den * den) + 4 * (den * num) + num * num) =
-        4 * (den * den * den * den) - 4 * (den * den * den * num) +
-        den * den * num * num +
-        6 * (den * num * num * num) + 2 * (num * num * num * num) := by
-      simp only [Int.one_mul, Int.mul_one, Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub,
-                 Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
-      omega
-    rw [hL, hR]
-  rw [lhs_eq]
-  have rhs_eq : -2 * num * num * num * (3 * den + num) =
-      -(6 * (den * num * num * num) + 2 * (num * num * num * num)) := by
-    simp only [Int.mul_add, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
-    omega
-  rw [rhs_eq]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-- Concrete check at u = 1/4 (num = 1, den = 4):
@@ -211,29 +150,9 @@ theorem g00_iso_quarter_check :
 theorem g00_iso_minus_lin_exact (num den : Int) :
     g00IsoNum num den * (den * den) - g00LinNum num den * g00IsoDen num den =
       num * num * (4 * den * den - 2 * num * den - num * num) := by
-  unfold g00IsoNum g00IsoDen
-  rw [g00_lin_exact_expansion num den]
-  have hA : (2 * den - num) * (2 * den - num) =
-      4 * (den * den) - 4 * (den * num) + num * num := by
-    rw [sq_sub_expand (2 * den) num]
-    have s1 : 2 * den * (2 * den) = 4 * (den * den) := by
-      rw [Int.mul_assoc, Int.mul_left_comm den 2 den, ← Int.mul_assoc]
-      rfl
-    have s2 : 2 * (2 * den) * num = 4 * (den * num) := by
-      rw [← Int.mul_assoc, Int.mul_assoc]
-    rw [s1, s2]
-  have hB : (2 * den + num) * (2 * den + num) =
-      4 * (den * den) + 4 * (den * num) + num * num := by
-    rw [sq_add_expand (2 * den) num]
-    have s1 : 2 * den * (2 * den) = 4 * (den * den) := by
-      rw [Int.mul_assoc, Int.mul_left_comm den 2 den, ← Int.mul_assoc]
-      rfl
-    have s2 : 2 * (2 * den) * num = 4 * (den * num) := by
-      rw [← Int.mul_assoc, Int.mul_assoc]
-    rw [s1, s2]
-  rw [hA, hB]
-  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub,
-             Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+  unfold g00IsoNum g00IsoDen g00LinNum
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-! ## 6. Perihelion precession factor P(γ, β) = (2 + 2γ - β) / 3 -/
@@ -271,8 +190,8 @@ theorem perihelion_error_from_beta (bN q : Int) :
     The O(u⁰) and O(u¹) terms match dt/dr = 1 + 2u (γ = 1) identically. -/
 theorem null_echo_lin_matches_gamma_one (num den : Int) :
     (den + num) * den - (den + 2 * num) * (den - num) = 2 * (num * num) := by
-  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub,
-             Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-- Isotropic Schwarzschild coordinate speed of light dt/dr = (2 + u)³ / (4(2 - u)):
@@ -282,18 +201,8 @@ theorem null_echo_iso_matches_gamma_one (num den : Int) :
     (2 * den + num) * (2 * den + num) * (2 * den + num) -
       4 * (den + 2 * num) * (2 * den - num) * den =
       14 * (num * num * den) + num * num * num := by
-  have hB : (2 * den + num) * (2 * den + num) =
-      4 * (den * den) + 4 * (den * num) + num * num := by
-    rw [sq_add_expand (2 * den) num]
-    have s1 : 2 * den * (2 * den) = 4 * (den * den) := by
-      rw [Int.mul_assoc, Int.mul_left_comm den 2 den, ← Int.mul_assoc]
-      rfl
-    have s2 : 2 * (2 * den) * num = 4 * (den * num) := by
-      rw [← Int.mul_assoc, Int.mul_assoc]
-    rw [s1, s2]
-  rw [hB]
-  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub,
-             Int.mul_assoc, Int.mul_comm, Int.mul_left_comm]
+  simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm, Int.one_mul, Int.mul_one, Int.neg_mul, Int.mul_neg]
+  simp only [Int.reduceMul, ← Int.mul_assoc]
   omega
 
 /-! ## 8. Monotonic clock slowing with increasing mass (sub-horizon regime) -/
