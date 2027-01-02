@@ -12,7 +12,7 @@ Tests:
      across N_g in 1..6, N_H in 1..4, including exact SM (28/79) and
      Barbarosa 2-Higgs bidoublet (8/23), difference 12/1817, and washout (B=0 when B-L=0).
   4. Quantitative SM CKM Jarlskog–Shaposhnikov test (NEGATIVE / FALSIFIED result
-     reported honestly): verifies |delta_CP^SM| using the Trine-Transport v3 CKM
+     reported as a proxy comparison): verifies |delta_CP^SM| using the Trine-Transport v3 CKM
      matrix & PDG/M_Z quark masses at T_EW = 100 GeV vs observed eta_B = 6.10e-10.
 
 NOTE: Validates algebraic identities numerically and with exact fractions.Fraction.
@@ -127,7 +127,7 @@ def test_sm_ckm_jarlskog_deficit() -> dict:
     """
     Quantitative check of SM CKM-only electroweak baryogenesis using the
     Trine-Transport v3 CKM Jarlskog invariant J_CKM and running quark masses at M_Z.
-    Reports the NEGATIVE (falsified) result honestly.
+    Reports the numerical proxy deficit, not a bound on physical baryon yield.
     """
     s12, s23, s13 = 0.225239, 0.0418825, 0.00367573
     delta_deg = 65.913
@@ -159,11 +159,11 @@ def test_sm_ckm_jarlskog_deficit() -> dict:
     doc_ratio = doc_delta_cp_sm / eta_b_obs
     doc_orders_short = -math.log10(doc_ratio)
 
-    # Negative result: SM CKM fails by > 10 orders of magnitude (both computed and Round 2 doc)
+    # Negative result: SM CKM proxy is > 10 orders of magnitude below observed asymmetry (both computed and Round 2 doc)
     assert ratio_to_obs < 1e-10
     assert doc_ratio < 1e-11
     return {
-        "status": "NEGATIVE_RESULT_CONFIRMED (CKM-only falsified)",
+        "status": "PROXY_DEFICIT_CONFIRMED (not a yield bound)",
         "J_CKM": j_ckm,
         "delta_CP_SM_computed": delta_cp_sm,
         "ratio_to_eta_B": ratio_to_obs,
@@ -197,7 +197,7 @@ def main() -> None:
         f"    Round 2 Q21 doc benchmark = {r_c['round2_doc_delta_CP_SM']:.3e} "
         f"({r_c['round2_doc_orders_short']:.1f} orders below eta_B)"
     )
-    print("ALL Q21 BRIDGE CHECKS COMPLETED (algebraic PASS; CKM-only FALSIFIED as expected).")
+    print("ALL Q21 BRIDGE CHECKS COMPLETED (algebraic PASS; CKM proxy deficit as expected).")
 
 
 if __name__ == "__main__":

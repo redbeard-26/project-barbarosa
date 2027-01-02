@@ -4,7 +4,7 @@
 
   Title: Sakharov Necessary Gate, Sphaleron B+L/B-L Topology,
          Exact Harvey–Turner (1990) Chemical-Equilibrium Derivation of
-         B = (28/79)(B-L) and B = (8/23)(B-L), and SM CKM Deficit Bound
+         B = (28/79)(B-L) and B = (8/23)(B-L), and SM CKM Proxy Deficit Comparison
 
   Advances: Q21 (Why is there more matter than antimatter?)
   Extends (without modifying):
@@ -12,8 +12,7 @@
     - Module24_CKMTrineUnitarityAndJarlskogCore.lean (Part 24B)
 
   Status: DRAFT — Pure Lean 4 core (zero Mathlib imports).
-          Pending live Lean 4 kernel check at https://live.lean-lang.org/
-          (no local `lean` / `lake` / `elan` binary installed in sandbox VM).
+          Repaired proofs; independent pinned Lean check recorded separately.
 
   Axiom Firewall discipline:
     - Zero `sorry`, zero `admit`, zero custom `axiom` declarations.
@@ -86,16 +85,16 @@ def sphaleronStep (nG k : Int) (s : BLState) : BLState :=
 /-- Exact conservation of `B - L` under any number of sphaleron transitions. -/
 theorem sphaleron_conserves_B_minus_L (nG k : Int) (s : BLState) :
     (sphaleronStep nG k s).B - (sphaleronStep nG k s).L = s.B - s.L := by
-  unfold sphaleronStep
+  simp only [sphaleronStep]
   omega
 
 /-- Exact violation of `B + L` by `2 * k * nG` under `k` sphaleron transitions. -/
 theorem sphaleron_violates_B_plus_L (nG k : Int) (s : BLState) :
     (sphaleronStep nG k s).B + (sphaleronStep nG k s).L = s.B + s.L + 2 * k * nG := by
-  unfold sphaleronStep
+  simp only [sphaleronStep]
   have h : 2 * k * nG = k * nG + k * nG := by
-    rw [Int.add_mul]
-    simp [Int.two_mul]
+    rw [Int.mul_assoc]
+    omega
   omega
 
 /-- Sterile Majorana transition `ν_R^c ν_R^c` (`ΔB = 0`, `ΔL = -2`) shifts `B - L` by `+2`. -/
@@ -104,7 +103,7 @@ def majoranaStep (s : BLState) : BLState :=
 
 theorem majorana_violates_B_minus_L (s : BLState) :
     (majoranaStep s).B - (majoranaStep s).L = (s.B - s.L) + 2 := by
-  unfold majoranaStep
+  simp only [majoranaStep]
   omega
 
 /-! ## Part C: Exact Harvey–Turner (1990) Chemical-Equilibrium Derivation -/
@@ -183,9 +182,10 @@ theorem harvey_turner_exact_ratio (nG nH : Int) (c : ChemPotentials)
     unfold leptonNum
     have hL : 2 * c.muL + c.muE = -9 * c.muQ - c.muH := by omega
     rw [hL]
-    simp [Int.mul_add, Int.mul_sub, Int.mul_neg, Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+    rw [Int.mul_comm 4 nG, Int.mul_assoc, ← Int.mul_sub]
+    congr 1
     omega
-  rw [hB, hBL]
+  rw [hBL, hB]
   have hstep : (2 * nG + nH) * c.muH = -(4 * nG * c.muQ) := by omega
   have hdiff :
       (22 * nG + 13 * nH) * (4 * nG * c.muQ) -
@@ -193,6 +193,9 @@ theorem harvey_turner_exact_ratio (nG nH : Int) (c : ChemPotentials)
       -(4 * nG * ((2 * nG + nH) * c.muH + 4 * nG * c.muQ)) := by
     simp [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_neg,
           Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+    have hcoef : nG * (nG * (c.muQ * 16)) + nG * (nG * (c.muQ * 88)) = nG * (nG * (c.muQ * 104)) := by
+      rw [← Int.mul_add, ← Int.mul_add, ← Int.mul_add]
+      rfl
     omega
   have hzero : (2 * nG + nH) * c.muH + 4 * nG * c.muQ = 0 := by omega
   rw [hzero] at hdiff
@@ -235,7 +238,7 @@ theorem c_sph_sm_minus_2higgs :
 
 /-! ## Part D: Quantitative SM CKM Jarlskog–Shaposhnikov Deficit Bound -/
 
-/-- Exact integer check confirming the reported SM CKM thermal CP figure of merit
+/-- Exact integer comparison of the reported SM CKM thermal CP proxy (not a bound on baryon yield)
     `|δ_CP^SM| = 2.058 × 10⁻²¹` falls > 11 orders of magnitude below `η_B = 6.100 × 10⁻¹⁰`.
     Scaling both sides by `10^24`:
       - `|δ_CP^SM| * 10^24 = 2058`
