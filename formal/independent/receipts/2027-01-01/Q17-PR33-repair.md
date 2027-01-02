@@ -1,0 +1,5 @@
+# Q17 independent proof repair — PR #33
+
+2027-01-01. Original PR head `e8a31c0892cfcf69441065d128c0d611c0131c11`; repaired Lean blob `36f6ebe094b613869719792b7356a5713b054751`. Canonical reference `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`: B-TEST-006-29; neutral-block counterexample; no canonical scalar representation/gauge dynamics. Relationship: conditional proposal proof repair; canonical model unchanged. The theorem statements are unchanged.
+
+Reproduced with official Lean 4.15.0 (11651562caae); command `lean formal/proposals/2027-01-01/Q17_WeakForceGap.lean`, exit 0, no sorryAx, only standard Lean axioms (or none). Python companion `python3 experiments/q17_lean_bridge_test.py`, exit 0. 19 audited declarations; 500/500 each custodial iff, doublet rho, projector, weak decoupling and Dirac mixing checks. Proof fix: normalize Int multiplication associativity. Cross-multiplication includes degenerate zero-denominator cases; physical rho requires admissible VEV and nonzero denominator; chirality is built into the representation.
