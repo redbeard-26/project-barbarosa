@@ -13,7 +13,7 @@
   discrete [colorShift, familyShift] = 0, 3x3 trine matrix), but do NOT prove
   an exclusion lemma ruling out N_gen = 1, 2, 4, 5, ... under explicit axioms.
   This proposal proves:
-    (1) Under a faithful transitive C3 orbit (N | 3) AND non-vanishing CKM/PMNS
+    (1) Under a transitive C3 orbit (N | 3) AND non-vanishing Dirac-type CKM/PMNS
         CP violation (n_CP(N) >= 1), N_gen = 3 is uniquely forced and every
         N_gen ≠ 3 (including 2 and 4) is excluded.
     (2) Under minimal single-phase CP violation (n_CP(N) = 1), N_gen = 3 is
@@ -31,7 +31,7 @@
   Axiom Firewall Status:
   - DRAFT (pure Lean 4 core; zero Mathlib imports)
   - Zero `sorry`, zero `admit`, zero custom `axiom` declarations
-  - Pending live Lean 4 kernel check (no local `lean` binary in sandbox VM)
+  - Repaired proofs; independent pinned Lean check recorded separately.
   - Verify via https://live.lean-lang.org/
 -/
 
@@ -42,7 +42,7 @@ namespace ProjectBarbarosa.Proposals.Q19
     n_CP(N) = (N - 1)(N - 2) / 2
 -/
 
-/-- Number of independent physical CP-violating phases in an N x N unitary mixing matrix. -/
+/-- Number of physical Dirac-type CP phase parameters for N generations after allowed rephasings; does not assert a nonzero phase or exclude additional Majorana phases. -/
 def cpPhaseCount (n : Nat) : Nat :=
   ((n - 1) * (n - 2)) / 2
 
@@ -104,12 +104,12 @@ theorem cp_phase_unique_iff_eq_three (n : Nat) :
   Part 2 — Exact Exclusion Lemma for N_gen ≠ 3
 -/
 
-/-- Main exclusion theorem: any generation count N dividing 3 (faithful transitive
+/-- Main exclusion theorem: any generation count N dividing 3 (transitive
     C3 triality orbit) with at least one physical CP-violating phase must equal 3. -/
 theorem nGen_eq_three_of_c3_and_cp (n : Nat) (hc3 : n ∣ 3) (hcp : cpPhaseCount n ≥ 1) :
     n = 3 := by
   have hge3 : n ≥ 3 := (cp_phase_positive_iff_ge_three n).mp hcp
-  have hle3 : n ≤ 3 := Nat.le_of_dvd (by decide) hc3
+  have hle3 : n ≤ 3 := Nat.le_of_dvd (by decide : 0 < 3) hc3
   omega
 
 /-- Explicit contrapositive exclusion lemma for any N ≠ 3. -/
@@ -161,19 +161,28 @@ def c3Next (i : Fin 3) : Fin 3 :=
 /-- Order-3, fixed-point-free, 2-cycle-free, and transitive orbit on Fin 3. -/
 theorem c3_fin3_order_three (i : Fin 3) :
     c3Next (c3Next (c3Next i)) = i := by
-  decide
+  apply Fin.ext
+  simp only [c3Next]
+  omega
 
 theorem c3_fin3_fixed_point_free (i : Fin 3) :
     c3Next i ≠ i := by
-  decide
+  intro h
+  have hv := congrArg Fin.val h
+  simp only [c3Next] at hv
+  omega
 
 theorem c3_fin3_no_two_cycle (i : Fin 3) :
     c3Next (c3Next i) ≠ i := by
-  decide
+  intro h
+  have hv := congrArg Fin.val h
+  simp only [c3Next] at hv
+  omega
 
 theorem c3_fin3_transitive (i j : Fin 3) :
     i = j ∨ c3Next i = j ∨ c3Next (c3Next i) = j := by
-  decide
+  simp only [Fin.ext_iff, c3Next]
+  omega
 
 /-!
   Part 5 — Hermitian Matrix Dimension Check for Albert Algebra J_3(O)
@@ -209,7 +218,7 @@ theorem albert_dim_27_iff_n_eq_three (n : Nat) :
         exact Nat.mul_le_mul h1 h2
       have hdiv : (k + 4) * (k + 3) / 2 ≥ 6 := by omega
       have hterm : ((k + 4) * (k + 3) / 2) * 8 ≥ 48 := by
-        exact Nat.mul_le_mul hdiv (by decide)
+        exact Nat.mul_le_mul hdiv (Nat.le_refl 8)
       have : hermitianDim (k + 4) 8 = (k + 4) + ((k + 4) * (k + 3) / 2) * 8 := rfl
       omega
     · intro h; omega
