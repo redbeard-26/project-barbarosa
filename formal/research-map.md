@@ -211,3 +211,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-003-26 Q03/Q12/Q17/Q18/Q21: `Module40.cpt_invol`, `minkowski_inv_CPT`, `o13_four_components_distinct`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `Oct.clockConjugate`. `Round33Round34Controls.sign_flips_do_not_select_signature`, `charge_sign_flip_not_dynamical_symmetry`, `rational_boost_on_time_axis` delimit kinematics; physical CPT and group topology/dynamics missing.
 
 [Audit and receipts](../research/notes/2027-01-02-round33-round34-independent-audit.md). Canonical unchanged.
+
+## Round 35–36 independent checks
+
+- B-TEST-003-27 Q01/Q02/Q04/Q12: repaired `Module41.so3_comm_xy`, `so3_casimir_spin_one`, `so3_norm_preserved_z`; canonical `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`, `compass_rotation_preserves_pureLink_trace`. `Round35Round36Controls.explicit_rotation_step_increases_norm`: orthogonal derivative does not imply exact discrete conservation; action and physical dynamics missing.
+- B-TEST-003-28 Q03/Q04/Q06: `Module42.horizon_lapse_zero`, `redshift_strict_mono`, `characteristic_radii_strict_order`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `positivity_boundary_pins_GR`. `Round35Round36Controls.lapse_cross_product_requires_positive_product`, `regular_metric_block_det`, `regular_block_both_sides` distinguish domain assumptions and coordinate lapse from physical metric signature.
+
+[Audit and receipts](../research/notes/2027-01-02-round35-round36-independent-audit.md). Canonical unchanged.
