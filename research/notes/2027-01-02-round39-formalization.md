@@ -11,7 +11,7 @@
 
 - Upstream commit `b9b8abcb` (`2027-01-02T12:58:56Z`) verified Modules 43–44 (causal diamonds and Bondi boosts) and added measure and normalization controls.
 - Open PRs on `redbeard-26/project-barbarosa` at round start: none (`[]`).
-- Google Drive `Physics` folder (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`): **0 new external files** uploaded since Round 38. No overlapping or conflicting drafts required holding.
+- Google Drive `Physics` folder: **0 new external files** uploaded since Round 38. No overlapping or conflicting drafts required holding.
 
 ## 2. Module 45 Summary (`ProjectBarbarosa.Module45`)
 
@@ -43,3 +43,5 @@ File: `formal/proposals/2027-01-02/Module45_ProperTimeTwinInequalityAndDopplerCo
 
 - Module 45 establishes the squared/cleared-denominator reverse triangle inequality (twin-paradox defect) and Doppler blueshift/redshift sign criterion in pure 1+1D `Int` null coordinates.
 - Extension to $(3+1)$D Minkowski vectors, real-valued square-root proper time, and curved-spacetime geodesic deviation remains open for subsequent rounds.
+
+**Independent follow-up:** [Round 39–40 audit](2027-01-02-round39-round40-independent-audit.md) supersedes the pending checks and archives the exact CFS bridge script.

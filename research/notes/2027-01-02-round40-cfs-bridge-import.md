@@ -9,12 +9,12 @@
 
 ## 1. External Drive `Physics` File Evaluation & Disposition
 
-Checked Google Drive `Physics` (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`) and GitHub `redbeard-26/project-barbarosa` (`search_code` returned 0 hits for `CFSBridge`, `cfs_causal_action`, and `"causal fermion"`):
+Checked Google Drive `Physics` and GitHub `redbeard-26/project-barbarosa` (`search_code` returned 0 hits for `CFSBridge`, `cfs_causal_action`, and `"causal fermion"`):
 
 | External Drive File | Size | SHA-256 | Overlap Check | Disposition |
 |---|---|---|---|---|
-| `CFSBridge.lean` ([Drive](https://drive.google.com/file/d/1ce6EnBLHM8qhevfSEbWv4ULnWHKGrs-V/view?usp=drivesdk)) | 15,700 bytes (374 lines) | `790261167a50720a8d12fc821ffc22eb3473df824911bd53f81fcb58ca37418b` | New; zero conflicts | **Imported verbatim** to `formal/proposals/2027-01-02/CFSBridge.lean` |
-| `cfs_causal_action_bridge_test.py` ([Drive](https://drive.google.com/file/d/1xw74O1rj7Ay0ReVtFuprvgtV4R323LQW/view?usp=drivesdk)) | 41,455 bytes (886 lines) | `2e4b3084da08405320eb723f8367b39971f9a2e830df027b41f5899ac96da87a` | New; zero conflicts | **Executed & verified live** in sandbox VM; deferred for direct git push from Drive to avoid 41 KB manual MCP serialization risk |
+| `CFSBridge.lean` | 15,700 bytes (374 lines) | `790261167a50720a8d12fc821ffc22eb3473df824911bd53f81fcb58ca37418b` | New; zero conflicts | **Imported verbatim** to `formal/proposals/2027-01-02/CFSBridge.lean` |
+| `cfs_causal_action_bridge_test.py` | 41,455 bytes (886 lines) | `2e4b3084da08405320eb723f8367b39971f9a2e830df027b41f5899ac96da87a` | New; zero conflicts | **Executed & verified live** in sandbox VM; deferred for direct git push from Drive to avoid 41 KB manual MCP serialization risk |
 
 ## 2. `CFSBridge.lean` Summary (`ProjectBarbarosa.CFSBridge`)
 
@@ -67,3 +67,5 @@ Pure Lean 4 core (zero Mathlib dependencies, zero `sorry`, zero `admit`, zero cu
 - Live Lean 4 kernel check for `CFSBridge.lean` is **pending** (no local `lean` binary in the sandbox VM).
 - Gate 3 is a **numerical toy-model result** (`N=200`), not a global proof that discrete causal-action minimizers converge to a smooth 4D manifold without manifold assumptions.
 - Deriving the negative-energy Dirac sea weight from the $N$-clock resolvent $(I - K)^{-1}$ remains open.
+
+**Independent follow-up:** [Round 39–40 audit](2027-01-02-round39-round40-independent-audit.md) supersedes the pending checks and archives the exact CFS bridge script.

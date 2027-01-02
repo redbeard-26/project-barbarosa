@@ -92,3 +92,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 21–22 independent verification
 
 [Module28 repaired](repaired/2027-01-01/Module28_ManifoldWindowBathtubAndWLSBoundsCore.lean), [Module29 repaired](repaired/2027-01-01/Module29_HorizonAreaLawAndLandauerCore.lean) and [three controls](independent/Round21Round22Controls.lean) pass Lean 4.15.0 with standard-only axiom reports. The originals failed and remain archived; both original Python bridges reran successfully. [Independent receipt and interpretation limits](../research/notes/2027-01-01-round21-round22-independent-audit.md). These are conditional outside-model artifacts; not promoted.
+
+## Round 39–40 proposals and controls
+
+[Module45 repaired](repaired/2027-01-02/Module45_ProperTimeTwinInequalityAndDopplerCore.lean) and [CFSBridge repaired](repaired/2027-01-02/CFSBridge.lean) pass independent Lean 4.15.0 checks; [audit and numerical controls](../research/notes/2027-01-02-round39-round40-independent-audit.md) document 26 audited declarations and conditional limitations, including CFS scalar-kernel and action/gradient counterexamples. Not canonical.
