@@ -41,6 +41,25 @@
 
 namespace ProjectBarbarosa.Q08Gap
 
+private theorem sq_nonneg (x : Int) : 0 ≤ x*x := by
+  by_cases h : 0 ≤ x
+  · exact Int.mul_nonneg h h
+  · have hn : 0 ≤ -x := by omega
+    simpa only [Int.neg_mul_neg] using Int.mul_nonneg hn hn
+
+private theorem nonneg_of_pos_mul (x y : Int) (hx : 0 < x) (h : 0 ≤ x*y) : 0 ≤ y := by
+  by_cases hn : 0 ≤ y
+  · exact hn
+  · have hy : y < 0 := by omega
+    have hneg : x*y < x*0 := Int.mul_lt_mul_of_pos_left hy hx
+    simp at hneg
+    omega
+
+private theorem pull2 (x y : Int) : x*(2*y) = 2*(x*y) := by ac_rfl
+private theorem pull4 (x y : Int) : x*(4*y) = 4*(x*y) := by ac_rfl
+private theorem pull8 (x y : Int) : x*(8*y) = 8*(x*y) := by ac_rfl
+
+
 /-! ## Part A: General 4-Mode Unit-Diagonal Gram Matrix & Exact Tsirelson Bound -/
 
 /-- A general 4-mode unit-diagonal symmetric correlation matrix `Q` scaled by a
@@ -82,6 +101,7 @@ theorem quadrature_sum_pos (Q : Gram4) (k m : Int) :
   unfold quadForm4 chshCorr
   simp [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
         Int.neg_mul, Int.mul_neg, Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  simp only [Int.mul_comm _ (2 : Int), Int.mul_comm _ (4 : Int), pull2, pull4]
   omega
 
 /-- Cancellation lemma (negative branch): summing `Q` on `(k, 0, m, m)` and
@@ -92,6 +112,7 @@ theorem quadrature_sum_neg (Q : Gram4) (k m : Int) :
   unfold quadForm4 chshCorr
   simp [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
         Int.neg_mul, Int.mul_neg, Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  simp only [Int.mul_comm _ (2 : Int), Int.mul_comm _ (4 : Int), pull2, pull4]
   omega
 
 /-- Key discriminant lemma: if `D > 0` and `D*k^2 - S*k*m + 2*D*m^2 >= 0` at
@@ -103,15 +124,11 @@ private theorem sq_le_eight_of_quad_nonneg (D S : Int) (hD : 0 < D)
       D * S * S - S * S * (2 * D) + 2 * D * (2 * D) * (2 * D) =
         D * (8 * D * D - S * S) := by
     simp [Int.mul_sub, Int.sub_mul, Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+    simp only [Int.mul_comm _ (2 : Int), Int.mul_comm _ (8 : Int), pull2, pull8]
     omega
   rw [hid] at h
   have hnonneg : 0 ≤ 8 * D * D - S * S := by
-    have hcases := Int.mul_nonneg_iff.mp h
-    cases hcases with
-    | inl hpp => exact hpp.2
-    | inr hnn =>
-      have : False := by omega
-      exact False.elim this
+    exact nonneg_of_pos_mul D _ hD h
   omega
 
 /-- **Main Theorem (Q08 — Exact Tsirelson Bound from General 4-Mode Gram Positivity)**:
@@ -127,6 +144,7 @@ theorem tsirelson_sq_from_gram_positivity (Q : Gram4) (hD : 0 < Q.D) (hpsd : IsP
     Int.add_nonneg (hpsd S 0 (-(2 * D)) (-(2 * D))) (hpsd 0 S (-(2 * D)) (2 * D))
   rw [quadrature_sum_pos Q S (2 * D)] at hsum_pos
   have hquad : 0 ≤ D * S * S - S * S * (2 * D) + 2 * D * (2 * D) * (2 * D) := by
+    change 0 ≤ 2 * (D * S * S - S * S * (2 * D) + 2 * D * (2 * D) * (2 * D)) at hsum_pos
     omega
   exact sq_le_eight_of_quad_nonneg D S hD hquad
 
@@ -147,8 +165,7 @@ def prBoxGram : Gram4 := ⟨1, 0, 0, 1, 1, 1, -1⟩
 theorem pr_box_not_psd : ¬ IsPSD prBoxGram := by
   intro hpsd
   have h := tsirelson_sq_from_gram_positivity prBoxGram (by decide) hpsd
-  unfold chshCorr prBoxGram at h
-  omega
+  exact (by decide : ¬ (chshCorr prBoxGram * chshCorr prBoxGram ≤ 8 * prBoxGram.D * prBoxGram.D)) h
 
 /-- Super-Tsirelson isotropic correlation matrix at `S / D = 2.9`
     (`e = 29, D = 40`, so `S = 116`, `S^2 = 13456 > 12800 = 8 * 40^2`). -/
@@ -158,8 +175,7 @@ def superTsirelson29 : Gram4 := ⟨40, 0, 0, 29, 29, 29, -29⟩
 theorem super_tsirelson_2_9_not_psd : ¬ IsPSD superTsirelson29 := by
   intro hpsd
   have h := tsirelson_sq_from_gram_positivity superTsirelson29 (by decide) hpsd
-  unfold chshCorr superTsirelson29 at h
-  omega
+  exact (by decide : ¬ (chshCorr superTsirelson29 * chshCorr superTsirelson29 ≤ 8 * superTsirelson29.D * superTsirelson29.D)) h
 
 /-! ## Part C: Exact Isotropic Iff Characterization & Bell-Violating PSD Witness -/
 
@@ -176,6 +192,7 @@ theorem isotropic_sos_identity (D e v0 v1 v2 v3 : Int) :
   unfold quadForm4 isotropicGram
   simp [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
         Int.neg_mul, Int.mul_neg, Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  simp only [Int.mul_comm _ (2 : Int), pull2]
   omega
 
 /-- Sufficient condition: if `D > 0` and `2 * e^2 <= D^2`, then the isotropic matrix
@@ -184,22 +201,17 @@ theorem isotropic_psd_of_bound (D e : Int) (hD : 0 < D) (he : 2 * e * e ≤ D * 
     IsPSD (isotropicGram D e) := by
   intro v0 v1 v2 v3
   have hs1 : 0 ≤ (D * v0 + e * (v2 + v3)) * (D * v0 + e * (v2 + v3)) :=
-    Int.mul_self_nonneg _
+    sq_nonneg _
   have hs2 : 0 ≤ (D * v1 + e * (v2 - v3)) * (D * v1 + e * (v2 - v3)) :=
-    Int.mul_self_nonneg _
+    sq_nonneg _
   have hc : 0 ≤ D * D - 2 * e * e := by omega
   have hv : 0 ≤ v2 * v2 + v3 * v3 :=
-    Int.add_nonneg (Int.mul_self_nonneg v2) (Int.mul_self_nonneg v3)
+    Int.add_nonneg (sq_nonneg v2) (sq_nonneg v3)
   have ht3 : 0 ≤ (D * D - 2 * e * e) * (v2 * v2 + v3 * v3) := Int.mul_nonneg hc hv
   have hrhs : 0 ≤ D * quadForm4 (isotropicGram D e) v0 v1 v2 v3 := by
     rw [isotropic_sos_identity]
     omega
-  have hcases := Int.mul_nonneg_iff.mp hrhs
-  cases hcases with
-  | inl hpp => exact hpp.2
-  | inr hnn =>
-    have : False := by omega
-    exact False.elim this
+  exact nonneg_of_pos_mul D _ hD hrhs
 
 /-- **Exact Iff Characterization (Q08 — Sharp Tsirelson Boundary for Isotropic Tables)**:
     For any `D > 0` and `e : Int`, `isotropicGram D e` is globally PSD on `Z^4`
@@ -211,8 +223,14 @@ theorem isotropic_psd_iff_tsirelson_sq (D e : Int) (hD : 0 < D) :
   · intro hpsd
     exact tsirelson_sq_from_gram_positivity (isotropicGram D e) hD hpsd
   · intro hts
-    unfold chshCorr isotropicGram at hts
-    have he : 2 * e * e ≤ D * D := by omega
+    have hcs : chshCorr (isotropicGram D e) = 4*e := by simp [chshCorr,isotropicGram]; omega
+    rw [hcs] at hts
+    have he : 2 * e * e ≤ D * D := by
+      have hf : (4*e)*(4*e)=16*(e*e) := by rw [show (16 : Int)=4*4 by decide]; ac_rfl
+      rw [hf] at hts
+      rw [Int.mul_assoc] at hts
+      rw [Int.mul_assoc]
+      omega
     exact isotropic_psd_of_bound D e hD he
 
 /-- Rational Bell-violating witness strictly inside the PSD cone:
