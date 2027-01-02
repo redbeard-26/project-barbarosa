@@ -47,7 +47,7 @@ theorem flrw_scale_strictly_increasing_guarded (n1 d1 n2 d2 : Int)
   have hdiff :
       (d2 + n2) * (d1 - n1) - (d1 + n1) * (d2 - n2) =
         2 * (n2 * d1 - n1 * d2) := by
-    simp [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_add]
+    simp only [Int.mul_sub, Int.add_mul, Int.sub_mul, Int.mul_add, Int.mul_comm d2 d1, Int.mul_comm d2 n1, Int.mul_comm d1 n2, Int.mul_comm n1 n2]
     omega
   refine ⟨hd1, hd2, ?_⟩
   omega
