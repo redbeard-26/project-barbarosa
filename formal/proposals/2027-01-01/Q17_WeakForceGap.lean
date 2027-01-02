@@ -9,7 +9,7 @@
   - DRAFT (pure Lean 4 core; zero Mathlib imports)
   - Zero `sorry`, zero `admit`, zero custom `axiom` declarations
   - Respects verified Q17 charged-mass counterexample (commit 30434358826fb4110442fa11fe1f4dfa9a281930)
-  - Pending live Lean 4 kernel check (no local `lean` binary in sandbox VM)
+  - Independently kernel-checked with Lean 4.15.0; see the verification receipt.
   - Verify at https://live.lean-lang.org/
 
   Explicit Firewall Boundary (what is NOT derived here):
@@ -85,7 +85,7 @@ theorem neutral_block_does_not_imply_rho_one :
   (t2 = 2*T, y2 = 2*Y):
     wCoeff(t2, y2) = 4 * (T(T+1) - Y^2) = t2 * (t2 + 2) - y2 * y2
     zCoeff(y2)     = 4 * (2 * Y^2)      = 2 * y2 * y2
-  The tree-level Veltman ratio is rho = wCoeff / zCoeff.
+  The tree-level Veltman ratio is rho = wCoeff / zCoeff for a nonzero denominator, admissible neutral VEV, and nonzero gauge couplings. The theorem is a cross-multiplied identity, including degenerate cases.
 -/
 
 /-- Charged W mass-squared representation coefficient: 4*(T(T+1) - Y^2). -/
@@ -101,6 +101,7 @@ def zCoeff (y2 : Int) : Int :=
 theorem custodial_rho_one_iff_isospin_hypercharge (t2 y2 : Int) :
     wCoeff t2 y2 = zCoeff y2 ↔ t2 * (t2 + 2) = 3 * (y2 * y2) := by
   unfold wCoeff zCoeff
+  rw [Int.mul_assoc]
   omega
 
 /-- SM Higgs doublet (T = 1/2, Y = 1/2 => t2 = 1, y2 = 1) gives equal W/Z coeffs. -/
