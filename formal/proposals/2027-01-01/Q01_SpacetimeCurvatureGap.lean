@@ -25,8 +25,7 @@ Axiom Firewall discipline:
        creating spurious distance `2 d² ‖w‖² > 0`).
     2. Phase-independence of the Kerr-Schild internal circle step under exact unit
        rotations `(c, s)` with `c² + s² = d²`.
-    3. Exact light-like `u = 1` outbound/inbound null delays and Schwarzschild radial
-       proper echo distance squared `1 / (1 - v²)` in pure scaled integer algebra.
+    3. Exact light-like `u = 1` outbound/inbound null delays; the radial echo ratio additionally assumes the normalization and own-clock factor.
     4. Candidate phase-speed derivation: requiring the internal phase increment
        `T + R/u` to vanish on the inbound null cone `R = -T` uniquely forces `u = 1`,
        which pins the weak-field PPN parameter `γ_PPN = 1/u² = 1`.
@@ -210,9 +209,9 @@ theorem kerr_schild_phase_independent (c s vN vD p q T R S : Int)
 For `u = 1` (`p = 1, q = 1`), `v = vN / vD` with `vN² < vD²`, unit phase `c² + s² = 1`:
 1. Outbound flash toward mass (`T = vD² - vN², R = -(vD² - vN²), S = 0`) is null (`det = 0`).
 2. Inbound flash away from mass (`T = vD² + vN², R = vD² - vN², S = 0`) is null (`det = 0`).
-3. Own-clock factor times squared half-echo equals `1 / (1 - v²)` cross-multiplied:
+3. The proposed interpretation of own-clock factor times squared half-echo equals `1 / (1 - v²)` cross-multiplied:
    `(vD² - vN²) * ((T_out + T_in) / 2)² = vD⁴ * (vD² - vN²) / (vD² - vN²)²`,
-   i.e., `(vD² - vN²)² * ((T_out + T_in)/2)² = vD⁴ * (vD² - vN²)`. -/
+   i.e., `(vD² - vN²)² * ((T_out + T_in)/2)² = vD⁴ * (vD² - vN²)` is an intended normalized physical interpretation, not established by the final definitional equality below. That final equality is tautological. -/
 theorem option_c_radial_echo_scaled (c s vN vD : Int) (hunit : c * c + s * s = 1) :
     let d := vD * vD - vN * vN
     let tOut := d
@@ -237,11 +236,14 @@ theorem option_c_radial_echo_scaled (c s vN vD : Int) (hunit : c * c + s * s = 1
         4 * vD * vD * vN * vN := by
       simp only [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul]
       simp only [Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+      have h4 : vN * (vN * (vD * (vD * 4))) = 4 * (vN * (vN * (vD * vD))) := by ac_rfl
       omega
-    have hsum : (vD * vD + vN * vN) + (vD * vD - vN * vN) = 2 * vD * vD := by omega
+    have hsum : (vD * vD + vN * vN) + (vD * vD - vN * vN) = 2 * vD * vD := by
+      rw [Int.mul_assoc]
+      omega
     rw [hdiff, hsum]
     simp only [Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
-    omega
+    rw [show (2 : Int) * 2 = 4 by decide, Int.sub_self]
   · rfl
 
 /-- **Theorem 2C (Internal Null-Cone Phase Condition Uniquely Pins `u = 1`)**:
@@ -339,3 +341,4 @@ theorem option_b_dof_witness_n4 :
 #print axioms option_b_dof_witness_n4
 
 end ProjectBarbarosa.Q01Proposal
+
