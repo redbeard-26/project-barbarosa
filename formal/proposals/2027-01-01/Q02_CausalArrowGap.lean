@@ -21,8 +21,7 @@
       2. NEGATIVE RESULT: Local same-agent proper-time monotonicity alone
          does NOT forbid cross-observer causal cycles when unranked signal
          links are permitted.
-      3. POSITIVE RESULT: Same-agent elapsed intervals and orderings ARE strictly
-         invariant under arbitrary independent per-observer affine gauges
+      3. POSITIVE RESULT: Same-agent elapsed intervals and orderings ARE preserved in sign/order (intervals scale with rate) under arbitrary independent per-observer affine gauges
          `tau_i ↦ α_i * tau_i + δ_i` (with `α_i > 0`, modeling variable clock rates
          and independent zero-point offsets).
       4. POSITIVE RESULT: Two-way radar echo positivity `t_emit < t_recv` and
@@ -82,7 +81,7 @@ theorem cross_observer_tau_not_gauge_invariant :
     let eA : ClockEvent := { agent := 0, tau := 0 }
     let eB : ClockEvent := { agent := 1, tau := 1 }
     RawCrossStep eA eB ∧ ¬ RawCrossStep (applyShift shiftAgent1ByNeg2 eA) (applyShift shiftAgent1ByNeg2 eB) := by
-  unfold RawCrossStep applyShift shiftAgent1ByNeg2
+  change (0 : Int) < 1 ∧ ¬ (0 : Int) < -1
   decide
 
 /-- Positive helper: multiplication by a strictly positive integer preserves strict inequality. -/
@@ -118,7 +117,7 @@ theorem same_agent_step_shift_invariant (δ : ClockShift) (e1 e2 : ClockEvent)
   let g : AffineGauge := {
     rate := fun _ => 1
     offset := δ
-    rate_pos := fun _ => by decide
+    rate_pos := fun _ => by change (0 : Int) < 1; decide
   }
   have h' := same_agent_step_affine_invariant g e1 e2 h
   rcases h' with ⟨ha, ht⟩
@@ -213,14 +212,14 @@ theorem local_monotonicity_alone_allows_cross_cycle :
 /-! ## Part C: Gauge-Invariant Causal Rank & Entropy-Lyapunov No-CTL Theorem -/
 
 /--
-  A gauge-invariant causal structure assigns every event a discrete relational rank `rank : ClockEvent → Nat`
-  (equivalently, a coarse-grained entropic/horizon counter `S`).
+  A gauge-invariant causal structure assigns every event a discrete relational rank `rank : ClockEvent → Int`
+  (Int rather than Nat because the local clock domain is unbounded below.)
+  (As a proposed Lyapunov function, a coarse-grained entropic/horizon counter `S`).
   Both same-agent steps and cross-observer physical signal links must strictly increase `rank`.
-  Crucially, `rank` is defined on the physical event identity and is invariant under all private-clock
-  zero-point shifts and variable rate rescalings.
+  The physical interpretation requires rank defined on event identity independently of gauges; these fields do not themselves formalize transport.
 -/
 structure RankedCausalSystem extends InteractionSystem where
-  rank : ClockEvent → Nat
+  rank : ClockEvent → Int
   signal_increases_rank : ∀ {e1 e2 : ClockEvent}, SignalLink e1 e2 → rank e1 < rank e2
   local_increases_rank : ∀ {e1 e2 : ClockEvent}, SameAgentStep e1 e2 → rank e1 < rank e2
 
@@ -242,7 +241,7 @@ theorem ranked_chain_increases_rank (sys : RankedCausalSystem) {a b : ClockEvent
     sys.rank a < sys.rank b := by
   induction h with
   | single hstep => exact ranked_step_increases_rank sys hstep
-  | cons hstep _ ih => exact Nat.lt_trans (ranked_step_increases_rank sys hstep) ih
+  | cons hstep _ ih => exact Int.lt_trans (ranked_step_increases_rank sys hstep) ih
 
 /--
   Theorem 6 (POSITIVE — No Closed Timelike Loops Under Variable Link Rates & Clock Gauges):
@@ -252,24 +251,24 @@ theorem ranked_chain_increases_rank (sys : RankedCausalSystem) {a b : ClockEvent
 theorem no_ctl_in_ranked_system (sys : RankedCausalSystem) (a : ClockEvent) :
     ¬ UnrankedChain sys.toInteractionSystem a a := by
   intro hloop
-  exact Nat.lt_irrefl (sys.rank a) (ranked_chain_increases_rank sys hloop)
+  exact Int.lt_irrefl (sys.rank a) (ranked_chain_increases_rank sys hloop)
 
 /--
-  Theorem 7 (POSITIVE — Gauge-Transported Acyclicity):
-  If we transform all observer clocks by any independent affine gauge `g` (arbitrary shifts
-  and variable positive rates), pulling `rank` back along the physical event identity preserves
-  strict no-CTL acyclicity identically.
+  Theorem 7 (POSITIVE — Conditional Lyapunov Acyclicity):
+  A second strictly increasing potential on this graph forbids a finite loop.
+  Gauge transport still requires an explicit physical event identity map.
 -/
-theorem entropy_arrow_implies_no_ctl (sys : RankedCausalSystem) (entropy : ClockEvent → Nat)
+theorem entropy_arrow_implies_no_ctl (sys : RankedCausalSystem) (entropy : ClockEvent → Int)
     (h_ent : ∀ {e1 e2 : ClockEvent}, LocalUnrankedStep sys.toInteractionSystem e1 e2 → entropy e1 < entropy e2)
     (a : ClockEvent) :
     ¬ UnrankedChain sys.toInteractionSystem a a := by
-  intro hloop
-  have hlt : entropy a < entropy a := by
-    induction hloop with
+  have chain_increases : ∀ {x y : ClockEvent}, UnrankedChain sys.toInteractionSystem x y → entropy x < entropy y := by
+    intro x y hchain
+    induction hchain with
     | single hstep => exact h_ent hstep
-    | cons hstep _ ih => exact Nat.lt_trans (h_ent hstep) ih
-  exact Nat.lt_irrefl (entropy a) hlt
+    | cons hstep _ ih => exact Int.lt_trans (h_ent hstep) ih
+  intro hloop
+  exact Int.lt_irrefl (entropy a) (chain_increases hloop)
 
 /-! ## Part D: Discrete Variable-Link-Rate Delay & Entropy Asymmetry Witnesses -/
 
@@ -310,3 +309,4 @@ theorem variable_link_witness_10 : totalDelay [2, 7, 1] = 10 ∧ 0 < totalDelay 
 #print axioms variable_link_witness_10
 
 end ProjectBarbarosa.Q02Gap
+
