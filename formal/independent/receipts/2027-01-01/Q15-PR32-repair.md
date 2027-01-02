@@ -1,0 +1,5 @@
+# Q15 independent proof repair — PR #32
+
+2027-01-01. Original PR head `62a87bc4696bfa6d556e90e6d061f2355408cd57`; repaired Lean blob `379237324a42a3049d3b408ff350251a8fef4599`. Canonical reference `5b30901eb49c58393bc27b7bc5fce63c0a0ddafa`: Module14/Module26; canonical color-sector dynamics missing. Relationship: conditional proposal proof repair; canonical model unchanged. The theorem statements are unchanged.
+
+Reproduced with official Lean 4.15.0 (11651562caae); command `lean formal/proposals/2027-01-01/Q15_StrongForceGap.lean`, exit 0, no sorryAx, only standard Lean axioms (or none). Python companion `python3 experiments/q15_lean_bridge_test.py`, exit 0. 16 audited declarations; original bridge: 500 Eisenstein, 500 Creutz checks pass; 20,000 Haar samples; beta=6 relative error 22.73%, so >25% threshold not met. Center symmetry projection assumes the group action and is not confinement; area-law and linear potential are imposed. Creutz factor cancellation is cross-multiplied and physical ratio needs a nonzero denominator. Proof fix: clear unused strict-area inequality before induction and rewrite the final power with explicit base/exponents.
