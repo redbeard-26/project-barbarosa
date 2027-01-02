@@ -15,7 +15,7 @@
   Axiom Firewall Status:
   - DRAFT (pure Lean 4 core; zero Mathlib imports)
   - Zero `sorry`, zero `admit`, zero custom `axiom` declarations
-  - Pending live Lean 4 kernel check (no local `lean` binary in sandbox VM)
+  - Lean 4.15.0 verification recorded in the independent receipt.
   - Verify via https://live.lean-lang.org/
 
   Gap Closed (algebraic layer):
@@ -26,8 +26,8 @@
     (A) Any negative eigenvalue (z_k < 0, occurring in down quarks and
         neutrinos because |rho_f| > 1) preserves sum(z_k^2) while strictly
         increasing sum(|z_k|), forcing Q(|z|) < Q_signed(z) strictly.
-    (B) Every real triple obeys the universal lower bound Q >= 1/3 and every
-        non-negative triple obeys Q <= 1, bounding all physical Koide ratios.
+    (B) Every integer triple with a nonzero sum obeys the universal lower bound Q >= 1/3 and every
+        nonnegative nonzero triple obeys Q <= 1, bounding all physical Koide ratios.
     (C) Concrete scaled-by-1000 v16 witnesses prove:
         - down-quark sign flip (2644, 500, -144): Q(|z|) < Q_signed(z)
         - neutrino sign flip (-689, 1514, 2175): Q(|z|) < Q_signed(z)
@@ -35,6 +35,12 @@
 -/
 
 namespace ProjectBarbarosa.Proposals.Q20_2027_01_01
+
+private theorem square_nonneg (x : Int) : 0 ≤ x * x := by
+  by_cases h : 0 ≤ x
+  · exact Int.mul_nonneg h h
+  · have hn : 0 ≤ -x := by omega
+    simpa only [Int.neg_mul_neg] using Int.mul_nonneg hn hn
 
 /-! ## Core Definitions -/
 
@@ -118,9 +124,9 @@ theorem sign_flip_strictly_lowers_koide (a b c : Int)
 theorem koide_lower_bound_one_third (a b c : Int) :
     koideDen a b c ≤ 3 * koideNum a b c := by
   unfold koideDen koideNum
-  have hs1 : 0 ≤ (a - b) * (a - b) := Int.mul_self_nonneg (a - b)
-  have hs2 : 0 ≤ (b - c) * (b - c) := Int.mul_self_nonneg (b - c)
-  have hs3 : 0 ≤ (c - a) * (c - a) := Int.mul_self_nonneg (c - a)
+  have hs1 : 0 ≤ (a - b) * (a - b) := square_nonneg (a - b)
+  have hs2 : 0 ≤ (b - c) * (b - c) := square_nonneg (b - c)
+  have hs3 : 0 ≤ (c - a) * (c - a) := square_nonneg (c - a)
   have hexp_sq (x y : Int) : (x - y) * (x - y) = x * x - 2 * (x * y) + y * y := by
     rw [Int.sub_mul, Int.mul_sub, Int.mul_sub]
     have hcomm : y * x = x * y := Int.mul_comm y x
