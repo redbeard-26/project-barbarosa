@@ -33,10 +33,10 @@ namespace Barbarosa.Proposals.Q03GravityDefectGap
 
 /-- Signed triangle defect for a 3-node loop with legs (a, b, c) where c is the
     comparison chord: `triDefect a b c > 0` indicates a triangle-inequality
-    violation (c > a + b), forcing curvature outside any single flat patch. -/
+    violation (c > a + b), excluding all metric interpretations of these three distances. -/
 def triDefect (a b c : Int) : Int := c - (a + b)
 
-/-- A 3-node loop satisfies the flat-patch triangle inequality iff `triDefect ≤ 0`. -/
+/-- A 3-node loop satisfies this one necessary metric triangle inequality iff `triDefect ≤ 0`. -/
 def isFlat (a b c : Int) : Prop := a + b ≥ c
 
 /-- Theorem A1 (Lipschitz 3ε Noise Bound on Triangle Defect):
@@ -53,9 +53,9 @@ theorem defect_noise_bound
   simp only [triDefect]
   omega
 
-/-- Theorem A2 (False-Positive Exclusion / Guaranteed Curvature Detection):
+/-- Theorem A2 (False-Positive Exclusion / Guaranteed Triangle-Inequality Violation):
     If the measured defect strictly exceeds 3 * ε under bounded per-link error ε,
-    then the underlying true patch CANNOT be flat (c > a + b). -/
+    then the underlying true triple violates the metric triangle inequality (c > a + b). -/
 theorem detected_defect_forbids_flat_patch
     (a b c a' b' c' eps : Int)
     (ha_lo : a - eps ≤ a') (ha_hi : a' ≤ a + eps)
@@ -97,9 +97,8 @@ theorem margin_guarantees_survival
     3 * (k - 1) * eps < triDefect a' b' c' ∧ 0 < triDefect a' b' c' := by
   simp only [triDefect] at *
   have h1 : 3 * (k - 1) * eps = 3 * k * eps - 3 * eps := by
-    calc 3 * (k - 1) * eps
-      _ = (3 * k - 3) * eps := by omega
-      _ = 3 * k * eps - 3 * eps := Int.sub_mul (3 * k) 3 eps
+    rw [Int.mul_sub, Int.sub_mul]
+    simp
   have h2 : 0 ≤ 3 * (k - 1) * eps :=
     Int.mul_nonneg (by omega) heps
   omega
@@ -110,7 +109,7 @@ theorem curved_4_4_10_masked_at_eps1 :
     triDefect 4 4 10 = 2 ∧
     triDefect 4 4 10 ≤ 3 * 1 ∧
     isFlat 5 5 9 := by
-  simp only [triDefect, isFlat]
+  unfold triDefect isFlat
   decide
 
 /-- Concrete Witness A6: Same triple (4, 4, 10) survives any error bound ε = 0.
@@ -148,30 +147,16 @@ def symAction (L x : Int) : Int := x * x + (L - x) * (L - x)
 
 /-- Theorem C1 (Symmetric Action Forces Zero Hand-Set Delay Asymmetry):
     2 * S(x) = L² + (2x - L)², proving that minimizing `symAction L x` uniquely
-    selects the balanced geodesic midpoint `2x = L` with zero hand-set asymmetry. -/
+    selects the midpoint `2x = L` when L is even; odd L has two minimizing integers. -/
 theorem sym_action_completion_of_square (L x : Int) :
     2 * symAction L x = L * L + (2 * x - L) * (2 * x - L) := by
-  simp only [symAction]
-  have h1 : (L - x) * (L - x) = L * L - 2 * L * x + x * x := by
-    calc (L - x) * (L - x)
-      _ = L * (L - x) - x * (L - x) := Int.sub_mul L x (L - x)
-      _ = (L * L - L * x) - (x * L - x * x) := by rw [Int.mul_sub, Int.mul_sub]
-      _ = L * L - 2 * L * x + x * x := by
-          have : x * L = L * x := Int.mul_comm x L
-          omega
-  have h2 : (2 * x - L) * (2 * x - L) = 4 * (x * x) - 4 * L * x + L * L := by
-    calc (2 * x - L) * (2 * x - L)
-      _ = (2 * x) * (2 * x - L) - L * (2 * x - L) := Int.sub_mul (2 * x) L (2 * x - L)
-      _ = ((2 * x) * (2 * x) - (2 * x) * L) - (L * (2 * x) - L * L) := by
-          rw [Int.mul_sub, Int.mul_sub]
-      _ = 4 * (x * x) - 4 * L * x + L * L := by
-          have hx1 : (2 * x) * (2 * x) = 4 * (x * x) := by omega
-          have hx2 : (2 * x) * L = 2 * L * x := by
-            rw [Int.mul_assoc, Int.mul_comm x L, ← Int.mul_assoc]
-          have hx3 : L * (2 * x) = 2 * L * x := by
-            rw [Int.mul_left_comm]
-          omega
-  rw [h1, h2]
+  simp only [symAction, Int.sub_mul, Int.mul_sub, Int.add_mul, Int.mul_add]
+  simp only [Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  have hx4 : x * (x * (2 * 2)) = 4 * (x * x) := by
+    calc x * (x * (2 * 2)) = (2 * 2) * (x * x) := by ac_rfl
+      _ = 4 * (x * x) := rfl
+  have hx2 : x * (x * 2) = 2 * (x * x) := by ac_rfl
+  have hL2 : L * (L * 2) = 2 * (L * L) := by ac_rfl
   omega
 
 /-- Source-coupled discrete 2-link action with gravitational bias α:
@@ -182,34 +167,24 @@ def biasedAction (L alpha x : Int) : Int :=
 /-- Theorem C2 (Source Coupling Derives Directional Delay Asymmetry):
     Completing the square yields
       2 * S_α(x) = (2x - (L + α))² + (L² - 2αL - α²).
-    Thus the unique minimizer shifts from `2x = L` to `2x = L + α`, deriving
+    When L + α is even and the midpoint is admissible, the unique minimizer satisfies `2x = L + α`, giving
     Option-B-style directional delay asymmetry `x - (L - x) = α` directly from
-    discrete action minimization rather than hand-setting link delays. -/
+    discrete action minimization conditional on this chosen action and bias, rather than deriving either from T. -/
 theorem biased_action_shifts_equilibrium (L alpha x : Int) :
     2 * biasedAction L alpha x =
       (2 * x - (L + alpha)) * (2 * x - (L + alpha)) + (L * L - 2 * alpha * L - alpha * alpha) := by
-  simp only [biasedAction]
-  have hsym := sym_action_completion_of_square L x
-  simp only [symAction] at hsym
-  have hdiff :
-      (2 * x - (L + alpha)) * (2 * x - (L + alpha)) =
-      (2 * x - L) * (2 * x - L) - 2 * alpha * (2 * x - L) + alpha * alpha := by
-    have hsub : 2 * x - (L + alpha) = (2 * x - L) - alpha := by omega
-    rw [hsub]
-    calc ((2 * x - L) - alpha) * ((2 * x - L) - alpha)
-      _ = (2 * x - L) * ((2 * x - L) - alpha) - alpha * ((2 * x - L) - alpha) :=
-          Int.sub_mul (2 * x - L) alpha ((2 * x - L) - alpha)
-      _ = ((2 * x - L) * (2 * x - L) - (2 * x - L) * alpha) -
-          (alpha * (2 * x - L) - alpha * alpha) := by rw [Int.mul_sub, Int.mul_sub]
-      _ = (2 * x - L) * (2 * x - L) - 2 * alpha * (2 * x - L) + alpha * alpha := by
-          have : (2 * x - L) * alpha = alpha * (2 * x - L) := Int.mul_comm _ _
-          omega
-  rw [hdiff]
-  have hlin : 2 * alpha * (2 * x - L) = 4 * alpha * x - 2 * alpha * L := by
-    rw [Int.mul_sub]
-    have : 2 * alpha * (2 * x) = 4 * alpha * x := by omega
-    rw [this]
-  rw [hlin]
+  simp only [biasedAction, Int.sub_mul, Int.mul_sub, Int.add_mul, Int.mul_add]
+  simp only [Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  have hx4 : x * (x * (2 * 2)) = 4 * (x * x) := by
+    calc x * (x * (2 * 2)) = (2 * 2) * (x * x) := by ac_rfl
+      _ = 4 * (x * x) := rfl
+  have hx2 : x * (x * 2) = 2 * (x * x) := by ac_rfl
+  have hL2 : L * (L * 2) = 2 * (L * L) := by ac_rfl
+  have ha2 : alpha * (x * 2) = 2 * (alpha * x) := by ac_rfl
+  have hLa2 : L * (alpha * 2) = 2 * (L * alpha) := by ac_rfl
+  have ha4 : alpha * (x * (2 * 2)) = 4 * (alpha * x) := by
+    calc alpha * (x * (2 * 2)) = (2 * 2) * (alpha * x) := by ac_rfl
+      _ = 4 * (alpha * x) := rfl
   omega
 
 /-- Concrete Witness C3: At L = 10, α = 2, the shifted midpoint x = 6 (so
@@ -220,6 +195,11 @@ theorem biased_action_witness_L10_a2 :
     biasedAction 10 2 5 = 30 ∧
     biasedAction 10 2 6 < biasedAction 10 2 5 := by
   decide
+
+/-- Odd parity obstructs an exact balanced integer midpoint; both nearest candidates tie. -/
+theorem odd_midpoint_tie : symAction 3 1 = symAction 3 2 ∧ symAction 3 1 < symAction 3 0 := by decide
+
+#print axioms odd_midpoint_tie
 
 /-! ## Axiom Firewall Audit Commands (for https://live.lean-lang.org/) -/
 
@@ -235,3 +215,4 @@ theorem biased_action_witness_L10_a2 :
 #print axioms biased_action_witness_L10_a2
 
 end Barbarosa.Proposals.Q03GravityDefectGap
+
