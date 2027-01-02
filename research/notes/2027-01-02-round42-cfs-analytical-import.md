@@ -13,8 +13,8 @@ GitHub `search_code` returned `0` hits for `CFSAnalyticalCondensation` and `cfs_
 
 | External Drive File | Size | SHA-256 | Overlap Check | Disposition |
 |---|---|---|---|---|
-| `CFSAnalyticalCondensation.lean` ([Drive](https://drive.google.com/file/d/1KFbAvPQfRTOfTju7GCHlKLOp30DsCF60/view?usp=drivesdk)) | 8,309 bytes (180 lines) | `b117c7df087a2f471a1decb76fca6aa6a09c1d2c9f7b33547a81b0dac9e25bbc` | New; zero conflicts | **Imported verbatim** to `formal/proposals/2027-01-02/CFSAnalyticalCondensation.lean` |
-| `cfs_analytical_hessian_greens_suite.py` ([Drive](https://drive.google.com/file/d/1_qpGFDgz0mHAUhyR1sPgCsccW02LZJ4P/view?usp=drivesdk)) | 17,613 bytes (373 lines) | `a5b737ac0639def91d7b9d5eb187151c92a15b5127f51ed2081cb5bd16abfeec` | New; zero conflicts | **Executed & verified live** in sandbox VM; deferred for direct git push from Drive to avoid manual MCP serialization risk |
+| `CFSAnalyticalCondensation.lean` | 8,309 bytes (180 lines) | `b117c7df087a2f471a1decb76fca6aa6a09c1d2c9f7b33547a81b0dac9e25bbc` | New; zero conflicts | **Imported verbatim** to `formal/proposals/2027-01-02/CFSAnalyticalCondensation.lean` |
+| `cfs_analytical_hessian_greens_suite.py` | 17,613 bytes (373 lines) | `a5b737ac0639def91d7b9d5eb187151c92a15b5127f51ed2081cb5bd16abfeec` | New; zero conflicts | **Executed & verified live** in sandbox VM; deferred for direct git push from Drive to avoid manual MCP serialization risk |
 
 ## 2. `CFSAnalyticalCondensation.lean` Summary (`ProjectBarbarosa.CFSAnalyticalCondensation`)
 
@@ -46,3 +46,5 @@ Pure Lean 4 core (zero Mathlib dependencies, zero `sorry`, zero `admit`, zero cu
 - **Gate 4 (Retarded 2-Channel Wave Resolvent $+i\Gamma$ Light-Cone Propagation):**
   - Linear light-cone arrival $R^2(\tau_{\text{peak}} \text{ vs } \mu) = 0.9870$; Hadamard $1/\mu$ amplitude $R^2 = 0.9981$.
   - **Honest precursor note:** `max|G(tau < -0.25)| / max|G(tau > 0)| = 8.9660e-02` (~9% finite-bandwidth pre-arrival tail, consistent with B-005 / Issue #5 no-strict-light-cone warnings).
+
+**Independent follow-up:** [Round 41–42 audit](2027-01-02-round41-round42-independent-audit.md) supersedes the pending proof checks, adds the exact source Python suite and resolves the Hessian gap diagnostic.

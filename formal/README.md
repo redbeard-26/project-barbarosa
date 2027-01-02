@@ -96,3 +96,7 @@ Neither the starter nor the December 31 revision compiles as published under Lea
 ## Round 39–40 proposals and controls
 
 [Module45 repaired](repaired/2027-01-02/Module45_ProperTimeTwinInequalityAndDopplerCore.lean) and [CFSBridge repaired](repaired/2027-01-02/CFSBridge.lean) pass independent Lean 4.15.0 checks; [audit and numerical controls](../research/notes/2027-01-02-round39-round40-independent-audit.md) document 26 audited declarations and conditional limitations, including CFS scalar-kernel and action/gradient counterexamples. Not canonical.
+
+## Round 41–42 proposals and controls
+
+[Module46 repaired](repaired/2027-01-02/Module46_EnergyMomentumDispersionAndNullFluxCore.lean), [CFS analytical condensation repaired](repaired/2027-01-02/CFSAnalyticalCondensation.lean) and [independent audit](../research/notes/2027-01-02-round41-round42-independent-audit.md): 23 checked theorem/control declarations, exact archived Python replication and resolved Hessian null-mode/gap counting. Physical stress-energy, rank/distinctness selection and strict spatial causal support remain open. Not canonical.

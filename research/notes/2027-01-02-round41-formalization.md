@@ -11,7 +11,7 @@
 
 - Upstream commit `e0851aee` (`2027-01-02T15:07:02Z`) repaired Module 45 and `CFSBridge.lean`, reproduced the causal action, and exposed gradient/degeneracy controls.
 - Open PRs on `redbeard-26/project-barbarosa` at round start: none (`[]`).
-- Google Drive `Physics` folder (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`): **0 new external files** uploaded since Round 40. No overlapping or conflicting drafts required holding.
+- Google Drive `Physics` folder: **0 new external files** uploaded since Round 40. No overlapping or conflicting drafts required holding.
 
 ## 2. Module 46 Summary (`ProjectBarbarosa.Module46`)
 
@@ -45,3 +45,5 @@ File: `formal/proposals/2027-01-02/Module46_EnergyMomentumDispersionAndNullFluxC
 
 - Module 46 formalizes exact 1+1D energy–momentum dispersion, two-photon invariant mass thresholds, future causal inner-product non-negativity (discrete NEC positivity), and boost-invariant massless shells over `Int`.
 - Extension to $(3+1)$D four-momenta, continuous dispersion relations, and interacting stress-energy tensors $T_{\mu\nu}$ remains open.
+
+**Independent follow-up:** [Round 41–42 audit](2027-01-02-round41-round42-independent-audit.md) supersedes the pending proof checks, adds the exact source Python suite and resolves the Hessian gap diagnostic.
