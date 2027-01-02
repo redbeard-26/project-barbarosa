@@ -172,3 +172,7 @@ Independent review: `tilt_runs_clock` gives a nonnegative determinant; it is str
 - B-TEST-002-15 Q02/Q10/Q11: repaired `Module31.purity_eq_one_iff_pure_state`, `no_cloning_inner_product_obstruction`, `microstate_equilibrium_peaks`; anchors `Herm2.clockShift`, `compass_invariance_pins_born_exponent_two`, `watch_zero_decoherence_and_eraser`. `Round23Round24Controls.zero_radius_degenerate`, `flipFirst_involutive`, `reversible_step_can_lower_multiplicity` show missing normalization and dynamical entropy premises. No canonical state-space/dynamics extension.
 
 [Audit and verification receipts](../research/notes/2027-01-01-round23-round24-independent-audit.md). Canonical unchanged.
+
+## Verified repairs of the question-specific proposals
+
+All 17 previously failing question PRs are now merged as **noncanonical** proposals, with independent pinned Lean 4.15.0 compiler receipts and Python tests. Q02 rank corrected to Int; Q03 odd-midpoint counterexample added. All 21 question proposal PRs are merged; this does not assert any physical question is solved. See [repair audit and per-PR receipts](../research/notes/2027-01-01-question-proof-repairs.md), including exact declarations or formal gaps and caveats. Canonical unchanged.

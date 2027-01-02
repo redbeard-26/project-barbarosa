@@ -63,3 +63,5 @@ Actual standalone kernel verification on Ubuntu 24.04 WSL x86_64 with official L
 ## Follow-up during review
 
 [#46](https://github.com/redbeard-26/project-barbarosa/pull/46) was opened in response to the #43 review and merged after independent statement scrutiny. It corrects the tilt determinant wording and adds `NodeOrientation.tilt_clock_pos_iff` (l≠0, q≠±1 under q≠0) with a source compiler receipt for 14 theorems. Canonical model unchanged. Total maintainer-requested merges in this review: ten; the seventeen originally held question PRs remain pending repair.
+
+**Follow-up (Jan 1 Arizona):** All 17 proof failures listed above have been repaired, independently rechecked, and merged as noncanonical proposals. See [verification report](2027-01-01-question-proof-repairs.md). This historical review is retained.
