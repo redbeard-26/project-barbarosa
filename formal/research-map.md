@@ -197,3 +197,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-003-23 Q03/Q12/Q17/Q18: repaired `Module37.gamma0_sq`, `gamma_anticomm_01`, `gamma5_anticomm_all`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `Oct.clock_shift_decomposition`, `Oct.expJ`. Exact controls `imaginary_spatial_generators_square_positive`, `euclidean_generators_still_anticommute`, `parity_conjugation_flips_chirality` show physical real structure, adjoint and chiral interaction premises needed.
 
 [Audit and receipts](../research/notes/2027-01-01-round29-round30-independent-audit.md). Canonical unchanged.
+
+## Round 31–32 independent checks
+
+- B-TEST-002-19 Q08/Q09/Q11: `Module38.chsh_lhv_abs_le_two`, `chsh_tsirelson_witness_bracket`, `chsh_pr_box_exceeds_tsirelson`; canonical `chshVal`, `quadForm4`, `axiom3_positivity_tsirelson_bound`, `entangled_marginal_no_signaling`. `Round31Round32Controls.sub_tsirelson_table`, `table_uniform_marginals`, `table_correlations_exact`, `perfect_links_force_fourth` exhibit a no-signaling sub-ceiling table with no common unit-vector Gram representation. Admissible state/measurement structure remains missing.
+- B-TEST-003-24 Q01/Q04/Q06: `Module39.discrete_gauss_bonnet_platonic_720`, `euler_stellate_face_inv`, `euler_char_torus_zero`; canonical `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`, `positivity_boundary_pins_GR`. `Round31Round32Controls.closed_triangular_defect`, `triangle_boundary_control`, `zero_euler_allows_negative_counts` delimit incidence/geometry assumptions.
+
+[Audit and receipts](../research/notes/2027-01-02-round31-round32-independent-audit.md). Canonical unchanged.
