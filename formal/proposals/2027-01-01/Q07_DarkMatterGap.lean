@@ -111,6 +111,8 @@ theorem quadratic_excess_formula (alpha m1 m2 : Int) :
   have hcomm : alpha * m2 * m1 = alpha * m1 * m2 := by
     rw [Int.mul_assoc alpha m2 m1, Int.mul_comm m2 m1, ← Int.mul_assoc alpha m1 m2]
   rw [h1, hcomm]
+  have hc : 2 * alpha * m1 * m2 = 2 * (alpha * m1 * m2) := by ac_rfl
+  rw [hc]
   omega
 
 /-- Theorem B.2 (Any Nonzero Quadratic Coupling Breaks Linear Superposition):
