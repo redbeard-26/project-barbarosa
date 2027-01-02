@@ -2,19 +2,18 @@
   Project Barbarosa — Q12 Gap Proposal (Pure Lean 4 Core)
   File: formal/proposals/2027-01-01/Q12_SpinorDoubleCoverGap.lean
 
-  Title: Exact Quaternion SU(2) → SO(3) Double-Cover Kernel {±1},
+  Title: Integer Quaternion Q8 Adjoint Kernel {±1} (finite rotation subgroup),
          2π Link-Twist Sign Flip, 4π Identity & Spin-Statistics Parity Ledger
 
-  Status: DRAFT — Pure Lean 4 core (zero Mathlib imports), pending live kernel check
-          at https://live.lean-lang.org/. (No local `lean` binary in sandbox VM.)
+  Status: Proposal; independent pinned Lean 4.15.0 check, see repair receipt.
 
   Axiom Firewall discipline:
     - Zero `sorry`, zero `admit`, zero custom `axiom` declarations.
     - Builds strictly on pure `Int`, `Nat`, and `Bool` arithmetic.
     - Complements Module 11 (Mathlib) and Module 21B (pure-core SL(2,ℤ) double cover)
-      by closing the missing pure-core quaternion SU(2) → SO(3) double-cover gap:
+      with integer-quaternion identities for the finite subgroup Q8; the continuous SU(2) → SO(3) covering remains outside this model:
         1. Exact Euler four-square norm multiplicativity (`quat_normSq_mul`).
-        2. Exact SU(2) → SO(3) adjoint homomorphism (`ad_group_hom`), pure-vector
+        2. Exact quaternion adjoint homomorphism (`ad_group_hom`), pure-vector
            preservation (`ad_preserves_pure`), and exact kernel invariance under `±1`
            (`ad_neg_eq_self`).
         3. Exact kernel classification: any unit quaternion acting trivially on the
@@ -139,7 +138,7 @@ theorem ad_neg_eq_self (q v : QuatInt) :
   cases q; cases v
   simp only [ad, negQ, conj, mul, QuatInt.mk.injEq]
   refine ⟨?_, ?_, ?_, ?_⟩ <;>
-    simp [Int.neg_mul, Int.mul_neg, Int.neg_neg]
+    simp [Int.neg_mul, Int.mul_neg, Int.neg_neg, Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm] <;> omega
 
 /-- Group homomorphism: `Ad(p * q)(v) = Ad(p)(Ad(q)(v))`. -/
 theorem ad_group_hom (p q v : QuatInt) :
@@ -177,24 +176,12 @@ theorem ad_preserves_normSq (q v : QuatInt) (hq : normSq q = 1) :
 /-- Helper: integer square equals 1 iff the integer is `+1` or `-1`. -/
 theorem int_sq_eq_one_iff (w : Int) (h : w * w = 1) :
     w = 1 ∨ w = -1 := by
-  have hnonpos : w ≤ 1 := by
-    by_contra hgt
-    have hw2 : 2 ≤ w := by omega
-    have h4 : 4 ≤ w * w := by
-      have := Int.mul_le_mul hw2 hw2 (by decide) (by omega)
-      omega
+  have hzero : (w - 1) * (w + 1) = 0 := by
+    rw [Int.sub_mul, Int.mul_add, Int.one_mul, Int.mul_one]
     omega
-  have hnonneg : -1 ≤ w := by
-    by_contra hlt
-    have hw2 : 2 ≤ -w := by omega
-    have h4 : 4 ≤ (-w) * (-w) := by
-      have := Int.mul_le_mul hw2 hw2 (by decide) (by omega)
-      omega
-    have hsq : (-w) * (-w) = w * w := Int.neg_mul_neg w w
-    omega
-  omega
+  rcases Int.mul_eq_zero.mp hzero with hz | hz <;> omega
 
-/-- Exact kernel classification of SU(2) → SO(3):
+/-- Exact kernel classification for integer unit quaternions:
     If a unit quaternion `q` fixes the orthogonal basis vectors `i` and `j`
     under the adjoint action `Ad(q)(v) = q v q*`, then `q = +1` or `q = -1`. -/
 theorem ad_kernel_pm_one (q : QuatInt)
@@ -207,13 +194,15 @@ theorem ad_kernel_pm_one (q : QuatInt)
     simp only [ad] at h1
     rw [mul_assoc (mul q basisI) (conj q) q] at h1
     rw [conj_mul_eq_normSq q, hunit] at h1
-    simpa [scalarQ, oneQ, mul_oneQ] using h1
+    change mul (mul q _ ) oneQ = _ at h1
+    simpa only [mul_oneQ] using h1
   have hcomm_j : mul q basisJ = mul basisJ q := by
     have h1 := congrArg (fun t => mul t q) hj
     simp only [ad] at h1
     rw [mul_assoc (mul q basisJ) (conj q) q] at h1
     rw [conj_mul_eq_normSq q, hunit] at h1
-    simpa [scalarQ, oneQ, mul_oneQ] using h1
+    change mul (mul q _ ) oneQ = _ at h1
+    simpa only [mul_oneQ] using h1
   cases q with
   | mk w x y z =>
     simp [mul, basisI, QuatInt.mk.injEq] at hcomm_i
@@ -268,6 +257,7 @@ theorem spinor_2pi_flip_vs_vector_trivial (q v : QuatInt)
   · cases q; simp [mul, negOneQ, negQ]
   · intro heq
     cases q
+    simp only at hne
     simp [negQ, QuatInt.mk.injEq] at heq
     rcases hne with hw | hx | hy | hz <;> omega
   · cases v; simp [ad, negOneQ, conj, mul]
@@ -313,8 +303,8 @@ theorem two_spin_composite_phase (a b : Nat) :
 
 /-- Explicit Axiom Firewall negative witness:
     A "wrong-statistics" assignment mapping half-integer spin (`twoS = 1`) to `+1`
-    and integer spin (`twoS = 2`) to `-1` still satisfies the bare `4π` involution
-    `p² = 1` and multiplicativity under `(1 + 1) mod 2`!
+    and integer spin (`twoS = 2`) also to `+1` still satisfies the bare `4π` involution
+    `p² = 1` and multiplicativity (the constant +1 map).
     Therefore, bare kinematic double-cover algebra alone does NOT derive the
     dynamical QFT Spin–Statistics Theorem without microcausality/positivity. -/
 def wrongStatsPhase (twoS : Nat) : Int :=
@@ -345,5 +335,13 @@ theorem kinematic_4pi_does_not_force_dynamics :
 #print axioms double_twist_always_plus_one
 #print axioms two_spin_composite_phase
 #print axioms kinematic_4pi_does_not_force_dynamics
+
+#print axioms mul_oneQ
+#print axioms oneQ_mul
+#print axioms mul_conj_eq_normSq
+#print axioms conj_mul_eq_normSq
+#print axioms int_sq_eq_one_iff
+#print axioms rot_pi_is_unit
+#print axioms rot_3pi_eq_neg_rotPi
 
 end ProjectBarbarosa.Q12Gap
