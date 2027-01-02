@@ -26,6 +26,13 @@
 
 namespace ProjectBarbarosa.Q10BornRuleGap
 
+private theorem sq_nonneg (x : Int) : 0 ≤ x*x := by
+  by_cases h : 0 ≤ x
+  · exact Int.mul_nonneg h h
+  · have hn : 0 ≤ -x := by omega
+    simpa only [Int.neg_mul_neg] using Int.mul_nonneg hn hn
+
+
 /-! ## Part A: Scaled-Integer `Herm2` Effect Algebra & Born Trace Form -/
 
 /-- Scaled-integer representation of a 2×2 Hermitian operator `Herm2`:
@@ -75,8 +82,7 @@ def bornTraceNum (rho e : Effect2) : Int :=
 
 theorem bornTrace_zero (rho : Effect2) :
     bornTraceNum rho zeroE = 0 := by
-  unfold bornTraceNum zeroE
-  omega
+  simp [bornTraceNum,zeroE]
 
 theorem bornTrace_add (rho a b : Effect2) :
     bornTraceNum rho (addE a b) = bornTraceNum rho a + bornTraceNum rho b := by
@@ -106,11 +112,11 @@ theorem bornTrace_nonneg_of_psd (rho e : Effect2)
     0 ≤ bornTraceNum rho e := by
   have hlag := lagrange_bloch_identity rho.ex rho.ey rho.ez e.ex e.ey e.ez
   have hsq1 : 0 ≤ (rho.ex * e.ey - rho.ey * e.ex) * (rho.ex * e.ey - rho.ey * e.ex) :=
-    Int.mul_self_nonneg _
+    sq_nonneg _
   have hsq2 : 0 ≤ (rho.ey * e.ez - rho.ez * e.ey) * (rho.ey * e.ez - rho.ez * e.ey) :=
-    Int.mul_self_nonneg _
+    sq_nonneg _
   have hsq3 : 0 ≤ (rho.ez * e.ex - rho.ex * e.ez) * (rho.ez * e.ex - rho.ex * e.ez) :=
-    Int.mul_self_nonneg _
+    sq_nonneg _
   have hcs :
       (rho.ex * e.ex + rho.ey * e.ey + rho.ez * e.ez) *
         (rho.ex * e.ex + rho.ey * e.ey + rho.ez * e.ez) ≤
@@ -122,12 +128,12 @@ theorem bornTrace_nonneg_of_psd (rho e : Effect2)
     have h1 : blochNormSq rho * blochNormSq e ≤ (rho.e0 * rho.e0) * blochNormSq e :=
       Int.mul_le_mul_of_nonneg_right hr.2 (by
         unfold blochNormSq
-        have := Int.mul_self_nonneg e.ex
-        have := Int.mul_self_nonneg e.ey
-        have := Int.mul_self_nonneg e.ez
+        have := sq_nonneg e.ex
+        have := sq_nonneg e.ey
+        have := sq_nonneg e.ez
         omega)
     have h2 : (rho.e0 * rho.e0) * blochNormSq e ≤ (rho.e0 * rho.e0) * (e.e0 * e.e0) :=
-      Int.mul_le_mul_of_nonneg_left he.2 (Int.mul_self_nonneg rho.e0)
+      Int.mul_le_mul_of_nonneg_left he.2 (sq_nonneg rho.e0)
     have hrearr : (rho.e0 * rho.e0) * (e.e0 * e.e0) = (rho.e0 * e.e0) * (rho.e0 * e.e0) := by
       simp [Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
     exact hrearr ▸ Int.le_trans h1 h2
@@ -177,10 +183,14 @@ structure LinearEffectFn where
 theorem busch_trace_representation (f : LinearEffectFn) (e : Effect2) :
     f.val e = bornTraceNum ⟨f.val basis0, f.val basisX, f.val basisY, f.val basisZ⟩ e := by
   have hdec := effect2_basis_decomp e
-  rw [hdec, f.map_add, f.map_add, f.map_add,
-      f.map_smul, f.map_smul, f.map_smul, f.map_smul]
-  unfold bornTraceNum
-  simp [Int.mul_comm]
+  calc
+    f.val e = f.val (addE (addE (smulE e.e0 basis0) (smulE e.ex basisX))
+                           (addE (smulE e.ey basisY) (smulE e.ez basisZ))) := congrArg f.val hdec
+    _ = _ := by
+      rw [f.map_add, f.map_add, f.map_add, f.map_smul, f.map_smul, f.map_smul, f.map_smul]
+      unfold bornTraceNum
+      simp [Int.mul_comm]
+      omega
 
 /-- Uniqueness corollary: any two `LinearEffectFn`s agreeing on the 4 Pauli/identity
     basis elements agree identically on every `Herm2` operator. -/
@@ -218,7 +228,7 @@ theorem bellSign_antipodal_additive (e : Effect2)
   unfold bellSign antipodal
   by_cases hzpos : e.ez > 0
   · have hnzneg : -e.ez < 0 := by omega
-    simp [hzpos, hnzneg]
+    simp [hzpos, hnzneg, show ¬ 0 < -e.ez by omega]
   · by_cases hzneg : e.ez < 0
     · have hnzpos : -e.ez > 0 := by omega
       simp [hzpos, hzneg, hnzpos]
@@ -226,7 +236,7 @@ theorem bellSign_antipodal_additive (e : Effect2)
       simp [hz0]
       by_cases hxpos : e.ex > 0
       · have hnxneg : -e.ex < 0 := by omega
-        simp [hxpos, hnxneg]
+        simp [hxpos, hnxneg, show ¬ 0 < -e.ex by omega]
       · by_cases hxneg : e.ex < 0
         · have hnxpos : -e.ex > 0 := by omega
           simp [hxpos, hxneg, hnxpos]
@@ -241,7 +251,7 @@ theorem bellSign_antipodal_additive (e : Effect2)
               | inr h' => exact absurd hz0 h'
           by_cases hypos : e.ey > 0
           · have hnyneg : -e.ey < 0 := by omega
-            simp [hypos, hnyneg]
+            simp [hypos, hnyneg, show ¬ 0 < -e.ey by omega]
           · have hyneg : e.ey < 0 := by omega
             have hnypos : -e.ey > 0 := by omega
             simp [hypos, hyneg, hnypos]
@@ -273,22 +283,13 @@ theorem pyth_345_strict_lt_of_ge_three (p : Nat) (hp : 3 ≤ p) :
     3 ^ p + 4 ^ p < 5 ^ p := by
   have hk : ∃ k, p = k + 3 := ⟨p - 3, by omega⟩
   rcases hk with ⟨k, rfl⟩
+  clear hp
   induction k with
   | zero => decide
   | succ m ih =>
-    have h1 : 3 ^ (m + 4) + 4 ^ (m + 4) = 3 * 3 ^ (m + 3) + 4 * 4 ^ (m + 3) := by
-      rw [Nat.pow_succ, Nat.pow_succ]
-      simp [Nat.mul_comm]
-    have h2 : 3 * 3 ^ (m + 3) + 4 * 4 ^ (m + 3) ≤ 4 * (3 ^ (m + 3) + 4 ^ (m + 3)) := by
-      omega
-    have h3 : 4 * (3 ^ (m + 3) + 4 ^ (m + 3)) < 4 * 5 ^ (m + 3) :=
-      Nat.mul_lt_mul_of_pos_left ih (by decide)
-    have h4 : 4 * 5 ^ (m + 3) < 5 * 5 ^ (m + 3) := by
-      have hpos : 0 < 5 ^ (m + 3) := Nat.pos_pow_of_pos (m + 3) (by decide)
-      omega
-    have h5 : 5 * 5 ^ (m + 3) = 5 ^ (m + 4) := by
-      rw [Nat.pow_succ]
-      simp [Nat.mul_comm]
+    change 3 ^ ((m+3)+1) + 4 ^ ((m+3)+1) < 5 ^ ((m+3)+1)
+    rw [Nat.pow_succ 3 (m+3), Nat.pow_succ 4 (m+3), Nat.pow_succ 5 (m+3)]
+    have hpos : 0 < 5 ^ (m+3) := Nat.pos_pow_of_pos _ (by decide)
     omega
 
 /-- Full natural-exponent uniqueness: among ALL `p : Nat`, the additive `p`-norm rule
@@ -307,10 +308,10 @@ theorem born_exponent_unique_all_nat (p : Nat) :
         | zero => rfl
         | succ k =>
           have hlt := pyth_345_strict_lt_of_ge_three (k + 3) (by omega)
+          change 3 ^ (k + 3) + 4 ^ (k + 3) = 5 ^ (k + 3) at h
           omega
   · intro h
     rw [h]
-    decide
 
 /-! ## Axiom Firewall Audit Commands -/
 
