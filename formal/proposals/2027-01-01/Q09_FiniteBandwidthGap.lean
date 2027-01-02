@@ -68,7 +68,12 @@ theorem capacity_limits_precursor (k μ d C dt : Nat)
         = k * (d * dt) := Nat.mul_assoc k d dt
       _ ≤ k * C := Nat.mul_le_mul_left k hcap
       _ ≤ μ * dt := hsep
-  have hkd : k * d ≤ μ := Nat.le_of_mul_le_mul_right hkd_dt hdt
+  have hkd : k * d ≤ μ := by
+    by_cases h : k * d ≤ μ
+    · exact h
+    · have hh : μ < k * d := by omega
+      have hh2 := Nat.mul_lt_mul_of_pos_right hh hdt
+      omega
   have hsq : (k * d) * (k * d) ≤ μ * μ := Nat.mul_le_mul hkd hkd
   have hrew : (k * d) * (k * d) = (k * k) * (d * d) := by
     calc (k * d) * (k * d)
