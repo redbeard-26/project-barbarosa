@@ -12,11 +12,11 @@
   Axiom Firewall Status:
   - DRAFT (pure Lean 4 core; zero Mathlib imports)
   - Zero `sorry`, zero `admit`, zero custom `axiom` declarations
-  - Pending live Lean 4 kernel check (no local `lean` binary in sandbox VM)
+  - Independently kernel-checked with Lean 4.15.0; see the verification receipt.
   - Check via https://live.lean-lang.org/
 
   Honest Scope Boundary:
-  - This file formalizes EXACT discrete algebraic identities:
+  - This file formalizes EXACT discrete algebraic identities under the displayed premises; center averaging is an imposed projection, not a derivation of confinement.
       (A) Z_3 = Z(SU(3)_c) center-symmetry trapping over the Eisenstein integers Z[ω],
           killing isolated quarks (charge 1) and diquarks (charge 2) while preserving
           mesons (q q̄, charge 0) and baryons (q q q, charge 0).
@@ -135,7 +135,7 @@ theorem z3_average_nonzero_classification (charge : Nat) (x : Eisenstein) :
 
   Connects to Module 26's color count `nColor = 3`.
   For SU(N_c) with N_c ≥ 3 and Wilson action S = (β / N_c) Σ_p Re Tr(U_p),
-  the exact leading Haar-integrated normalized Wilson loop is:
+  the assumed leading-order strong-coupling model for the normalized Wilson loop is:
       W(R, T) = (β / (2 N_c^2))^(R·T) = (β / 18)^(R·T)   for N_c = 3.
 -/
 
@@ -214,6 +214,7 @@ theorem wilson_strict_area_decay (p q A1 A2 : Nat)
     (hp : 0 < p) (hpq : p < q) (hA : A1 < A2) :
     p ^ A2 * q ^ A1 < p ^ A1 * q ^ A2 := by
   obtain ⟨k, rfl⟩ := Nat.exists_eq_add_of_lt hA
+  clear hA
   have hpow : p ^ (k + 1) < q ^ (k + 1) := by
     induction k with
     | zero => simpa using hpq
@@ -232,7 +233,7 @@ theorem wilson_strict_area_decay (p q A1 A2 : Nat)
     _ < (p ^ A1 * q ^ A1) * q ^ (k + 1) := Nat.mul_lt_mul_of_pos_left hpow hscale
     _ = p ^ A1 * q ^ (A1 + k + 1) := by
           have he : A1 + k + 1 = A1 + (k + 1) := by omega
-          rw [he, Nat.pow_add]; ac_rfl
+          rw [he, Nat.pow_add q A1 (k + 1)]; ac_rfl
 
 /-- Linear static quark-antiquark potential V(R) = σ·R + V0 yields a strictly positive,
     distance-independent confining force F(R) = V(R+1) - V(R) = σ. -/
