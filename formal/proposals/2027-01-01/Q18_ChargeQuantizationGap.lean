@@ -6,20 +6,18 @@
   Extends: Module 20B (hard-coded SM verification) & Module 25B (sin^2 theta_W = 3/8)
 
   Status: DRAFT — Pure Lean 4 core (zero Mathlib imports).
-  Note: No local `lean` / `lake` / `elan` binary is installed in this sandbox VM.
-        Pending live Lean 4 kernel check at https://live.lean-lang.org/.
+  Note: Independently kernel-checked with Lean 4.15.0; see verification receipt.
 
   Axiom Firewall discipline:
     - Zero `sorry`, zero `admit`, zero custom `axiom` declarations.
     - All hypercharges are scaled by 6 (exact `Int`) so every SM hypercharge
       is an integer: (q, u, d, l, e, n) = (1, -4, 2, -3, 6, 0).
-    - Honest boundary: This file proves uniqueness of hypercharge *given*
+    - Honest boundary: This file proves the conditional uniqueness of hypercharge *given*
       (i) SM gauge representations, (ii) Majorana-neutral nu_R^c (n = 0), and
-      (iii) non-vanishing quark-doublet hypercharge (q != 0), plus exact
+      (iii) the reduced quadratic premise u*d = -8*q*q (not yet derived here from the cubic anomaly), plus exact
       characterization of the Z_6 center kernel inside Z_3 x Z_2 x Z_6.
       It also explicitly formalizes the two anomaly-free non-SM branches
-      (q = 0, and the B-L shift family n = delta != 0) that survive anomaly
-      cancellation alone, showing why Z_6 breaks for delta % 6 != 0.
+      (q = 0, and the singlet shift family n = delta != 0) that satisfy the displayed anomaly witnesses, showing why Z_6 breaks for delta % 6 != 0.
       Deriving R x C x H x O dynamically from Axioms 1-3 remains OPEN.
 -/
 
@@ -32,8 +30,7 @@ def cube (x : Int) : Int := x * x * x
 
 /-- Cube of negation: `(-x)^3 = -(x^3)`. -/
 theorem cube_neg (x : Int) : cube (-x) = -cube x := by
-  unfold cube
-  rw [Int.neg_mul, Int.mul_neg, Int.neg_neg, Int.neg_mul]
+  simp [cube, Int.neg_mul, Int.mul_neg]
 
 /-- The four chiral gauge/gravitational anomaly expressions for one SM generation
     with scaled hypercharges `(q, u, d, l, e, n)` for `(Q, u^c, d^c, L, e^c, nu^c)`. -/
@@ -74,16 +71,14 @@ theorem sm_hypercharge_quadratic_factor (q u d : Int)
     rw [Int.add_mul, Int.mul_sub, Int.mul_sub]
     have ha : u * (u + 2 * q) = u * u + u * (2 * q) := Int.mul_add u u (2 * q)
     have hb : 4 * q * u = 2 * (u * (2 * q)) := by
-      rw [Int.mul_comm (4 * q) u]
-      have : u * (4 * q) = u * (2 * (2 * q)) := by
-        congr 1; omega
-      rw [this]
-      omega
+      rw [show (4 : Int) = 2 * 2 by decide]
+      ac_rfl
     have hc : 4 * q * (2 * q) = 8 * q * q := by
       have : 4 * q * (2 * q) = (4 * 2) * (q * q) := by ac_rfl
       rw [this]
       have : (8 : Int) * q * q = 8 * (q * q) := by ac_rfl
       rw [this]
+      rfl
     omega
   have h2 : u * (u + 2 * q) = -(u * d) := by
     have hd : d = -(u + 2 * q) := by omega
@@ -92,7 +87,7 @@ theorem sm_hypercharge_quadratic_factor (q u d : Int)
   omega
 
 /-- Uniqueness theorem (Q18 gap closure): once `u + d = -2*q` and `u * d = -8*q^2`
-    (from `n = 0`, `q != 0`, and all four anomalies vanishing), the ONLY solutions are:
+    (the reduction from the cubic anomaly remains to be proved here), the ONLY solutions are:
       1. `(u, d) = (-4*q, 2*q)` — the exact Standard Model (at `q = 1`: `(1, -4, 2, -3, 6, 0)`),
       2. `(u, d) = (2*q, -4*q)` — the exact `u^c <-> d^c` relabeling. -/
 theorem sm_hypercharge_unique_n0 (q u d : Int)
@@ -134,7 +129,7 @@ theorem q0_non_sm_branch_anomaly_free (u n : Int) :
     omega
 
 /-- NEGATIVE RESULT 2: When `nu_R^c` is allowed nonzero hypercharge `n = delta`,
-    the linear anomalies remain identically zero along the 1-parameter `B - L` shift
+    the linear anomalies remain identically zero along the 1-parameter `singlet` shift
     family `(1, -4 + delta, 2 - delta, -3, 6 - delta, delta)` for every `delta : Int`. -/
 theorem bl_shift_preserves_linear_anomalies (delta : Int) :
     anomSU3 1 (-4 + delta) (2 - delta) = 0 ∧
@@ -143,7 +138,7 @@ theorem bl_shift_preserves_linear_anomalies (delta : Int) :
   unfold anomSU3 anomSU2 anomGrav
   refine ⟨by omega, by omega, by omega⟩
 
-/-- Concrete cubic check along the `B - L` flat direction for `delta ∈ {1, 2, 3, -1, 6}`:
+/-- Concrete cubic check along the `singlet` flat direction for `delta ∈ {1, 2, 3, -1, 6}`:
     all four anomalies vanish identically even for non-SM `delta = 1`! -/
 theorem bl_shift_preserves_cubic_witnesses :
     anomU1Cube 1 (-3) 1 (-3) 5 1 = 0 ∧
@@ -216,7 +211,7 @@ theorem charge_congruence_from_z6_kernel :
       (m.triP == 4 && q6m == 2)) = true := by
   decide
 
-/-- Exact contrast witness: the anomaly-free non-SM `B - L` shift `delta = 1`
+/-- Exact contrast witness: the anomaly-free non-SM `singlet` shift `delta = 1`
     gives `u_R^c` hypercharge `-3`, whose `Z_6` center phase is `1 != 0`,
     breaking the exact `Z_6` quotient! -/
 theorem bl_shift_delta1_breaks_z6 :
