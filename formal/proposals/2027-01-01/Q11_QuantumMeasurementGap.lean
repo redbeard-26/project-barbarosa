@@ -3,7 +3,7 @@
   File: formal/proposals/2027-01-01/Q11_QuantumMeasurementGap.lean
 
   Gap Targeted (Highest-Leverage Open Gap in Q11 after Module 18B):
-    Exact two-path phase interference, global U(1) watch-phase invariance,
+    Exact two-path phase interference, global Gaussian-unit (C4) watch-phase invariance,
     rank-1 pureLink boundary (det = 0), and discrete clock-origin dephasing
     to a pointer-basis mixture (det > 0) inside integer H₂(ℂ_J).
 
@@ -16,8 +16,7 @@
       (4) the negative-control boundary showing dephasing yields a mixed
           state (det > 0) rather than a single rank-1 collapsed outcome (det = 0).
 
-  Status: DRAFT — Pure Lean 4 core (zero Mathlib imports), pending live kernel check
-          at https://live.lean-lang.org/ (no local lean/lake binary in sandbox VM).
+  Status: Proposal; independent pinned Lean 4.15.0 check, see repair receipt.
 
   Axiom Firewall discipline:
     - Zero `sorry`, zero `admit`, zero custom `axiom` declarations.
@@ -93,7 +92,7 @@ theorem cint_mul_conj_unit (u : CInt) (hu : CInt.normSq u = 1) :
   cases u
   simp only [CInt.mk.injEq]
   constructor
-  · simp [Int.mul_neg, Int.sub_neg_eq_add]
+  · simp [Int.mul_neg, Int.sub_eq_add_neg]
     exact hu
   · simp [Int.mul_neg, Int.neg_mul, Int.mul_comm]
     omega
@@ -115,8 +114,9 @@ theorem two_path_interference_identity (ψ1 ψ2 : CInt) :
   unfold CInt.normSq CInt.add CInt.mul CInt.conj
   cases ψ1; cases ψ2
   simp [Int.mul_add, Int.add_mul, Int.mul_sub, Int.sub_mul,
-        Int.mul_neg, Int.neg_mul, Int.sub_neg_eq_add,
+        Int.mul_neg, Int.neg_mul, Int.sub_eq_add_neg,
         Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
+  simp only [← Int.mul_assoc]
   omega
 
 /-- Constructive interference witness: |(1,0) + (1,0)|² = 4 (cross term +2). -/
@@ -181,7 +181,7 @@ theorem pureLink_det_zero (ψ0 ψ1 : CInt) :
         Int.mul_comm, Int.mul_left_comm, Int.mul_assoc]
   omega
 
-/-- Global U(1) watch-phase invariance: multiplying both channels by any unit-modulus
+/-- Gaussian-unit (C4) watch-phase invariance: multiplying both channels by any unit-modulus
     phase u ∈ ℂ_J(ℤ) (|u|² = 1) leaves Herm2.pureLink strictly unchanged. -/
 theorem pureLink_unit_phase_invariant (u ψ0 ψ1 : CInt) (hu : CInt.normSq u = 1) :
     pureLink (CInt.mul u ψ0) (CInt.mul u ψ1) = pureLink ψ0 ψ1 := by
