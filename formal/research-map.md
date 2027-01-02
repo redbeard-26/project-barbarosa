@@ -204,3 +204,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-003-24 Q01/Q04/Q06: `Module39.discrete_gauss_bonnet_platonic_720`, `euler_stellate_face_inv`, `euler_char_torus_zero`; canonical `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`, `positivity_boundary_pins_GR`. `Round31Round32Controls.closed_triangular_defect`, `triangle_boundary_control`, `zero_euler_allows_negative_counts` delimit incidence/geometry assumptions.
 
 [Audit and receipts](../research/notes/2027-01-02-round31-round32-independent-audit.md). Canonical unchanged.
+
+## Round 33–34 independent checks
+
+- B-TEST-003-25 Q01/Q02/Q04: preserved [metric v2](../experiments/emergent_metric_bathtub_v2.py) separately; anchors `Herm2.clock_quotient_is_3D`, `Herm2.emergent_3D_radar_pythagorean`, `positivity_boundary_pins_GR`, proposed Module28 and EchoMetric.misfit. `Round33Round34Controls.variance_convention_changes_fit_score`; same-seed pin ablation reverses the near-mass g00 sign. Need justified weighting, pin dynamics and convergence.
+- B-TEST-003-26 Q03/Q12/Q17/Q18/Q21: `Module40.cpt_invol`, `minkowski_inv_CPT`, `o13_four_components_distinct`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `Oct.clockConjugate`. `Round33Round34Controls.sign_flips_do_not_select_signature`, `charge_sign_flip_not_dynamical_symmetry`, `rational_boost_on_time_axis` delimit kinematics; physical CPT and group topology/dynamics missing.
+
+[Audit and receipts](../research/notes/2027-01-02-round33-round34-independent-audit.md). Canonical unchanged.
