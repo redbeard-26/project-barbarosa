@@ -26,3 +26,7 @@
 
 - Live Lean 4 kernel check for Module 34 at `https://live.lean-lang.org/`.
 - Linking finite-bandwidth observer-channel bit erasure directly to thermal baths and thermodynamic work bounds in Axioms 1–3.
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-01-round27-round28-independent-audit.md) for pinned tests, repaired Module 35, and exact counterexamples. The source statuses above are historical; these modules remain noncanonical.

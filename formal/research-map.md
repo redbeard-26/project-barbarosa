@@ -183,3 +183,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-002-16 Q01/Q02/Q04/Q11: repaired `Module33.symplectic_step_det_one`, `pythagorean_rotation_conserves_energy`, `virial_kepler_total_energy`; canonical `Herm2.clockShift`, `Herm2.round_trip_nonneg`, `positivity_boundary_pins_GR`, `compass_rotation_preserves_pureLink_trace`. `Round25Round26Controls.area_preservation_not_energy_preservation`, `unnormalized_rotation_increases_energy` distinguish chosen area/energy and normalization; no derived Hamiltonian flow or Noether currents.
 
 [Audit and receipts](../research/notes/2027-01-01-round25-round26-independent-audit.md). Canonical unchanged.
+
+## Round 27–28 independent checks
+
+- B-TEST-002-17 Q02/Q10/Q11: `Module34.not_involutive`, `toffoli_involutive`, `landauer_cost_additive`; canonical `Herm2.clockShift`, `watch_zero_decoherence_and_eraser`, `compass_invariance_pins_born_exponent_two`. `Round27Round28Controls.duplicate_only_two_states` and `reset_on_known_input_injective` distinguish logical state count from independent entropy and physical heat.
+- B-TEST-002-18 Q11/Q12/Q13/Q18: repaired `Module35.lagrange_identity_2d`, `cauchy_schwarz_2d`, `wintner_wielandt_2x2_nogo`; canonical `compass_invariance_pins_born_exponent_two`, `Herm2.pureLink`, `Oct.expJ`. `Round27Round28Controls.truncated_commutator` shows finite state-restricted vs universal commutator; physical operators/variances and gauge dynamics still missing.
+
+[Audit and receipts](../research/notes/2027-01-01-round27-round28-independent-audit.md). Canonical unchanged.

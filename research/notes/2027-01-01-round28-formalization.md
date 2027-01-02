@@ -6,7 +6,7 @@
 - **Status:** `PARTIAL` — draft Lean 4 core module passes static Axiom Firewall grep check and 500-trial Python bridge test; live Lean 4 kernel check pending at https://live.lean-lang.org/ (no local `lean` binary in sandbox VM).
 
 ## Drive-to-GitHub Reconciliation
-- Checked Google Drive `Physics` (`1__3wh5EN6Z1ndvxxXmvG737Ko9ipPbFB`) recent files.
+- Checked Google Drive `Physics` recent files.
 - **No new external Drive `Physics` files** appeared since Round 27, so no unreviewed imports or overlaps occurred.
 - Re-checked latest `main` upstream commits (`e07e9167`, `af592754`, `e82b8aa5`, `0bfc8cc2`) and open PRs (`[]`): zero overlap with Module 35 definitions or theorems.
 
@@ -25,3 +25,7 @@ Pure Lean 4 core (zero Mathlib imports, zero `sorry`, zero `admit`, zero custom 
 - **Static Axiom Firewall (`grep -nE "\b(sorry|admit|axiom)\b"`):** Clean (only comment line 13 matched).
 - **Python Bridge Test (`experiments/module35_lean_bridge_test.py`):** `PASS` (500 randomized exact-integer trials, seed `3501`).
 - **Live Lean 4 Kernel Verification:** Pending at https://live.lean-lang.org/.
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-01-round27-round28-independent-audit.md) for pinned tests, repaired Module 35, and exact counterexamples. The source statuses above are historical; these modules remain noncanonical.
