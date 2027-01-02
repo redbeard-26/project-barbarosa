@@ -42,3 +42,7 @@ File: `formal/proposals/2027-01-02/Module43_CausalSetIntervalAndAlexandrovDiamon
 
 - Module 43 establishes the discrete 1+1D null-coordinate causal poset and Alexandrov diamond area identity in pure Lean 4 core (`Int`).
 - Generalization to (3+1)D Myrheim–Meyer dimension estimation, Poisson sprinkling fluctuations, and curved-spacetime volume corrections remains open for subsequent rounds.
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-02-round37-round38-independent-audit.md) for pinned Lean receipts and exact controls. The above draft status is historical; modules remain noncanonical.

@@ -218,3 +218,10 @@ All 17 previously failing question PRs are now merged as **noncanonical** propos
 - B-TEST-003-28 Q03/Q04/Q06: `Module42.horizon_lapse_zero`, `redshift_strict_mono`, `characteristic_radii_strict_order`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `positivity_boundary_pins_GR`. `Round35Round36Controls.lapse_cross_product_requires_positive_product`, `regular_metric_block_det`, `regular_block_both_sides` distinguish domain assumptions and coordinate lapse from physical metric signature.
 
 [Audit and receipts](../research/notes/2027-01-02-round35-round36-independent-audit.md). Canonical unchanged.
+
+## Round 37–38 independent checks
+
+- B-TEST-003-29 Q02/Q03/Q04: `Module43.causal_antisymm`, `diamond_nested_subset`, `diamond_area_eq_minkowski_sq`; canonical `Herm2.clockShift`, `Herm2.round_trip_nonneg`, `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`. `Round37Round38Controls.null_interval_contains_three_lattice_events`, `null_grid_not_integer_spacetime_surjective` distinguish count, continuous volume and lattice parity; causal order is imposed.
+- B-TEST-003-30 Q02/Q03/Q04/Q09: `Module44.boost_area_scales`, `boost_preserves_future`, `boost_composition`; canonical `Herm2.det_pureLink`, `Herm2.basis_free_null_incidence`, `lieb_robinson_cone_suppression`. `Round37Round38Controls.order_preserved_not_area`, `cleared_boost_non_surjective`, `cleared_boost_inverse_requires_normalization` show invariant cone versus metric/normalized group; physical calibration and dynamics absent.
+
+[Audit and receipts](../research/notes/2027-01-02-round37-round38-independent-audit.md). Canonical unchanged.

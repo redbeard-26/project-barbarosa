@@ -48,3 +48,7 @@ File: `formal/proposals/2027-01-02/Module44_BondiBoostAndCausalConeInvarianceCor
 
 - Module 44 encodes 1+1D orthochronous Lorentz/Bondi boosts in cleared-denominator `Int` arithmetic (no division).
 - Full $(3+1)$D proper orthochronous Lorentz group $SO^+(1,3)$, Thomas–Wigner rotation, and continuous rapidity limits remain open for future rounds.
+
+## Independent verification follow-up
+
+See [independent audit](2027-01-02-round37-round38-independent-audit.md) for pinned Lean receipts and exact controls. The above draft status is historical; modules remain noncanonical.
